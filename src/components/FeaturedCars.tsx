@@ -12,6 +12,15 @@ interface FeaturedCarsProps {
 
 const FeaturedCars = ({ language }: FeaturedCarsProps) => {
   const translations = {
+    hr: {
+      title: "Istaknuti Inventar",
+      subtitle: "Ručno Odabrana Premium Vozila",
+      year: "Godina",
+      mileage: "Kilometraža",
+      fuel: "Gorivo",
+      contact: "Kontaktirajte Nas",
+      certified: "Certificirano",
+    },
     en: {
       title: "Featured Inventory",
       subtitle: "Handpicked Premium Vehicles",
@@ -43,7 +52,7 @@ const FeaturedCars = ({ language }: FeaturedCarsProps) => {
       year: 2021,
       price: "$45,900",
       mileage: "28,000 km",
-      fuel: language === "en" ? "Diesel" : "Diesel",
+      fuel: language === "hr" ? "Dizel" : language === "en" ? "Diesel" : "Diesel",
     },
     {
       id: 2,
@@ -53,7 +62,7 @@ const FeaturedCars = ({ language }: FeaturedCarsProps) => {
       year: 2022,
       price: "$52,900",
       mileage: "18,000 km",
-      fuel: language === "en" ? "Petrol" : "Benzin",
+      fuel: language === "hr" ? "Benzin" : language === "en" ? "Petrol" : "Benzin",
     },
     {
       id: 3,

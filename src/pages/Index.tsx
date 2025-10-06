@@ -8,7 +8,7 @@ import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
 const Index = () => {
-  const [language, setLanguage] = useState("en");
+  const [language, setLanguage] = useState("hr");
 
   return (
     <div className="min-h-screen bg-background">

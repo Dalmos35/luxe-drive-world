@@ -4,6 +4,10 @@ interface FooterProps {
 
 const Footer = ({ language }: FooterProps) => {
   const translations = {
+    hr: {
+      rights: "Sva prava pridržana.",
+      description: "Premium polovni automobili od provjerenih brendova.",
+    },
     en: {
       rights: "All rights reserved.",
       description: "Premium used cars from trusted brands.",

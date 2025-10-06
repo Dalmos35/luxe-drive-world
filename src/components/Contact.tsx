@@ -7,6 +7,17 @@ interface ContactProps {
 
 const Contact = ({ language }: ContactProps) => {
   const translations = {
+    hr: {
+      title: "Kontaktirajte Nas",
+      subtitle: "Spremni pronaći vaš savršeni premium automobil?",
+      cta: "Kontaktirajte Nas Danas",
+      phone: "Telefon",
+      email: "Email",
+      address: "Adresa",
+      phoneValue: "+385 (0) 1 234 5678",
+      emailValue: "info@premiummotors.hr",
+      addressValue: "Luksuzna Auto Ulica 123, Zagreb, 10000",
+    },
     en: {
       title: "Get in Touch",
       subtitle: "Ready to find your perfect premium car?",

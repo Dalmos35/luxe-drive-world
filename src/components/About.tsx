@@ -6,6 +6,18 @@ interface AboutProps {
 
 const About = ({ language }: AboutProps) => {
   const translations = {
+    hr: {
+      title: "Zašto Odabrati Nas",
+      subtitle: "Vaš Pouzdani Partner za Premium Polovne Automobile",
+      feature1Title: "Certificirana Kvaliteta",
+      feature1Desc: "Svako vozilo prolazi rigoroznu 150-točkastnu inspekciju",
+      feature2Title: "Najbolje Cijene",
+      feature2Desc: "Konkurentne cijene na sva premium vozila",
+      feature3Title: "Garancija Uključena",
+      feature3Desc: "Sveobuhvatna garancija uz svaku kupnju",
+      feature4Title: "Stručni Tim",
+      feature4Desc: "Iskusni profesionalci posvećeni vašem zadovoljstvu",
+    },
     en: {
       title: "Why Choose Us",
       subtitle: "Your Trusted Partner for Premium Used Cars",

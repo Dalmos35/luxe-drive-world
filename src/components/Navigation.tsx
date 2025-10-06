@@ -17,6 +17,12 @@ const Navigation = ({ language, onLanguageChange }: NavigationProps) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const translations = {
+    hr: {
+      home: "Početna",
+      inventory: "Inventar",
+      about: "O Nama",
+      contact: "Kontakt",
+    },
     en: {
       home: "Home",
       inventory: "Inventory",
@@ -64,6 +70,9 @@ const Navigation = ({ language, onLanguageChange }: NavigationProps) => {
                 </Button>
               </DropdownMenuTrigger>
               <DropdownMenuContent className="bg-popover z-50">
+                <DropdownMenuItem onClick={() => onLanguageChange("hr")}>
+                  Hrvatski
+                </DropdownMenuItem>
                 <DropdownMenuItem onClick={() => onLanguageChange("en")}>
                   English
                 </DropdownMenuItem>
@@ -83,6 +92,9 @@ const Navigation = ({ language, onLanguageChange }: NavigationProps) => {
                 </Button>
               </DropdownMenuTrigger>
               <DropdownMenuContent className="bg-popover z-50">
+                <DropdownMenuItem onClick={() => onLanguageChange("hr")}>
+                  Hrvatski
+                </DropdownMenuItem>
                 <DropdownMenuItem onClick={() => onLanguageChange("en")}>
                   English
                 </DropdownMenuItem>

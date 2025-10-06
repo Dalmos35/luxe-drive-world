@@ -9,6 +9,9 @@ interface BrandShowcaseProps {
 
 const BrandShowcase = ({ language }: BrandShowcaseProps) => {
   const translations = {
+    hr: {
+      title: "Premium Brendovi Koje Nudimo",
+    },
     en: {
       title: "Premium Brands We Carry",
     },
