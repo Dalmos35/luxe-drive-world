@@ -5,12 +5,12 @@ import { Calendar, Gauge, Fuel } from "lucide-react";
 import car1 from "@/assets/car-1.jpg";
 import car2 from "@/assets/car-2.jpg";
 import car3 from "@/assets/car-3.jpg";
-
 interface FeaturedCarsProps {
   language: string;
 }
-
-const FeaturedCars = ({ language }: FeaturedCarsProps) => {
+const FeaturedCars = ({
+  language
+}: FeaturedCarsProps) => {
   const translations = {
     hr: {
       title: "Premium Automobili",
@@ -19,7 +19,7 @@ const FeaturedCars = ({ language }: FeaturedCarsProps) => {
       mileage: "Kilometraža",
       fuel: "Gorivo",
       contact: "Kontaktirajte Nas",
-      certified: "Certificirano",
+      certified: "Certificirano"
     },
     en: {
       title: "Featured Inventory",
@@ -28,7 +28,7 @@ const FeaturedCars = ({ language }: FeaturedCarsProps) => {
       mileage: "Mileage",
       fuel: "Fuel",
       contact: "Contact Us",
-      certified: "Certified",
+      certified: "Certified"
     },
     de: {
       title: "Ausgewähltes Inventar",
@@ -37,47 +37,39 @@ const FeaturedCars = ({ language }: FeaturedCarsProps) => {
       mileage: "Kilometerstand",
       fuel: "Kraftstoff",
       contact: "Kontaktieren Sie uns",
-      certified: "Zertifiziert",
-    },
+      certified: "Zertifiziert"
+    }
   };
-
   const t = translations[language as keyof typeof translations];
-
-  const cars = [
-    {
-      id: 1,
-      image: car1,
-      brand: "Audi",
-      model: "A6 Quattro",
-      year: 2021,
-      price: "$45,900",
-      mileage: "28,000 km",
-      fuel: language === "hr" ? "Dizel" : language === "en" ? "Diesel" : "Diesel",
-    },
-    {
-      id: 2,
-      image: car2,
-      brand: "BMW",
-      model: "5 Series",
-      year: 2022,
-      price: "$52,900",
-      mileage: "18,000 km",
-      fuel: language === "hr" ? "Benzin" : language === "en" ? "Petrol" : "Benzin",
-    },
-    {
-      id: 3,
-      image: car3,
-      brand: "Mercedes-Benz",
-      model: "E-Class",
-      year: 2021,
-      price: "$48,900",
-      mileage: "32,000 km",
-      fuel: language === "en" ? "Hybrid" : "Hybrid",
-    },
-  ];
-
-  return (
-    <section id="inventory" className="py-20">
+  const cars = [{
+    id: 1,
+    image: car1,
+    brand: "Audi",
+    model: "A6 Quattro",
+    year: 2021,
+    price: "$45,900",
+    mileage: "28,000 km",
+    fuel: language === "hr" ? "Dizel" : language === "en" ? "Diesel" : "Diesel"
+  }, {
+    id: 2,
+    image: car2,
+    brand: "BMW",
+    model: "5 Series",
+    year: 2022,
+    price: "$52,900",
+    mileage: "18,000 km",
+    fuel: language === "hr" ? "Benzin" : language === "en" ? "Petrol" : "Benzin"
+  }, {
+    id: 3,
+    image: car3,
+    brand: "Mercedes-Benz",
+    model: "E-Class",
+    year: 2021,
+    price: "$48,900",
+    mileage: "32,000 km",
+    fuel: language === "en" ? "Hybrid" : "Hybrid"
+  }];
+  return <section id="inventory" className="py-20">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold mb-4 text-foreground">
@@ -87,20 +79,10 @@ const FeaturedCars = ({ language }: FeaturedCarsProps) => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
-          {cars.map((car) => (
-            <Card
-              key={car.id}
-              className="overflow-hidden hover:shadow-[var(--shadow-premium)] transition-all duration-300 group bg-card"
-            >
+          {cars.map(car => <Card key={car.id} className="overflow-hidden hover:shadow-[var(--shadow-premium)] transition-all duration-300 group bg-card">
               <div className="relative overflow-hidden">
-                <img
-                  src={car.image}
-                  alt={`${car.brand} ${car.model}`}
-                  className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-                <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
-                  {t.certified}
-                </Badge>
+                <img src={car.image} alt={`${car.brand} ${car.model}`} className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" />
+                
               </div>
               <CardContent className="p-6">
                 <h3 className="text-2xl font-bold mb-2 text-foreground">
@@ -133,12 +115,9 @@ const FeaturedCars = ({ language }: FeaturedCarsProps) => {
                   {t.contact}
                 </Button>
               </CardFooter>
-            </Card>
-          ))}
+            </Card>)}
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default FeaturedCars;
