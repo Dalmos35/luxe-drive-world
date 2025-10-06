@@ -3,6 +3,8 @@ import bmwLogo from "@/assets/bmw-logo.jpg";
 import mercedesLogo from "@/assets/mercedes-logo.jpg";
 import volvoLogo from "@/assets/volvo-logo.jpg";
 import porscheLogo from "@/assets/porsche-logo.jpg";
+import { Facebook } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 interface BrandShowcaseProps {
   language: string;
@@ -50,6 +52,25 @@ const BrandShowcase = ({ language }: BrandShowcaseProps) => {
               />
             </div>
           ))}
+        </div>
+        
+        <div className="flex items-center justify-center gap-4 mt-12">
+          <Button
+            variant="outline"
+            size="lg"
+            className="gap-2"
+            onClick={() => window.open("https://www.facebook.com", "_blank")}
+          >
+            <Facebook className="h-5 w-5" />
+            Facebook
+          </Button>
+          <Button
+            variant="outline"
+            size="lg"
+            onClick={() => window.open("https://www.njuskalo.hr", "_blank")}
+          >
+            Njuškalo
+          </Button>
         </div>
       </div>
     </section>
