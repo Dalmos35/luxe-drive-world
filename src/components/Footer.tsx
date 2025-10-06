@@ -1,3 +1,5 @@
+import logo from "@/assets/logo.png";
+
 interface FooterProps {
   language: string;
 }
@@ -24,9 +26,7 @@ const Footer = ({ language }: FooterProps) => {
     <footer className="bg-secondary/50 border-t border-border py-8">
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-          <div className="text-2xl font-bold text-accent">
-            Navi<span className="text-foreground">Motion</span>
-          </div>
+          <img src={logo} alt="NaviMotion" className="h-10" />
           <div className="text-center md:text-left">
             <p className="text-muted-foreground">{t.description}</p>
             <p className="text-sm text-muted-foreground mt-2">
