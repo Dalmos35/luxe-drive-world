@@ -15,7 +15,7 @@ const Contact = ({ language }: ContactProps) => {
       email: "Email",
       address: "Adresa",
       phoneValue: "+385 (0) 1 234 5678",
-      emailValue: "info@premiummotors.hr",
+      emailValue: "info@navimotion.co",
       addressValue: "Gajeva, 21000 Split, Hrvatska",
     },
     en: {
@@ -26,7 +26,7 @@ const Contact = ({ language }: ContactProps) => {
       email: "Email",
       address: "Address",
       phoneValue: "+1 (555) 123-4567",
-      emailValue: "info@premiummotors.com",
+      emailValue: "info@navimotion.co",
       addressValue: "123 Luxury Auto Lane, Premium City, PC 12345",
     },
     de: {
@@ -37,7 +37,7 @@ const Contact = ({ language }: ContactProps) => {
       email: "E-Mail",
       address: "Adresse",
       phoneValue: "+49 (0) 123 456789",
-      emailValue: "info@premiummotors.de",
+      emailValue: "info@navimotion.co",
       addressValue: "Luxury Auto Straße 123, Premium Stadt, 12345",
     },
   };
