@@ -12,7 +12,7 @@ const Hero = ({ language }: HeroProps) => {
   
   const translations = {
     hr: {
-      title: "Premium Automobili",
+      title: "Premium Luksuzni Automobili",
       subtitle: "Doživite Luksuz po Nepobjedivim Cijenama",
       description:
         "Otkrijte našu ekskluzivnu kolekciju certificiranih polovnih vozila Audi, BMW, Mercedes-Benz i Volvo. Svaki automobil je pažljivo pregledan i dolazi s našom garancijom kvalitete.",
