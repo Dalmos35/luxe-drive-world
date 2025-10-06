@@ -9,7 +9,7 @@ interface HeroProps {
 const Hero = ({ language }: HeroProps) => {
   const translations = {
     hr: {
-      title: "Premium Polovni Automobili",
+      title: "Premium Automobili",
       subtitle: "Doživite Luksuz po Nepobjedivim Cijenama",
       description:
         "Otkrijte našu ekskluzivnu kolekciju certificiranih polovnih vozila Audi, BMW, Mercedes-Benz i Volvo. Svaki automobil je pažljivo pregledan i dolazi s našom garancijom kvalitete.",
