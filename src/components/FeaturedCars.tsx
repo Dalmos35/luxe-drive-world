@@ -8,6 +8,13 @@ import { useState } from "react";
 import car1 from "@/assets/car-1.jpg";
 import car2 from "@/assets/car-2.jpg";
 import car3 from "@/assets/car-3.jpg";
+import mercedesFront from "@/assets/mercedes-front.jpg";
+import mercedesFront2 from "@/assets/mercedes-front-2.jpg";
+import mercedesRear from "@/assets/mercedes-rear.jpg";
+import mercedesTrunk from "@/assets/mercedes-trunk.jpg";
+import mercedesTrunkOpen from "@/assets/mercedes-trunk-open.jpg";
+import mercedesInterior from "@/assets/mercedes-interior.jpg";
+import mercedesDashboard from "@/assets/mercedes-dashboard.jpg";
 interface FeaturedCarsProps {
   language: string;
 }
@@ -132,13 +139,25 @@ const FeaturedCars = ({
             <Carousel className="w-full">
               <CarouselContent>
                 <CarouselItem>
-                  <img src={car3} alt="Mercedes-Benz GLC 300e - View 1" className="w-full h-[500px] object-cover rounded-lg" />
+                  <img src={mercedesFront} alt="Mercedes-Benz GLC 300e - Front View" className="w-full h-[500px] object-cover rounded-lg" />
                 </CarouselItem>
                 <CarouselItem>
-                  <img src={car3} alt="Mercedes-Benz GLC 300e - View 2" className="w-full h-[500px] object-cover rounded-lg" />
+                  <img src={mercedesFront2} alt="Mercedes-Benz GLC 300e - Front View 2" className="w-full h-[500px] object-cover rounded-lg" />
                 </CarouselItem>
                 <CarouselItem>
-                  <img src={car3} alt="Mercedes-Benz GLC 300e - View 3" className="w-full h-[500px] object-cover rounded-lg" />
+                  <img src={mercedesRear} alt="Mercedes-Benz GLC 300e - Rear View" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={mercedesTrunkOpen} alt="Mercedes-Benz GLC 300e - Trunk Open" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={mercedesTrunk} alt="Mercedes-Benz GLC 300e - Charging Cable" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={mercedesInterior} alt="Mercedes-Benz GLC 300e - Interior" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={mercedesDashboard} alt="Mercedes-Benz GLC 300e - Dashboard" className="w-full h-[500px] object-cover rounded-lg" />
                 </CarouselItem>
               </CarouselContent>
               <CarouselPrevious />
