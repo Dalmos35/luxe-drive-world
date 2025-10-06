@@ -4,14 +4,22 @@ import Footer from "@/components/Footer";
 import { Card, CardContent, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { Dialog, DialogContent } from "@/components/ui/dialog";
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import { Calendar, Gauge, Fuel } from "lucide-react";
 import car1 from "@/assets/car-1.jpg";
 import car2 from "@/assets/car-2.jpg";
-import car3 from "@/assets/car-3.jpg";
 import porscheMacan from "@/assets/porsche-macan.jpg";
+import mercedesFrontNew from "@/assets/mercedes-front-new.jpg";
+import mercedesFrontNew2 from "@/assets/mercedes-front-new-2.jpg";
+import mercedesRearNew from "@/assets/mercedes-rear-new.jpg";
+import mercedesTrunkOpenNew from "@/assets/mercedes-trunk-open-new.jpg";
+import mercedesDashboardNew from "@/assets/mercedes-dashboard-new.jpg";
+import mercedesDisplay from "@/assets/mercedes-display.jpg";
 
 const Automobili = () => {
   const [language, setLanguage] = useState("hr");
+  const [galleryOpen, setGalleryOpen] = useState(false);
 
   const translations = {
     hr: {
@@ -49,7 +57,7 @@ const Automobili = () => {
       brand: "Audi",
       model: "A6 Quattro",
       year: 2021,
-      price: "€45,900",
+      price: "-",
       mileage: "28,000 km",
       fuel: language === "hr" ? "Dizel" : language === "en" ? "Diesel" : "Diesel",
     },
@@ -59,19 +67,19 @@ const Automobili = () => {
       brand: "BMW",
       model: "5 Series",
       year: 2022,
-      price: "€52,900",
+      price: "-",
       mileage: "18,000 km",
       fuel: language === "hr" ? "Benzin" : language === "en" ? "Petrol" : "Benzin",
     },
     {
       id: 3,
-      image: car3,
+      image: mercedesFrontNew,
       brand: "Mercedes-Benz",
-      model: "E-Class",
+      model: "GLC 300e",
       year: 2021,
-      price: "€48,900",
-      mileage: "32,000 km",
-      fuel: language === "hr" ? "Hybrid" : "Hybrid",
+      price: "€40,000",
+      mileage: "102,920 km",
+      fuel: language === "hr" ? "Plug In Hibrid Benzin/Struja" : language === "en" ? "Plug-In Hybrid Petrol/Electric" : "Plug-In Hybrid Benzin/Strom",
     },
     {
       id: 4,
@@ -108,11 +116,19 @@ const Automobili = () => {
                   <img
                     src={car.image}
                     alt={`${car.brand} ${car.model}`}
-                    className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                    className={`w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500 ${car.id === 3 ? 'cursor-pointer' : ''}`}
+                    onClick={() => car.id === 3 && setGalleryOpen(true)}
                   />
-                  <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
-                    U Dolasku
-                  </Badge>
+                  {(car.id === 1 || car.id === 2 || car.id === 4) && (
+                    <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
+                      U Dolasku
+                    </Badge>
+                  )}
+                  {car.id === 3 && (
+                    <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
+                      Dostupno
+                    </Badge>
+                  )}
                 </div>
                 <CardContent className="p-6">
                   <h3 className="text-2xl font-bold mb-2 text-foreground">
@@ -149,6 +165,35 @@ const Automobili = () => {
             ))}
           </div>
         </div>
+
+        <Dialog open={galleryOpen} onOpenChange={setGalleryOpen}>
+          <DialogContent className="max-w-4xl">
+            <Carousel className="w-full">
+              <CarouselContent>
+                <CarouselItem>
+                  <img src={mercedesFrontNew} alt="Mercedes-Benz GLC 300e - Front View" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={mercedesFrontNew2} alt="Mercedes-Benz GLC 300e - Front View 2" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={mercedesRearNew} alt="Mercedes-Benz GLC 300e - Rear View" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={mercedesTrunkOpenNew} alt="Mercedes-Benz GLC 300e - Trunk Open" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={mercedesDashboardNew} alt="Mercedes-Benz GLC 300e - Dashboard" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={mercedesDisplay} alt="Mercedes-Benz GLC 300e - Display Screen" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+              </CarouselContent>
+              <CarouselPrevious />
+              <CarouselNext />
+            </Carousel>
+          </DialogContent>
+        </Dialog>
       </main>
 
       <Footer language={language} />
