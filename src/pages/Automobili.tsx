@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
-import { Calendar, Gauge, Fuel, Facebook } from "lucide-react";
+import { Calendar, Gauge, Fuel, Facebook, Phone } from "lucide-react";
 import car1 from "@/assets/car-1.jpg";
 import car2 from "@/assets/car-2.jpg";
 import porscheMacan from "@/assets/porsche-macan.jpg";
@@ -157,8 +157,12 @@ const Automobili = () => {
                   </div>
                 </CardContent>
                 <CardFooter className="p-6 pt-0">
-                  <Button className="w-full bg-accent text-accent-foreground hover:bg-accent/90">
-                    {t.contact}
+                  <Button 
+                    className="w-full bg-accent text-accent-foreground hover:bg-accent/90 gap-2"
+                    onClick={() => window.location.href = "tel:+385915491899"}
+                  >
+                    <Phone className="h-4 w-4" />
+                    {t.contact} +385 91 549 1899
                   </Button>
                 </CardFooter>
               </Card>
