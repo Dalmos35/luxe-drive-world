@@ -99,14 +99,9 @@ const FeaturedCars = ({
                   onClick={() => car.id === 3 && setGalleryOpen(true)}
                 />
                 {car.id === 3 && (
-                  <>
-                    <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
-                      Dostupno
-                    </Badge>
-                    <Badge className="absolute top-4 left-4 bg-primary text-primary-foreground">
-                      U dolasku
-                    </Badge>
-                  </>
+                  <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
+                    U dolasku
+                  </Badge>
                 )}
               </div>
               <CardContent className="p-6">
