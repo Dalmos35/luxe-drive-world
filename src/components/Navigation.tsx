@@ -20,7 +20,7 @@ const Navigation = ({ language, onLanguageChange }: NavigationProps) => {
   const translations = {
     hr: {
       home: "Početna",
-      inventory: "Inventar",
+      inventory: "Automobili",
       about: "O Nama",
       contact: "Kontakt",
     },
