@@ -1,7 +1,10 @@
 import { Card, CardContent, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { Dialog, DialogContent } from "@/components/ui/dialog";
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import { Calendar, Gauge, Fuel } from "lucide-react";
+import { useState } from "react";
 import car1 from "@/assets/car-1.jpg";
 import car2 from "@/assets/car-2.jpg";
 import car3 from "@/assets/car-3.jpg";
@@ -11,6 +14,7 @@ interface FeaturedCarsProps {
 const FeaturedCars = ({
   language
 }: FeaturedCarsProps) => {
+  const [galleryOpen, setGalleryOpen] = useState(false);
   const translations = {
     hr: {
       title: "Premium Automobili",
@@ -81,7 +85,12 @@ const FeaturedCars = ({
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
           {cars.map(car => <Card key={car.id} className="overflow-hidden hover:shadow-[var(--shadow-premium)] transition-all duration-300 group bg-card">
               <div className="relative overflow-hidden">
-                <img src={car.image} alt={`${car.brand} ${car.model}`} className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" />
+                <img 
+                  src={car.image} 
+                  alt={`${car.brand} ${car.model}`} 
+                  className={`w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500 ${car.id === 3 ? 'cursor-pointer' : ''}`}
+                  onClick={() => car.id === 3 && setGalleryOpen(true)}
+                />
                 {car.id === 3 && <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
                     Dostupno
                   </Badge>}
@@ -117,6 +126,26 @@ const FeaturedCars = ({
               </CardFooter>
             </Card>)}
         </div>
+
+        <Dialog open={galleryOpen} onOpenChange={setGalleryOpen}>
+          <DialogContent className="max-w-4xl">
+            <Carousel className="w-full">
+              <CarouselContent>
+                <CarouselItem>
+                  <img src={car3} alt="Mercedes-Benz GLC 300e - View 1" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={car3} alt="Mercedes-Benz GLC 300e - View 2" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={car3} alt="Mercedes-Benz GLC 300e - View 3" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+              </CarouselContent>
+              <CarouselPrevious />
+              <CarouselNext />
+            </Carousel>
+          </DialogContent>
+        </Dialog>
       </div>
     </section>;
 };
