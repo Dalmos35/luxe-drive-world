@@ -63,7 +63,7 @@ const FeaturedCars = ({
     id: 3,
     image: car3,
     brand: "Mercedes-Benz",
-    model: "E-Class",
+    model: "GLC 300e",
     year: 2021,
     price: "€48,900",
     mileage: "32,000 km",
