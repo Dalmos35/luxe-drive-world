@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 import heroImage from "@/assets/hero-car.jpg";
 
 interface HeroProps {
@@ -7,6 +8,8 @@ interface HeroProps {
 }
 
 const Hero = ({ language }: HeroProps) => {
+  const navigate = useNavigate();
+  
   const translations = {
     hr: {
       title: "Premium Automobili",
@@ -60,9 +63,7 @@ const Hero = ({ language }: HeroProps) => {
           <Button
             size="lg"
             className="bg-accent text-accent-foreground hover:bg-accent/90 gap-2 group"
-            onClick={() =>
-              document.getElementById("inventory")?.scrollIntoView({ behavior: "smooth" })
-            }
+            onClick={() => navigate("/automobili")}
           >
             {t.cta}
             <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />

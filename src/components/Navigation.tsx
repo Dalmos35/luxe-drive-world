@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Languages, Menu, X } from "lucide-react";
 import {
@@ -48,12 +49,12 @@ const Navigation = ({ language, onLanguageChange }: NavigationProps) => {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-8">
-            <a href="#home" className="text-foreground hover:text-accent transition-colors">
+            <Link to="/" className="text-foreground hover:text-accent transition-colors">
               {t.home}
-            </a>
-            <a href="#inventory" className="text-foreground hover:text-accent transition-colors">
+            </Link>
+            <Link to="/automobili" className="text-foreground hover:text-accent transition-colors">
               {t.inventory}
-            </a>
+            </Link>
             <a href="#about" className="text-foreground hover:text-accent transition-colors">
               {t.about}
             </a>
@@ -110,20 +111,20 @@ const Navigation = ({ language, onLanguageChange }: NavigationProps) => {
         {/* Mobile Menu */}
         {mobileMenuOpen && (
           <div className="md:hidden mt-4 pb-4 flex flex-col gap-4 animate-fade-in">
-            <a
-              href="#home"
+            <Link
+              to="/"
               className="text-foreground hover:text-accent transition-colors"
               onClick={() => setMobileMenuOpen(false)}
             >
               {t.home}
-            </a>
-            <a
-              href="#inventory"
+            </Link>
+            <Link
+              to="/automobili"
               className="text-foreground hover:text-accent transition-colors"
               onClick={() => setMobileMenuOpen(false)}
             >
               {t.inventory}
-            </a>
+            </Link>
             <a
               href="#about"
               className="text-foreground hover:text-accent transition-colors"
