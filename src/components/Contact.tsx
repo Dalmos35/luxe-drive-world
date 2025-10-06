@@ -14,7 +14,7 @@ const Contact = ({ language }: ContactProps) => {
       phone: "Telefon",
       email: "Email",
       address: "Adresa",
-      phoneValue: "+385 (0) 1 234 5678",
+      phoneValue: "+385 (0) 91 549 1899",
       emailValue: "info@navimotion.co",
       addressValue: "Gajeva, 21000 Split, Hrvatska",
     },
