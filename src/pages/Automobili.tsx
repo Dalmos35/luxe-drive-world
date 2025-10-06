@@ -8,6 +8,7 @@ import { Calendar, Gauge, Fuel } from "lucide-react";
 import car1 from "@/assets/car-1.jpg";
 import car2 from "@/assets/car-2.jpg";
 import car3 from "@/assets/car-3.jpg";
+import porscheMacan from "@/assets/porsche-macan.jpg";
 
 const Automobili = () => {
   const [language, setLanguage] = useState("hr");
@@ -71,6 +72,16 @@ const Automobili = () => {
       price: "€48,900",
       mileage: "32,000 km",
       fuel: language === "hr" ? "Hybrid" : "Hybrid",
+    },
+    {
+      id: 4,
+      image: porscheMacan,
+      brand: "Porsche",
+      model: "Macan",
+      year: 2020,
+      price: "-",
+      mileage: "45,000 km",
+      fuel: language === "hr" ? "Benzin" : language === "en" ? "Petrol" : "Benzin",
     },
   ];
 
