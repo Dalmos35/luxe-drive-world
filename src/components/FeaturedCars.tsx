@@ -7,6 +7,7 @@ import { Calendar, Gauge, Fuel } from "lucide-react";
 import { useState } from "react";
 import car1 from "@/assets/car-1.jpg";
 import car2 from "@/assets/car-2.jpg";
+import porscheMacan from "@/assets/porsche-macan.jpg";
 import mercedesFrontNew from "@/assets/mercedes-front-new.jpg";
 import mercedesFrontNew2 from "@/assets/mercedes-front-new-2.jpg";
 import mercedesRearNew from "@/assets/mercedes-rear-new.jpg";
@@ -77,6 +78,15 @@ const FeaturedCars = ({
     price: "€40,000",
     mileage: "102,920 km",
     fuel: language === "hr" ? "Plug In Hibrid Benzin/Struja" : language === "en" ? "Plug-In Hybrid Petrol/Electric" : "Plug-In Hybrid Benzin/Strom"
+  }, {
+    id: 4,
+    image: porscheMacan,
+    brand: "Porsche",
+    model: "Macan",
+    year: 2020,
+    price: "-",
+    mileage: "45,000 km",
+    fuel: language === "hr" ? "Benzin" : language === "en" ? "Petrol" : "Benzin"
   }];
   return <section id="inventory" className="py-20">
       <div className="container mx-auto px-4">
@@ -91,7 +101,7 @@ const FeaturedCars = ({
           {cars.map(car => <Card key={car.id} className="overflow-hidden hover:shadow-[var(--shadow-premium)] transition-all duration-300 group bg-card">
               <div className="relative overflow-hidden">
                 <img src={car.image} alt={`${car.brand} ${car.model}`} className={`w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500 ${car.id === 3 ? 'cursor-pointer' : ''}`} onClick={() => car.id === 3 && setGalleryOpen(true)} />
-                {(car.id === 1 || car.id === 2) && (
+                {(car.id === 1 || car.id === 2 || car.id === 4) && (
                   <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
                     U Dolasku
                   </Badge>
