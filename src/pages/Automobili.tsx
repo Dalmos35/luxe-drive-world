@@ -52,6 +52,16 @@ const Automobili = () => {
 
   const cars = [
     {
+      id: 3,
+      image: mercedesFrontNew,
+      brand: "Mercedes-Benz",
+      model: "GLC 300e",
+      year: 2021,
+      price: "€40,000",
+      mileage: "102,920 km",
+      fuel: language === "hr" ? "Plug In Hibrid Benzin/Struja" : language === "en" ? "Plug-In Hybrid Petrol/Electric" : "Plug-In Hybrid Benzin/Strom",
+    },
+    {
       id: 1,
       image: car1,
       brand: "Audi",
@@ -70,16 +80,6 @@ const Automobili = () => {
       price: "-",
       mileage: "18,000 km",
       fuel: language === "hr" ? "Benzin" : language === "en" ? "Petrol" : "Benzin",
-    },
-    {
-      id: 3,
-      image: mercedesFrontNew,
-      brand: "Mercedes-Benz",
-      model: "GLC 300e",
-      year: 2021,
-      price: "€40,000",
-      mileage: "102,920 km",
-      fuel: language === "hr" ? "Plug In Hibrid Benzin/Struja" : language === "en" ? "Plug-In Hybrid Petrol/Electric" : "Plug-In Hybrid Benzin/Strom",
     },
     {
       id: 4,
