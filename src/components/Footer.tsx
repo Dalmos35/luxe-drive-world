@@ -25,12 +25,12 @@ const Footer = ({ language }: FooterProps) => {
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
           <div className="text-2xl font-bold text-accent">
-            Premium<span className="text-foreground">Motors</span>
+            Navi<span className="text-foreground">Motion</span>
           </div>
           <div className="text-center md:text-left">
             <p className="text-muted-foreground">{t.description}</p>
             <p className="text-sm text-muted-foreground mt-2">
-              © {new Date().getFullYear()} PremiumMotors. {t.rights}
+              © {new Date().getFullYear()} NaviMotion. {t.rights}
             </p>
           </div>
         </div>

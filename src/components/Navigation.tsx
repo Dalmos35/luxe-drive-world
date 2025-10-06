@@ -44,7 +44,7 @@ const Navigation = ({ language, onLanguageChange }: NavigationProps) => {
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           <div className="text-2xl font-bold text-accent">
-            Premium<span className="text-foreground">Motors</span>
+            Navi<span className="text-foreground">Motion</span>
           </div>
 
           {/* Desktop Navigation */}
