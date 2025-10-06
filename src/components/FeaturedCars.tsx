@@ -47,7 +47,7 @@ const FeaturedCars = ({
     brand: "Audi",
     model: "A6 Quattro",
     year: 2021,
-    price: "$45,900",
+    price: "€45,900",
     mileage: "28,000 km",
     fuel: language === "hr" ? "Dizel" : language === "en" ? "Diesel" : "Diesel"
   }, {
@@ -56,7 +56,7 @@ const FeaturedCars = ({
     brand: "BMW",
     model: "5 Series",
     year: 2022,
-    price: "$52,900",
+    price: "€52,900",
     mileage: "18,000 km",
     fuel: language === "hr" ? "Benzin" : language === "en" ? "Petrol" : "Benzin"
   }, {
@@ -65,7 +65,7 @@ const FeaturedCars = ({
     brand: "Mercedes-Benz",
     model: "E-Class",
     year: 2021,
-    price: "$48,900",
+    price: "€48,900",
     mileage: "32,000 km",
     fuel: language === "en" ? "Hybrid" : "Hybrid"
   }];
