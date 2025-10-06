@@ -92,17 +92,13 @@ const FeaturedCars = ({
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
           {cars.map(car => <Card key={car.id} className="overflow-hidden hover:shadow-[var(--shadow-premium)] transition-all duration-300 group bg-card">
               <div className="relative overflow-hidden">
-                <img 
-                  src={car.image} 
-                  alt={`${car.brand} ${car.model}`} 
-                  className={`w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500 ${car.id === 3 ? 'cursor-pointer' : ''}`}
-                  onClick={() => car.id === 3 && setGalleryOpen(true)}
-                />
-                {car.id === 3 && (
-                  <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
-                    U dolasku
-                  </Badge>
-                )}
+                <img src={car.image} alt={`${car.brand} ${car.model}`} className={`w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500 ${car.id === 3 ? 'cursor-pointer' : ''}`} onClick={() => car.id === 3 && setGalleryOpen(true)} />
+                {car.id === 3 && <>
+                    <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
+                      Dostupno
+                    </Badge>
+                    
+                  </>}
               </div>
               <CardContent className="p-6">
                 <h3 className="text-2xl font-bold mb-2 text-foreground">
