@@ -76,9 +76,6 @@ const Navigation = ({ language, onLanguageChange }: NavigationProps) => {
                 <DropdownMenuItem onClick={() => onLanguageChange("en")}>
                   English
                 </DropdownMenuItem>
-                <DropdownMenuItem onClick={() => onLanguageChange("de")}>
-                  Deutsch
-                </DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
           </div>
@@ -97,9 +94,6 @@ const Navigation = ({ language, onLanguageChange }: NavigationProps) => {
                 </DropdownMenuItem>
                 <DropdownMenuItem onClick={() => onLanguageChange("en")}>
                   English
-                </DropdownMenuItem>
-                <DropdownMenuItem onClick={() => onLanguageChange("de")}>
-                  Deutsch
                 </DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
