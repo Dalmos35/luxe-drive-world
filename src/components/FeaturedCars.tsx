@@ -1,27 +1,17 @@
 import { Card, CardContent, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
-import { Dialog, DialogContent } from "@/components/ui/dialog";
-import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
+
 import { Calendar, Gauge, Fuel } from "lucide-react";
-import { useState } from "react";
+
 import car1 from "@/assets/car-1.jpg";
 import car2 from "@/assets/car-2.jpg";
-import car3 from "@/assets/car-3.jpg";
-import mercedesFront from "@/assets/mercedes-front.jpg";
-import mercedesFront2 from "@/assets/mercedes-front-2.jpg";
-import mercedesRear from "@/assets/mercedes-rear.jpg";
-import mercedesTrunk from "@/assets/mercedes-trunk.jpg";
-import mercedesTrunkOpen from "@/assets/mercedes-trunk-open.jpg";
-import mercedesInterior from "@/assets/mercedes-interior.jpg";
-import mercedesDashboard from "@/assets/mercedes-dashboard.jpg";
 interface FeaturedCarsProps {
   language: string;
 }
 const FeaturedCars = ({
   language
 }: FeaturedCarsProps) => {
-  const [galleryOpen, setGalleryOpen] = useState(false);
+  
   const translations = {
     hr: {
       title: "Premium Automobili",
@@ -70,15 +60,6 @@ const FeaturedCars = ({
     price: "€52,900",
     mileage: "18,000 km",
     fuel: language === "hr" ? "Benzin" : language === "en" ? "Petrol" : "Benzin"
-  }, {
-    id: 3,
-    image: car3,
-    brand: "Mercedes-Benz",
-    model: "GLC 300e",
-    year: 2021,
-    price: "€40,000",
-    mileage: "102,920 km",
-    fuel: language === "hr" ? "Plug In Hibrid Benzin/Struja" : language === "en" ? "Plug-In Hybrid Petrol/Electric" : "Plug-In Hybrid Benzin/Strom"
   }];
   return <section id="inventory" className="py-20">
       <div className="container mx-auto px-4">
@@ -92,13 +73,7 @@ const FeaturedCars = ({
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
           {cars.map(car => <Card key={car.id} className="overflow-hidden hover:shadow-[var(--shadow-premium)] transition-all duration-300 group bg-card">
               <div className="relative overflow-hidden">
-                <img src={car.image} alt={`${car.brand} ${car.model}`} className={`w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500 ${car.id === 3 ? 'cursor-pointer' : ''}`} onClick={() => car.id === 3 && setGalleryOpen(true)} />
-                {car.id === 3 && <>
-                    <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
-                      Dostupno
-                    </Badge>
-                    
-                  </>}
+                <img src={car.image} alt={`${car.brand} ${car.model}`} className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" />
               </div>
               <CardContent className="p-6">
                 <h3 className="text-2xl font-bold mb-2 text-foreground">
@@ -131,38 +106,6 @@ const FeaturedCars = ({
               </CardFooter>
             </Card>)}
         </div>
-
-        <Dialog open={galleryOpen} onOpenChange={setGalleryOpen}>
-          <DialogContent className="max-w-4xl">
-            <Carousel className="w-full">
-              <CarouselContent>
-                <CarouselItem>
-                  <img src={mercedesFront} alt="Mercedes-Benz GLC 300e - Front View" className="w-full h-[500px] object-cover rounded-lg" />
-                </CarouselItem>
-                <CarouselItem>
-                  <img src={mercedesFront2} alt="Mercedes-Benz GLC 300e - Front View 2" className="w-full h-[500px] object-cover rounded-lg" />
-                </CarouselItem>
-                <CarouselItem>
-                  <img src={mercedesRear} alt="Mercedes-Benz GLC 300e - Rear View" className="w-full h-[500px] object-cover rounded-lg" />
-                </CarouselItem>
-                <CarouselItem>
-                  <img src={mercedesTrunkOpen} alt="Mercedes-Benz GLC 300e - Trunk Open" className="w-full h-[500px] object-cover rounded-lg" />
-                </CarouselItem>
-                <CarouselItem>
-                  <img src={mercedesTrunk} alt="Mercedes-Benz GLC 300e - Charging Cable" className="w-full h-[500px] object-cover rounded-lg" />
-                </CarouselItem>
-                <CarouselItem>
-                  <img src={mercedesInterior} alt="Mercedes-Benz GLC 300e - Interior" className="w-full h-[500px] object-cover rounded-lg" />
-                </CarouselItem>
-                <CarouselItem>
-                  <img src={mercedesDashboard} alt="Mercedes-Benz GLC 300e - Dashboard" className="w-full h-[500px] object-cover rounded-lg" />
-                </CarouselItem>
-              </CarouselContent>
-              <CarouselPrevious />
-              <CarouselNext />
-            </Carousel>
-          </DialogContent>
-        </Dialog>
       </div>
     </section>;
 };
