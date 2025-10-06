@@ -83,7 +83,7 @@ const FeaturedCars = ({
               <div className="relative overflow-hidden">
                 <img src={car.image} alt={`${car.brand} ${car.model}`} className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" />
                 <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
-                  U Dolasku
+                  Dostupno
                 </Badge>
               </div>
               <CardContent className="p-6">
