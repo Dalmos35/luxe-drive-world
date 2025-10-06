@@ -67,7 +67,7 @@ const FeaturedCars = ({
     year: 2021,
     price: "€40,000",
     mileage: "102,920 km",
-    fuel: language === "en" ? "Hybrid" : "Hybrid"
+    fuel: language === "hr" ? "Plug In Hibrid Benzin/Struja" : language === "en" ? "Plug-In Hybrid Petrol/Electric" : "Plug-In Hybrid Benzin/Strom"
   }];
   return <section id="inventory" className="py-20">
       <div className="container mx-auto px-4">
