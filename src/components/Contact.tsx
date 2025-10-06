@@ -16,7 +16,7 @@ const Contact = ({ language }: ContactProps) => {
       address: "Adresa",
       phoneValue: "+385 (0) 1 234 5678",
       emailValue: "info@premiummotors.hr",
-      addressValue: "Luksuzna Auto Ulica 123, Zagreb, 10000",
+      addressValue: "Gajeva, 21000 Split, Hrvatska",
     },
     en: {
       title: "Get in Touch",
