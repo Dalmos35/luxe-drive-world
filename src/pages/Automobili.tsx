@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
-import { Calendar, Gauge, Fuel } from "lucide-react";
+import { Calendar, Gauge, Fuel, Facebook } from "lucide-react";
 import car1 from "@/assets/car-1.jpg";
 import car2 from "@/assets/car-2.jpg";
 import porscheMacan from "@/assets/porsche-macan.jpg";
@@ -163,6 +163,25 @@ const Automobili = () => {
                 </CardFooter>
               </Card>
             ))}
+          </div>
+
+          <div className="flex items-center justify-center gap-4 mt-12">
+            <Button
+              variant="outline"
+              size="lg"
+              className="gap-2"
+              onClick={() => window.open("https://www.facebook.com", "_blank")}
+            >
+              <Facebook className="h-5 w-5" />
+              Facebook
+            </Button>
+            <Button
+              variant="outline"
+              size="lg"
+              onClick={() => window.open("https://www.njuskalo.hr", "_blank")}
+            >
+              Njuškalo
+            </Button>
           </div>
         </div>
 
