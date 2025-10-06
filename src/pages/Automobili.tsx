@@ -174,7 +174,7 @@ const Automobili = () => {
               variant="outline"
               size="lg"
               className="gap-2"
-              onClick={() => window.open("https://www.facebook.com", "_blank")}
+              onClick={() => window.open("https://www.facebook.com/permalink.php?story_fbid=pfbid0ksUVvxKfkuy4Hw8LWXhCawuYRg24nie42FFT8EUGPpBSpTK6opXdH3zMUxKHcRUPl&id=61581104423446", "_blank")}
             >
               <Facebook className="h-5 w-5" />
               Facebook
