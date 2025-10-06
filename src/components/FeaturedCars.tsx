@@ -56,7 +56,7 @@ const FeaturedCars = ({
     brand: "Audi",
     model: "A6 Quattro",
     year: 2021,
-    price: "€45,900",
+    price: "-",
     mileage: "28,000 km",
     fuel: language === "hr" ? "Dizel" : language === "en" ? "Diesel" : "Diesel"
   }, {
@@ -65,7 +65,7 @@ const FeaturedCars = ({
     brand: "BMW",
     model: "5 Series",
     year: 2022,
-    price: "€52,900",
+    price: "-",
     mileage: "18,000 km",
     fuel: language === "hr" ? "Benzin" : language === "en" ? "Petrol" : "Benzin"
   }, {
@@ -91,7 +91,7 @@ const FeaturedCars = ({
           {cars.map(car => <Card key={car.id} className="overflow-hidden hover:shadow-[var(--shadow-premium)] transition-all duration-300 group bg-card">
               <div className="relative overflow-hidden">
                 <img src={car.image} alt={`${car.brand} ${car.model}`} className={`w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500 ${car.id === 3 ? 'cursor-pointer' : ''}`} onClick={() => car.id === 3 && setGalleryOpen(true)} />
-                {car.id === 3 && (
+                {(car.id === 1 || car.id === 2 || car.id === 3) && (
                   <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
                     U Dolasku
                   </Badge>
