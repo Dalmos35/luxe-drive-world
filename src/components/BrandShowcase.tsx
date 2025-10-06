@@ -1,0 +1,54 @@
+import audiLogo from "@/assets/audi-logo.jpg";
+import bmwLogo from "@/assets/bmw-logo.jpg";
+import mercedesLogo from "@/assets/mercedes-logo.jpg";
+import volvoLogo from "@/assets/volvo-logo.jpg";
+
+interface BrandShowcaseProps {
+  language: string;
+}
+
+const BrandShowcase = ({ language }: BrandShowcaseProps) => {
+  const translations = {
+    en: {
+      title: "Premium Brands We Carry",
+    },
+    de: {
+      title: "Premium-Marken, die wir führen",
+    },
+  };
+
+  const t = translations[language as keyof typeof translations];
+
+  const brands = [
+    { name: "Audi", logo: audiLogo },
+    { name: "BMW", logo: bmwLogo },
+    { name: "Mercedes-Benz", logo: mercedesLogo },
+    { name: "Volvo", logo: volvoLogo },
+  ];
+
+  return (
+    <section className="py-20 bg-secondary/30">
+      <div className="container mx-auto px-4">
+        <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-foreground">
+          {t.title}
+        </h2>
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-5xl mx-auto">
+          {brands.map((brand) => (
+            <div
+              key={brand.name}
+              className="flex items-center justify-center p-8 bg-card rounded-lg hover:scale-105 transition-transform duration-300"
+            >
+              <img
+                src={brand.logo}
+                alt={brand.name}
+                className="w-full h-20 object-contain opacity-80 hover:opacity-100 transition-opacity"
+              />
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default BrandShowcase;

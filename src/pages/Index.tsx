@@ -1,12 +1,24 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { useState } from "react";
+import Navigation from "@/components/Navigation";
+import Hero from "@/components/Hero";
+import BrandShowcase from "@/components/BrandShowcase";
+import FeaturedCars from "@/components/FeaturedCars";
+import About from "@/components/About";
+import Contact from "@/components/Contact";
+import Footer from "@/components/Footer";
 
 const Index = () => {
+  const [language, setLanguage] = useState("en");
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
+    <div className="min-h-screen bg-background">
+      <Navigation language={language} onLanguageChange={setLanguage} />
+      <Hero language={language} />
+      <BrandShowcase language={language} />
+      <FeaturedCars language={language} />
+      <About language={language} />
+      <Contact language={language} />
+      <Footer language={language} />
     </div>
   );
 };
