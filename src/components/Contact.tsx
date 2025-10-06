@@ -1,11 +1,11 @@
 import { Button } from "@/components/ui/button";
 import { Phone, Mail, MapPin } from "lucide-react";
-
 interface ContactProps {
   language: string;
 }
-
-const Contact = ({ language }: ContactProps) => {
+const Contact = ({
+  language
+}: ContactProps) => {
   const translations = {
     hr: {
       title: "Kontaktirajte Nas",
@@ -16,7 +16,7 @@ const Contact = ({ language }: ContactProps) => {
       address: "Adresa",
       phoneValue: "+385 (0) 91 549 1899",
       emailValue: "info@navimotion.co",
-      addressValue: "Gajeva, 21000 Split, Hrvatska",
+      addressValue: "Gajeva, 21000 Split, Hrvatska"
     },
     en: {
       title: "Get in Touch",
@@ -27,7 +27,7 @@ const Contact = ({ language }: ContactProps) => {
       address: "Address",
       phoneValue: "+1 (555) 123-4567",
       emailValue: "info@navimotion.co",
-      addressValue: "123 Luxury Auto Lane, Premium City, PC 12345",
+      addressValue: "123 Luxury Auto Lane, Premium City, PC 12345"
     },
     de: {
       title: "Kontaktieren Sie uns",
@@ -38,14 +38,11 @@ const Contact = ({ language }: ContactProps) => {
       address: "Adresse",
       phoneValue: "+49 (0) 123 456789",
       emailValue: "info@navimotion.co",
-      addressValue: "Luxury Auto Straße 123, Premium Stadt, 12345",
-    },
+      addressValue: "Luxury Auto Straße 123, Premium Stadt, 12345"
+    }
   };
-
   const t = translations[language as keyof typeof translations];
-
-  return (
-    <section id="contact" className="py-20">
+  return <section id="contact" className="py-20">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-4 text-foreground">
@@ -71,17 +68,9 @@ const Contact = ({ language }: ContactProps) => {
             </div>
           </div>
 
-          <Button
-            size="lg"
-            className="bg-accent text-accent-foreground hover:bg-accent/90"
-            onClick={() => window.location.href = `mailto:${t.emailValue}`}
-          >
-            {t.cta}
-          </Button>
+          
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default Contact;
