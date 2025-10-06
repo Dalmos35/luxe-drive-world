@@ -13,7 +13,7 @@ interface FeaturedCarsProps {
 const FeaturedCars = ({ language }: FeaturedCarsProps) => {
   const translations = {
     hr: {
-      title: "Istaknuti Inventar",
+      title: "Premium Automobili",
       subtitle: "Ručno Odabrana Premium Vozila",
       year: "Godina",
       mileage: "Kilometraža",
