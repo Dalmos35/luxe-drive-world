@@ -65,7 +65,7 @@ const FeaturedCars = ({
     brand: "Mercedes-Benz",
     model: "GLC 300e",
     year: 2021,
-    price: "€48,900",
+    price: "€40,000",
     mileage: "32,000 km",
     fuel: language === "en" ? "Hybrid" : "Hybrid"
   }];
