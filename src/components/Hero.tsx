@@ -13,7 +13,7 @@ const Hero = ({ language }: HeroProps) => {
       subtitle: "Doživite Luksuz po Nepobjedivim Cijenama",
       description:
         "Otkrijte našu ekskluzivnu kolekciju certificiranih polovnih vozila Audi, BMW, Mercedes-Benz i Volvo. Svaki automobil je pažljivo pregledan i dolazi s našom garancijom kvalitete.",
-      cta: "Pogledaj Inventar",
+      cta: "Automobili",
     },
     en: {
       title: "Premium Used Cars",
