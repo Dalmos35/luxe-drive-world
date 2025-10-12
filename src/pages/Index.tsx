@@ -2,6 +2,7 @@ import { useState } from "react";
 import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import BrandShowcase from "@/components/BrandShowcase";
+import Services from "@/components/Services";
 import About from "@/components/About";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -14,6 +15,7 @@ const Index = () => {
       <Navigation language={language} onLanguageChange={setLanguage} />
       <Hero language={language} />
       <BrandShowcase language={language} />
+      <Services language={language} />
       <About language={language} />
       <Contact language={language} />
       <Footer language={language} />
