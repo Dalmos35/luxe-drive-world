@@ -27,6 +27,8 @@ const Footer = ({ language }: FooterProps) => {
           <div className="text-center md:text-left">
             <p className="font-semibold text-foreground">NaviMotion j.d.o.o.</p>
             <p className="text-sm text-muted-foreground">Gajeva 20, 21000 Split, Croatia</p>
+            <p className="text-sm text-muted-foreground">+385 91 549 1899</p>
+            <p className="text-sm text-muted-foreground">+385997568398</p>
           </div>
           <div className="text-center">
             <p className="font-semibold text-foreground mb-1">Bank Details</p>
