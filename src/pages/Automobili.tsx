@@ -29,6 +29,7 @@ const Automobili = () => {
       bullet2: "Jamstvo na povijest vozila i kilometražu",
       bullet3: "Jamstvo na 100% ispravnost pri preuzimanju",
       bullet4: "Mogućnost produljenja jamstva do 12 mjeseci",
+      bullet5: "Gratis polica osiguranja za nove klijente",
       footer: "Tražite specifičan model? Javite nam se – možda je u dolasku ili vam ga možemo dovesti kroz naš paket usluga uvoza vozila po narudžbi.",
       year: "Godina",
       mileage: "Kilometraža",
@@ -42,6 +43,7 @@ const Automobili = () => {
       bullet2: "Warranty on vehicle history and mileage",
       bullet3: "Warranty on 100% condition upon pickup",
       bullet4: "Possibility of extending warranty up to 12 months",
+      bullet5: "Free insurance policy for new clients",
       footer: "Looking for a specific model? Contact us – it may be arriving or we can bring it through our custom vehicle import service package.",
       year: "Year",
       mileage: "Mileage",
@@ -55,6 +57,7 @@ const Automobili = () => {
       bullet2: "Garantie auf Fahrzeuggeschichte und Kilometerstand",
       bullet3: "Garantie auf 100% Zustand bei Übernahme",
       bullet4: "Möglichkeit der Garantieverlängerung bis zu 12 Monate",
+      bullet5: "Kostenlose Versicherungspolice für Neukunden",
       footer: "Suchen Sie ein bestimmtes Modell? Kontaktieren Sie uns – es könnte unterwegs sein oder wir können es durch unser individuelles Fahrzeugimport-Servicepaket besorgen.",
       year: "Jahr",
       mileage: "Kilometerstand",
@@ -135,6 +138,10 @@ const Automobili = () => {
               <li className="flex items-start gap-2">
                 <span className="text-accent mt-1">•</span>
                 <span>{t.bullet4}</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-accent mt-1">•</span>
+                <span>{t.bullet5}</span>
               </li>
             </ul>
             <p className="text-sm text-muted-foreground italic">{t.footer}</p>
