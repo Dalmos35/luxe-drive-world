@@ -24,7 +24,12 @@ const Automobili = () => {
   const translations = {
     hr: {
       title: "Premium Automobili",
-      subtitle: "Ručno Odabrana Premium Vozila",
+      intro: "U našoj ponudi pronaći ćete provjerena vozila",
+      bullet1: "Vozila od prvog vlasnika",
+      bullet2: "Jamstvo na povijest vozila i kilometražu",
+      bullet3: "Jamstvo na 100% ispravnost pri preuzimanju",
+      bullet4: "Mogućnost produljenja jamstva do 12 mjeseci",
+      footer: "Tražite specifičan model? Javite nam se – možda je u dolasku ili vam ga možemo dovesti kroz naš paket usluga uvoza vozila po narudžbi.",
       year: "Godina",
       mileage: "Kilometraža",
       fuel: "Gorivo",
@@ -32,7 +37,12 @@ const Automobili = () => {
     },
     en: {
       title: "Premium Cars",
-      subtitle: "Handpicked Premium Vehicles",
+      intro: "In our offer you will find verified vehicles",
+      bullet1: "First owner vehicles",
+      bullet2: "Warranty on vehicle history and mileage",
+      bullet3: "Warranty on 100% condition upon pickup",
+      bullet4: "Possibility of extending warranty up to 12 months",
+      footer: "Looking for a specific model? Contact us – it may be arriving or we can bring it through our custom vehicle import service package.",
       year: "Year",
       mileage: "Mileage",
       fuel: "Fuel",
@@ -40,7 +50,12 @@ const Automobili = () => {
     },
     de: {
       title: "Premium Fahrzeuge",
-      subtitle: "Handverlesene Premium-Fahrzeuge",
+      intro: "In unserem Angebot finden Sie geprüfte Fahrzeuge",
+      bullet1: "Fahrzeuge vom Erstbesitzer",
+      bullet2: "Garantie auf Fahrzeuggeschichte und Kilometerstand",
+      bullet3: "Garantie auf 100% Zustand bei Übernahme",
+      bullet4: "Möglichkeit der Garantieverlängerung bis zu 12 Monate",
+      footer: "Suchen Sie ein bestimmtes Modell? Kontaktieren Sie uns – es könnte unterwegs sein oder wir können es durch unser individuelles Fahrzeugimport-Servicepaket besorgen.",
       year: "Jahr",
       mileage: "Kilometerstand",
       fuel: "Kraftstoff",
@@ -99,11 +114,30 @@ const Automobili = () => {
       
       <main className="pt-32 pb-20">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4 text-foreground">
+          <div className="text-center mb-12 max-w-3xl mx-auto">
+            <h1 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
               {t.title}
             </h1>
-            <p className="text-xl text-muted-foreground">{t.subtitle}</p>
+            <p className="text-lg text-muted-foreground mb-4">{t.intro}</p>
+            <ul className="text-left space-y-2 mb-6 text-muted-foreground">
+              <li className="flex items-start gap-2">
+                <span className="text-accent mt-1">•</span>
+                <span>{t.bullet1}</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-accent mt-1">•</span>
+                <span>{t.bullet2}</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-accent mt-1">•</span>
+                <span>{t.bullet3}</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-accent mt-1">•</span>
+                <span>{t.bullet4}</span>
+              </li>
+            </ul>
+            <p className="text-sm text-muted-foreground italic">{t.footer}</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
