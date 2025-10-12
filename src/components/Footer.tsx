@@ -26,6 +26,7 @@ const Footer = ({ language }: FooterProps) => {
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="text-center md:text-left">
             <p className="font-semibold text-foreground">NaviMotion j.d.o.o.</p>
+            <p className="text-sm text-muted-foreground">CEO/Direktor Karlo Juratić</p>
             <p className="text-sm text-muted-foreground">Gajeva 20, 21000 Split, Croatia</p>
             <p className="text-sm text-muted-foreground">+385 91 549 1899</p>
             <p className="text-sm text-muted-foreground">+385 99 756 8398</p>
