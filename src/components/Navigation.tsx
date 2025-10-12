@@ -55,7 +55,7 @@ const Navigation = ({ language, onLanguageChange }: NavigationProps) => {
             <Link to="/" className="text-foreground hover:text-accent transition-colors">
               {t.home}
             </Link>
-            <Link to="/automobili" className="text-foreground hover:text-accent transition-colors">
+            <Link to="/automobili" target="_blank" rel="noopener noreferrer" className="text-foreground hover:text-accent transition-colors">
               {t.inventory}
             </Link>
             <Link to="/usluge" className="text-foreground hover:text-accent transition-colors">
@@ -126,6 +126,8 @@ const Navigation = ({ language, onLanguageChange }: NavigationProps) => {
             </Link>
             <Link
               to="/automobili"
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-foreground hover:text-accent transition-colors"
               onClick={() => setMobileMenuOpen(false)}
             >
