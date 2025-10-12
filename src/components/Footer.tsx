@@ -29,6 +29,7 @@ const Footer = ({ language }: FooterProps) => {
             <p className="text-sm text-muted-foreground">Gajeva 20, 21000 Split, Croatia</p>
           </div>
           <div className="text-center">
+            <p className="font-semibold text-foreground mb-1">Bank Details</p>
             <p className="text-sm text-muted-foreground">ERSTE&STEIERMÄRKISCHE BANK D.D.</p>
             <p className="text-sm text-muted-foreground">IBAN: HR20 2402 0061 1013 0895 6</p>
             <p className="text-sm text-muted-foreground">SWIFT CODE: ESBCHR22</p>
