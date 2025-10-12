@@ -23,11 +23,13 @@ const Footer = ({ language }: FooterProps) => {
   return (
     <footer className="bg-secondary/50 border-t border-border py-8">
       <div className="container mx-auto px-4">
-        <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+        <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="text-center md:text-left">
             <p className="font-semibold text-foreground">NaviMotion j.d.o.o.</p>
             <p className="text-sm text-muted-foreground">Gajeva 20, 21000 Split, Croatia</p>
-            <p className="text-sm text-muted-foreground mt-2">ERSTE&STEIERMÄRKISCHE BANK D.D.</p>
+          </div>
+          <div className="text-center">
+            <p className="text-sm text-muted-foreground">ERSTE&STEIERMÄRKISCHE BANK D.D.</p>
             <p className="text-sm text-muted-foreground">IBAN: HR20 2402 0061 1013 0895 6</p>
             <p className="text-sm text-muted-foreground">SWIFT CODE: ESBCHR22</p>
           </div>
