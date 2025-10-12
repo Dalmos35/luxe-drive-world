@@ -22,18 +22,21 @@ const Navigation = ({ language, onLanguageChange }: NavigationProps) => {
     hr: {
       home: "Početna",
       inventory: "Automobili",
+      services: "Usluge",
       about: "O Nama",
       contact: "Kontakt",
     },
     en: {
       home: "Home",
       inventory: "Inventory",
+      services: "Services",
       about: "About Us",
       contact: "Contact",
     },
     de: {
       home: "Startseite",
       inventory: "Inventar",
+      services: "Dienstleistungen",
       about: "Über Uns",
       contact: "Kontakt",
     },
@@ -55,6 +58,9 @@ const Navigation = ({ language, onLanguageChange }: NavigationProps) => {
             <Link to="/automobili" className="text-foreground hover:text-accent transition-colors">
               {t.inventory}
             </Link>
+            <a href="#services" className="text-foreground hover:text-accent transition-colors">
+              {t.services}
+            </a>
             <a href="#about" className="text-foreground hover:text-accent transition-colors">
               {t.about}
             </a>
@@ -125,6 +131,13 @@ const Navigation = ({ language, onLanguageChange }: NavigationProps) => {
             >
               {t.inventory}
             </Link>
+            <a
+              href="#services"
+              className="text-foreground hover:text-accent transition-colors"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              {t.services}
+            </a>
             <a
               href="#about"
               className="text-foreground hover:text-accent transition-colors"
