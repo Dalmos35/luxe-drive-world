@@ -27,6 +27,9 @@ const Footer = ({ language }: FooterProps) => {
           <div className="text-center md:text-left">
             <p className="font-semibold text-foreground">NaviMotion j.d.o.o.</p>
             <p className="text-sm text-muted-foreground">Gajeva 20, 21000 Split, Croatia</p>
+            <p className="text-sm text-muted-foreground mt-2">ERSTE&STEIERMÄRKISCHE BANK D.D.</p>
+            <p className="text-sm text-muted-foreground">IBAN: HR20 2402 0061 1013 0895 6</p>
+            <p className="text-sm text-muted-foreground">SWIFT CODE: ESBCHR22</p>
           </div>
           <div className="text-center md:text-right">
             <p className="text-muted-foreground">{t.description}</p>
