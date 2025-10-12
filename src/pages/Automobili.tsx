@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { Card, CardContent, CardFooter } from "@/components/ui/card";
@@ -144,7 +145,33 @@ const Automobili = () => {
                 <span>{t.bullet5}</span>
               </li>
             </ul>
-            <p className="text-sm text-muted-foreground italic">{t.footer}</p>
+            <p className="text-sm text-muted-foreground italic">
+              {language === "hr" ? (
+                <>
+                  Tražite specifičan model? Javite nam se – možda je u dolasku ili vam ga možemo dovesti kroz naš{" "}
+                  <Link to="/usluge" className="text-accent hover:underline">
+                    paket usluga uvoza vozila po narudžbi
+                  </Link>
+                  .
+                </>
+              ) : language === "en" ? (
+                <>
+                  Looking for a specific model? Contact us – it may be arriving or we can bring it through our{" "}
+                  <Link to="/usluge" className="text-accent hover:underline">
+                    custom vehicle import service package
+                  </Link>
+                  .
+                </>
+              ) : (
+                <>
+                  Suchen Sie ein bestimmtes Modell? Kontaktieren Sie uns – es könnte unterwegs sein oder wir können es durch unser{" "}
+                  <Link to="/usluge" className="text-accent hover:underline">
+                    individuelles Fahrzeugimport-Servicepaket
+                  </Link>
+                  {" "}besorgen.
+                </>
+              )}
+            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
