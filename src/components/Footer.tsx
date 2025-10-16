@@ -1,5 +1,3 @@
-import { Facebook } from "lucide-react";
-
 interface FooterProps {
   language: string;
 }
@@ -32,15 +30,6 @@ const Footer = ({ language }: FooterProps) => {
             <p className="text-sm text-muted-foreground">Gajeva 20, 21000 Split, Croatia</p>
             <p className="text-sm text-muted-foreground">+385 91 549 1899</p>
             <p className="text-sm text-muted-foreground">+385 99 756 8398</p>
-            <a
-              href="https://www.facebook.com/profile.php?id=61581104423446"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-3 inline-flex items-center gap-2 text-foreground hover:text-accent transition-colors"
-            >
-              <Facebook className="h-5 w-5" />
-              <span className="text-sm">Facebook</span>
-            </a>
           </div>
           <div className="text-center">
             <p className="font-semibold text-foreground mb-1">Bank Details</p>
