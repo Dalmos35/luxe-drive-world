@@ -45,7 +45,7 @@ const Navigation = () => {
             <Link to="/usluge" className="text-foreground hover:text-accent transition-colors">
               Usluge
             </Link>
-            <a href="#about" className="text-foreground hover:text-accent transition-colors">
+            <a href="/#about" target="_blank" rel="noopener noreferrer" className="text-foreground hover:text-accent transition-colors">
               O Nama
             </a>
             <a href="#contact" className="text-foreground hover:text-accent transition-colors">
@@ -91,7 +91,9 @@ const Navigation = () => {
               Usluge
             </Link>
             <a
-              href="#about"
+              href="/#about"
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-foreground hover:text-accent transition-colors"
               onClick={() => setMobileMenuOpen(false)}
             >
