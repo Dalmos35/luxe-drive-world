@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Phone, Mail, MapPin, Facebook, Instagram } from "lucide-react";
+import njuskaloLogo from "@/assets/njuskalo-logo.png";
 interface ContactProps {
   language: string;
 }
@@ -16,7 +17,8 @@ const Contact = ({
       address: "Adresa",
       phoneValue: "+385 (0) 91 549 1899",
       emailValue: "info@navimotion.co",
-      addressValue: "Gajeva, 21000 Split, Hrvatska"
+      addressValue: "Gajeva, 21000 Split, Hrvatska",
+      socialMedia: "Pratite Nas"
     },
     en: {
       title: "Get in Touch",
@@ -25,9 +27,10 @@ const Contact = ({
       phone: "Phone",
       email: "Email",
       address: "Address",
-      phoneValue: "+1 (555) 123-4567",
+      phoneValue: "+385 (0) 91 549 1899",
       emailValue: "info@navimotion.co",
-      addressValue: "123 Luxury Auto Lane, Premium City, PC 12345"
+      addressValue: "Gajeva, 21000 Split, Hrvatska",
+      socialMedia: "Follow Us"
     },
     de: {
       title: "Kontaktieren Sie uns",
@@ -36,9 +39,10 @@ const Contact = ({
       phone: "Telefon",
       email: "E-Mail",
       address: "Adresse",
-      phoneValue: "+49 (0) 123 456789",
+      phoneValue: "+385 (0) 91 549 1899",
       emailValue: "info@navimotion.co",
-      addressValue: "Luxury Auto Straße 123, Premium Stadt, 12345"
+      addressValue: "Gajeva, 21000 Split, Hrvatska",
+      socialMedia: "Folgen Sie uns"
     }
   };
   const t = translations[language as keyof typeof translations];
@@ -54,17 +58,54 @@ const Contact = ({
             <div className="p-6 bg-card rounded-lg">
               <Phone className="h-8 w-8 text-accent mx-auto mb-3" />
               <h3 className="font-semibold mb-2 text-foreground">{t.phone}</h3>
-              <p className="text-muted-foreground">{t.phoneValue}</p>
+              <a href="tel:+385915491899" className="text-muted-foreground hover:text-accent transition-colors">
+                {t.phoneValue}
+              </a>
             </div>
             <div className="p-6 bg-card rounded-lg">
               <Mail className="h-8 w-8 text-accent mx-auto mb-3" />
               <h3 className="font-semibold mb-2 text-foreground">{t.email}</h3>
-              <p className="text-muted-foreground">{t.emailValue}</p>
+              <a href="mailto:info@navimotion.co" className="text-muted-foreground hover:text-accent transition-colors">
+                {t.emailValue}
+              </a>
             </div>
             <div className="p-6 bg-card rounded-lg">
               <MapPin className="h-8 w-8 text-accent mx-auto mb-3" />
               <h3 className="font-semibold mb-2 text-foreground">{t.address}</h3>
               <p className="text-muted-foreground">{t.addressValue}</p>
+            </div>
+          </div>
+
+          <div className="mb-12">
+            <h3 className="text-2xl font-bold mb-6 text-foreground">{t.socialMedia}</h3>
+            <div className="flex justify-center gap-6 flex-wrap">
+              <a
+                href="https://www.facebook.com/profile.php?id=61581104423446"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 p-4 bg-card rounded-lg hover:bg-accent/10 transition-colors"
+              >
+                <Facebook className="h-6 w-6 text-accent" />
+                <span className="text-foreground font-medium">Facebook</span>
+              </a>
+              <a
+                href="https://www.instagram.com/navi.motion/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 p-4 bg-card rounded-lg hover:bg-accent/10 transition-colors"
+              >
+                <Instagram className="h-6 w-6 text-accent" />
+                <span className="text-foreground font-medium">Instagram</span>
+              </a>
+              <a
+                href="https://www.njuskalo.hr/trgovina/st-karlo"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 p-4 bg-card rounded-lg hover:bg-accent/10 transition-colors"
+              >
+                <img src={njuskaloLogo} alt="Njuškalo" className="h-6" />
+                <span className="text-foreground font-medium">Njuškalo</span>
+              </a>
             </div>
           </div>
 
