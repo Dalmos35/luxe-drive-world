@@ -46,7 +46,7 @@ const Navigation = () => {
               Usluge
             </Link>
             <a href="#about" className="text-foreground hover:text-accent transition-colors">
-              O Nama
+              /O Nama
             </a>
             <a href="#contact" className="text-foreground hover:text-accent transition-colors">
               Kontakt
@@ -95,7 +95,7 @@ const Navigation = () => {
               className="text-foreground hover:text-accent transition-colors"
               onClick={() => setMobileMenuOpen(false)}
             >
-              O Nama
+              /O Nama
             </a>
             <a
               href="#contact"
