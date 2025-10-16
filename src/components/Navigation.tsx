@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Menu, X, Facebook } from "lucide-react";
 import logo from "@/assets/logo.png";
+import njuskaloLogo from "@/assets/njuskalo-logo.png";
 
 const Navigation = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -21,6 +22,15 @@ const Navigation = () => {
               aria-label="Facebook"
             >
               <Facebook className="h-5 w-5" />
+            </a>
+            <a
+              href="https://www.njuskalo.hr/trgovina/st-karlo"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:opacity-80 transition-opacity"
+              aria-label="Njuškalo"
+            >
+              <img src={njuskaloLogo} alt="Njuškalo" className="h-5" />
             </a>
           </div>
 
