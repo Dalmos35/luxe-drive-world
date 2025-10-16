@@ -46,6 +46,14 @@ const Contact = ({
     }
   };
   const t = translations[language as keyof typeof translations];
+
+  const openInNewTab = (url: string) => {
+    const win = window.open(url, "_blank", "noopener,noreferrer");
+    if (!win) {
+      window.location.href = url;
+    }
+  };
+
   return <section id="contact" className="py-20">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto text-center">
@@ -79,31 +87,40 @@ const Contact = ({
           <div className="mb-12">
             <h3 className="text-2xl font-bold mb-6 text-foreground">{t.socialMedia}</h3>
             <div className="flex justify-center gap-6 flex-wrap">
-              <a
-                href="https://www.facebook.com/profile.php?id=61581104423446"
+              <a href="https://www.facebook.com/profile.php?id=61581104423446"
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={(e) => {
+                  e.preventDefault();
+                  openInNewTab("https://www.facebook.com/profile.php?id=61581104423446");
+                }}
                 className="flex items-center gap-2 p-4 bg-card rounded-lg hover:bg-accent/10 transition-colors"
               >
                 <Facebook className="h-6 w-6 text-accent" />
                 <span className="text-foreground font-medium">Facebook</span>
               </a>
-              <a
-                href="https://www.instagram.com/navi.motion/"
+              <a href="https://www.instagram.com/navi.motion/"
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={(e) => {
+                  e.preventDefault();
+                  openInNewTab("https://www.instagram.com/navi.motion/");
+                }}
                 className="flex items-center gap-2 p-4 bg-card rounded-lg hover:bg-accent/10 transition-colors"
               >
                 <Instagram className="h-6 w-6 text-accent" />
                 <span className="text-foreground font-medium">Instagram</span>
               </a>
-              <a
-                href="https://www.njuskalo.hr/trgovina/st-karlo"
+              <a href="https://www.njuskalo.hr/trgovina/st-karlo"
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={(e) => {
+                  e.preventDefault();
+                  openInNewTab("https://www.njuskalo.hr/trgovina/st-karlo");
+                }}
                 className="flex items-center gap-2 p-4 bg-card rounded-lg hover:bg-accent/10 transition-colors"
               >
-                <img src={njuskaloLogo} alt="Njuškalo" className="h-6" />
+                <img src={njuskaloLogo} alt="Njuškalo profil trgovine NaviMotion" className="h-6" />
                 <span className="text-foreground font-medium">Njuškalo</span>
               </a>
             </div>
