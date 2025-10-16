@@ -7,19 +7,19 @@ const Services = ({ language }: ServicesProps) => {
     hr: {
       title: "Usluge",
       serviceTitle: "Usluga uvoza vozila po narudžbi",
-      price: "950 €",
+      price: "750 €",
       description: "Uključuje sve korake – od komunikacije i pregovora s prodavateljem do organizacije prijevoza, uvoza i kompletne administracije. Izražena cijena je s PDV-om.",
     },
     en: {
       title: "Services",
       serviceTitle: "Custom Vehicle Import Service",
-      price: "950 €",
+      price: "750 €",
       description: "Includes all steps – from communication and negotiation with the seller to organizing transport, import, and complete administration. The stated price is with VAT.",
     },
     de: {
       title: "Dienstleistungen",
       serviceTitle: "Fahrzeugimport nach Bestellung",
-      price: "950 €",
+      price: "750 €",
       description: "Umfasst alle Schritte – von der Kommunikation und Verhandlung mit dem Verkäufer bis zur Organisation des Transports, Imports und der vollständigen Verwaltung. Der angegebene Preis ist mit MwSt.",
     },
   };
