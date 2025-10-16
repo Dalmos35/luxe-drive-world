@@ -8,7 +8,7 @@ const About = ({ language }: AboutProps) => {
   const translations = {
     hr: {
       title: "Zašto Odabrati Nas",
-      subtitle: "Vaš Pouzdani Partner za Premium Polovne Automobile",
+      subtitle: "S dugogodišnjim iskustvom u uvozu vozila iz EU-a, nudimo samo premium automobile vrhunske kvalitete. Garantiramo najbolje cijene na tržištu uz punu garanciju na sva vozila. Naša tradicija i stručnost jamče vam siguran i bezbrižan izbor vašeg savršenog automobila.",
       feature1Title: "Certificirana Kvaliteta",
       feature1Desc: "Svako vozilo prolazi rigoroznu 150-točkastnu inspekciju",
       feature2Title: "Najbolje Cijene",
@@ -20,7 +20,7 @@ const About = ({ language }: AboutProps) => {
     },
     en: {
       title: "Why Choose Us",
-      subtitle: "Your Trusted Partner for Premium Used Cars",
+      subtitle: "With years of experience in importing vehicles from the EU, we offer only premium automobiles of the highest quality. We guarantee the best prices on the market with full warranty on all vehicles. Our tradition and expertise ensure you a safe and worry-free choice of your perfect car.",
       feature1Title: "Certified Quality",
       feature1Desc: "Every vehicle undergoes rigorous 150-point inspection",
       feature2Title: "Best Prices",
@@ -32,7 +32,7 @@ const About = ({ language }: AboutProps) => {
     },
     de: {
       title: "Warum uns wählen",
-      subtitle: "Ihr vertrauenswürdiger Partner für Premium-Gebrauchtwagen",
+      subtitle: "Mit langjähriger Erfahrung im Import von Fahrzeugen aus der EU bieten wir nur Premium-Automobile höchster Qualität an. Wir garantieren die besten Preise auf dem Markt mit voller Garantie auf alle Fahrzeuge. Unsere Tradition und Expertise garantieren Ihnen eine sichere und sorgenfreie Wahl Ihres perfekten Autos.",
       feature1Title: "Zertifizierte Qualität",
       feature1Desc: "Jedes Fahrzeug durchläuft eine strenge 150-Punkte-Inspektion",
       feature2Title: "Beste Preise",
