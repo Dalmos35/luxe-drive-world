@@ -1,18 +1,15 @@
-import { useState } from "react";
 import Navigation from "@/components/Navigation";
 import Services from "@/components/Services";
 import Footer from "@/components/Footer";
 
 const Usluge = () => {
-  const [language, setLanguage] = useState("hr");
-
   return (
     <div className="min-h-screen bg-background">
-      <Navigation language={language} onLanguageChange={setLanguage} />
+      <Navigation />
       <div className="pt-20">
-        <Services language={language} />
+        <Services language="hr" />
       </div>
-      <Footer language={language} />
+      <Footer language="hr" />
     </div>
   );
 };

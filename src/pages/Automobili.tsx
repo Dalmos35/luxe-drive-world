@@ -19,8 +19,8 @@ import mercedesDashboardNew from "@/assets/mercedes-dashboard-new.jpg";
 import mercedesDisplay from "@/assets/mercedes-display.jpg";
 
 const Automobili = () => {
-  const [language, setLanguage] = useState("hr");
   const [galleryOpen, setGalleryOpen] = useState(false);
+  const language = "hr";
 
   const translations = {
     hr: {
@@ -114,7 +114,7 @@ const Automobili = () => {
 
   return (
     <div className="min-h-screen bg-background">
-      <Navigation language={language} onLanguageChange={setLanguage} />
+      <Navigation />
       
       <main className="pt-32 pb-20">
         <div className="container mx-auto px-4">
@@ -287,7 +287,7 @@ const Automobili = () => {
         </Dialog>
       </main>
 
-      <Footer language={language} />
+      <Footer language="hr" />
     </div>
   );
 };
