@@ -7,7 +7,7 @@ const Services = ({ language }: ServicesProps) => {
     hr: {
       title: "Usluge",
       serviceTitle: "Usluga uvoza vozila po narudžbi",
-      price: "750 €",
+      price: "750 € + Prijevoz",
       description: "Uključuje sve korake – od komunikacije i pregovora s prodavateljem do organizacije prijevoza, uvoza i kompletne administracije. Izražena cijena je s PDV-om.",
       secondServiceTitle: "Posredovanje u prodaji vlastitog automobila",
     },
