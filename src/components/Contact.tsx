@@ -16,7 +16,7 @@ const Contact = ({
       email: "Email",
       address: "Adresa",
       phoneValue: "+385 (0) 91 549 1899",
-      emailValue: "info@navimotion.co",
+      emailValue: "info@navimotion.hr",
       addressValue: "Gajeva, 21000 Split, Hrvatska",
       socialMedia: "Pratite Nas"
     },
@@ -28,7 +28,7 @@ const Contact = ({
       email: "Email",
       address: "Address",
       phoneValue: "+385 (0) 91 549 1899",
-      emailValue: "info@navimotion.co",
+      emailValue: "info@navimotion.hr",
       addressValue: "Gajeva, 21000 Split, Hrvatska",
       socialMedia: "Follow Us"
     },
@@ -40,7 +40,7 @@ const Contact = ({
       email: "E-Mail",
       address: "Adresse",
       phoneValue: "+385 (0) 91 549 1899",
-      emailValue: "info@navimotion.co",
+      emailValue: "info@navimotion.hr",
       addressValue: "Gajeva, 21000 Split, Hrvatska",
       socialMedia: "Folgen Sie uns"
     }
@@ -73,7 +73,7 @@ const Contact = ({
             <div className="p-6 bg-card rounded-lg">
               <Mail className="h-8 w-8 text-accent mx-auto mb-3" />
               <h3 className="font-semibold mb-2 text-foreground">{t.email}</h3>
-              <a href="mailto:info@navimotion.co" className="text-muted-foreground hover:text-accent transition-colors">
+              <a href="mailto:info@navimotion.hr" className="text-muted-foreground hover:text-accent transition-colors">
                 {t.emailValue}
               </a>
             </div>
