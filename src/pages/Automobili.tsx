@@ -19,7 +19,7 @@ import mercedesDashboardNew from "@/assets/mercedes-dashboard-new.jpg";
 import mercedesDisplay from "@/assets/mercedes-display.jpg";
 
 const Automobili = () => {
-  const [galleryOpen, setGalleryOpen] = useState(false);
+  const [selectedCar, setSelectedCar] = useState<number | null>(null);
   const language = "hr";
 
   const translations = {
@@ -79,6 +79,12 @@ const Automobili = () => {
       price: "€38,000",
       mileage: "102,920 km",
       fuel: language === "hr" ? "Plug In Hibrid Benzin/Struja" : language === "en" ? "Plug-In Hybrid Petrol/Electric" : "Plug-In Hybrid Benzin/Strom",
+      description: language === "hr" 
+        ? "Ovaj Mercedes-Benz GLC 300e spaja luksuz i ekološku osviještenost. Savršeno održavan, s provjerenom kilometražom i servisnom knjižicom. Opremljen naprednim sigurnosnim sustavima i premium unutrašnjošću." 
+        : language === "en" 
+        ? "This Mercedes-Benz GLC 300e combines luxury and environmental consciousness. Perfectly maintained with verified mileage and service book. Equipped with advanced safety systems and premium interior."
+        : "Dieser Mercedes-Benz GLC 300e verbindet Luxus und Umweltbewusstsein. Perfekt gepflegt mit geprüftem Kilometerstand und Serviceheft. Ausgestattet mit fortschrittlichen Sicherheitssystemen und Premium-Interieur.",
+      gallery: [mercedesFrontNew, mercedesFrontNew2, mercedesRearNew, mercedesTrunkOpenNew, mercedesDashboardNew, mercedesDisplay],
     },
     {
       id: 1,
@@ -89,6 +95,12 @@ const Automobili = () => {
       price: "-",
       mileage: "28,000 km",
       fuel: language === "hr" ? "Dizel" : language === "en" ? "Diesel" : "Diesel",
+      description: language === "hr" 
+        ? "Dolazi uskoro! Audi A6 Quattro s provjerenom kilometražom i servisnom poviješću. Vrhunska oprema i izvanredne performanse." 
+        : language === "en" 
+        ? "Coming soon! Audi A6 Quattro with verified mileage and service history. Top equipment and excellent performance."
+        : "Kommt bald! Audi A6 Quattro mit geprüftem Kilometerstand und Servicehistorie. Top-Ausstattung und hervorragende Leistung.",
+      gallery: [car1],
     },
     {
       id: 2,
@@ -99,6 +111,12 @@ const Automobili = () => {
       price: "-",
       mileage: "18,000 km",
       fuel: language === "hr" ? "Benzin" : language === "en" ? "Petrol" : "Benzin",
+      description: language === "hr" 
+        ? "Dolazi uskoro! BMW 5 serije s niskom kilometražom. Sportski elegantno vozilo s modernom tehnologijom i luksuznom opremom." 
+        : language === "en" 
+        ? "Coming soon! BMW 5 Series with low mileage. Sporty elegant vehicle with modern technology and luxury equipment."
+        : "Kommt bald! BMW 5er Serie mit niedriger Laufleistung. Sportlich elegantes Fahrzeug mit moderner Technologie und luxuriöser Ausstattung.",
+      gallery: [car2],
     },
     {
       id: 4,
@@ -109,6 +127,12 @@ const Automobili = () => {
       price: "-",
       mileage: "45,000 km",
       fuel: language === "hr" ? "Benzin" : language === "en" ? "Petrol" : "Benzin",
+      description: language === "hr" 
+        ? "Dolazi uskoro! Porsche Macan - sportski SUV s izuzetnim performansama. Savršena kombinacija komfora i sportskih karakteristika." 
+        : language === "en" 
+        ? "Coming soon! Porsche Macan - sporty SUV with exceptional performance. Perfect combination of comfort and sporty characteristics."
+        : "Kommt bald! Porsche Macan - sportlicher SUV mit außergewöhnlicher Leistung. Perfekte Kombination aus Komfort und sportlichen Eigenschaften.",
+      gallery: [porscheMacan],
     },
   ];
 
@@ -184,8 +208,8 @@ const Automobili = () => {
                   <img
                     src={car.image}
                     alt={`${car.brand} ${car.model}`}
-                    className={`w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500 ${car.id === 3 ? 'cursor-pointer' : ''}`}
-                    onClick={() => car.id === 3 && setGalleryOpen(true)}
+                    className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500 cursor-pointer"
+                    onClick={() => setSelectedCar(car.id)}
                   />
                   {(car.id === 1 || car.id === 2 || car.id === 4) && (
                     <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
@@ -257,32 +281,58 @@ const Automobili = () => {
           </div>
         </div>
 
-        <Dialog open={galleryOpen} onOpenChange={setGalleryOpen}>
+        <Dialog open={selectedCar !== null} onOpenChange={() => setSelectedCar(null)}>
           <DialogContent className="max-w-4xl">
-            <Carousel className="w-full">
-              <CarouselContent>
-                <CarouselItem>
-                  <img src={mercedesFrontNew} alt="Mercedes-Benz GLC 300e - Front View" className="w-full h-[500px] object-cover rounded-lg" />
-                </CarouselItem>
-                <CarouselItem>
-                  <img src={mercedesFrontNew2} alt="Mercedes-Benz GLC 300e - Front View 2" className="w-full h-[500px] object-cover rounded-lg" />
-                </CarouselItem>
-                <CarouselItem>
-                  <img src={mercedesRearNew} alt="Mercedes-Benz GLC 300e - Rear View" className="w-full h-[500px] object-cover rounded-lg" />
-                </CarouselItem>
-                <CarouselItem>
-                  <img src={mercedesTrunkOpenNew} alt="Mercedes-Benz GLC 300e - Trunk Open" className="w-full h-[500px] object-cover rounded-lg" />
-                </CarouselItem>
-                <CarouselItem>
-                  <img src={mercedesDashboardNew} alt="Mercedes-Benz GLC 300e - Dashboard" className="w-full h-[500px] object-cover rounded-lg" />
-                </CarouselItem>
-                <CarouselItem>
-                  <img src={mercedesDisplay} alt="Mercedes-Benz GLC 300e - Display Screen" className="w-full h-[500px] object-cover rounded-lg" />
-                </CarouselItem>
-              </CarouselContent>
-              <CarouselPrevious />
-              <CarouselNext />
-            </Carousel>
+            {selectedCar && cars.find(c => c.id === selectedCar) && (() => {
+              const car = cars.find(c => c.id === selectedCar)!;
+              return (
+                <div className="space-y-4">
+                  <div>
+                    <h2 className="text-3xl font-bold text-foreground mb-2">
+                      {car.brand} {car.model}
+                    </h2>
+                    <p className="text-2xl font-bold text-accent mb-4">{car.price}</p>
+                    <div className="grid grid-cols-3 gap-4 text-sm text-muted-foreground mb-4">
+                      <div className="flex items-center gap-2">
+                        <Calendar className="h-4 w-4" />
+                        <span>{t.year}: {car.year}</span>
+                      </div>
+                      <div className="flex items-center gap-2">
+                        <Gauge className="h-4 w-4" />
+                        <span>{t.mileage}: {car.mileage}</span>
+                      </div>
+                      <div className="flex items-center gap-2">
+                        <Fuel className="h-4 w-4" />
+                        <span>{t.fuel}: {car.fuel}</span>
+                      </div>
+                    </div>
+                    <p className="text-muted-foreground">{car.description}</p>
+                  </div>
+                  <Carousel className="w-full">
+                    <CarouselContent>
+                      {car.gallery.map((img, idx) => (
+                        <CarouselItem key={idx}>
+                          <img 
+                            src={img} 
+                            alt={`${car.brand} ${car.model} - Image ${idx + 1}`} 
+                            className="w-full h-[400px] object-cover rounded-lg" 
+                          />
+                        </CarouselItem>
+                      ))}
+                    </CarouselContent>
+                    <CarouselPrevious />
+                    <CarouselNext />
+                  </Carousel>
+                  <Button 
+                    className="w-full bg-accent text-accent-foreground hover:bg-accent/90 gap-2"
+                    onClick={() => window.location.href = "tel:+385915491899"}
+                  >
+                    <Phone className="h-4 w-4" />
+                    {t.contact} +385 91 549 1899
+                  </Button>
+                </div>
+              );
+            })()}
           </DialogContent>
         </Dialog>
       </main>
