@@ -21,8 +21,7 @@ const Najam = ({ language }: NajamProps) => {
       premiumCars: ["Mercedes-Benz", "BMW", "Audi"],
       features: "Sve cijene uključuju:",
       featuresList: [
-        "Kasko osiguranje",
-        "Neograničena kilometraža",
+        "Neograničena kilometraža (Standardna vozila)",
         "24/7 tehničku podršku",
         "Redovno servisirana vozila"
       ],
