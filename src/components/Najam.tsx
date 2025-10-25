@@ -173,18 +173,6 @@ const Najam = ({ language }: NajamProps) => {
                   </div>
                 </a>
                 <a
-                  href="https://wa.me/385916667778?text=Pozdrav,%20zanima%20me%20najam%20vozila"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-3 p-4 rounded-lg border-2 hover:border-primary transition-colors"
-                >
-                  <MessageCircle className="h-6 w-6 text-primary" />
-                  <div className="text-left">
-                    <div className="font-medium">WhatsApp</div>
-                    <div className="text-sm text-muted-foreground">+385 91 666 7778</div>
-                  </div>
-                </a>
-                <a
                   href="https://wa.me/385915491899?text=Pozdrav,%20zanima%20me%20najam%20vozila"
                   target="_blank"
                   rel="noopener noreferrer"
