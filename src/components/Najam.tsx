@@ -22,7 +22,6 @@ const Najam = ({ language }: NajamProps) => {
       features: "Sve cijene uključuju:",
       featuresList: [
         "Neograničena kilometraža (Standardna vozila)",
-        "24/7 tehničku podršku",
         "Redovno servisirana vozila"
       ],
       cta: "Kontaktirajte nas za rezervaciju",
