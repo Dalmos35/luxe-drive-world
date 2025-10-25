@@ -1,5 +1,7 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Car } from "lucide-react";
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
+import { Button } from "@/components/ui/button";
+import { Car, Mail, MessageCircle } from "lucide-react";
 
 interface NajamProps {
   language: string;
@@ -146,12 +148,45 @@ const Najam = ({ language }: NajamProps) => {
         </div>
         
         <div className="text-center mt-8">
-          <a
-            href="#contact"
-            className="inline-flex items-center justify-center px-8 py-3 bg-primary text-primary-foreground hover:bg-primary/90 rounded-md font-medium transition-colors"
-          >
-            {lang.cta}
-          </a>
+          <Dialog>
+            <DialogTrigger asChild>
+              <Button size="lg" className="px-8">
+                {lang.cta}
+              </Button>
+            </DialogTrigger>
+            <DialogContent>
+              <DialogHeader>
+                <DialogTitle>Kontaktirajte nas</DialogTitle>
+                <DialogDescription>
+                  Odaberite način komunikacije
+                </DialogDescription>
+              </DialogHeader>
+              <div className="grid gap-4 py-4">
+                <a
+                  href="mailto:info@navimotion.hr?subject=Upit za najam vozila"
+                  className="flex items-center gap-3 p-4 rounded-lg border-2 hover:border-primary transition-colors"
+                >
+                  <Mail className="h-6 w-6 text-primary" />
+                  <div className="text-left">
+                    <div className="font-medium">Email</div>
+                    <div className="text-sm text-muted-foreground">info@navimotion.hr</div>
+                  </div>
+                </a>
+                <a
+                  href="https://wa.me/385916667778?text=Pozdrav,%20zanima%20me%20najam%20vozila"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-3 p-4 rounded-lg border-2 hover:border-primary transition-colors"
+                >
+                  <MessageCircle className="h-6 w-6 text-primary" />
+                  <div className="text-left">
+                    <div className="font-medium">WhatsApp</div>
+                    <div className="text-sm text-muted-foreground">+385 91 666 7778</div>
+                  </div>
+                </a>
+              </div>
+            </DialogContent>
+          </Dialog>
         </div>
       </div>
     </section>
