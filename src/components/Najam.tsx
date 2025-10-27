@@ -140,7 +140,6 @@ const Najam = ({ language }: NajamProps) => {
           <Button 
             size="lg" 
             className="px-8"
-            variant="outline"
             asChild
           >
             <a
