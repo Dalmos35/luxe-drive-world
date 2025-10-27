@@ -1,7 +1,6 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
-import { Car, Mail, MessageCircle } from "lucide-react";
+import { Car } from "lucide-react";
 
 interface NajamProps {
   language: string;
@@ -123,46 +122,35 @@ const Najam = ({ language }: NajamProps) => {
           </ul>
         </div>
         
-        <div className="text-center mt-8">
-          <Dialog>
-            <DialogTrigger asChild>
-              <Button size="lg" className="px-8">
-                {lang.cta}
-              </Button>
-            </DialogTrigger>
-            <DialogContent>
-              <DialogHeader>
-                <DialogTitle>Kontaktirajte nas</DialogTitle>
-                <DialogDescription>
-                  Odaberite način komunikacije
-                </DialogDescription>
-              </DialogHeader>
-              <div className="grid gap-4 py-4">
-                <a
-                  href="mailto:info@navimotion.hr?subject=Upit za najam vozila"
-                  className="flex items-center gap-3 p-4 rounded-lg border-2 hover:border-primary transition-colors"
-                >
-                  <Mail className="h-6 w-6 text-primary" />
-                  <div className="text-left">
-                    <div className="font-medium">Email</div>
-                    <div className="text-sm text-muted-foreground">info@navimotion.hr</div>
-                  </div>
-                </a>
-                <a
-                  href="https://wa.me/385915491899?text=Pozdrav,%20zanima%20me%20najam%20vozila"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-3 p-4 rounded-lg border-2 hover:border-primary transition-colors"
-                >
-                  <MessageCircle className="h-6 w-6 text-primary" />
-                  <div className="text-left">
-                    <div className="font-medium">WhatsApp</div>
-                    <div className="text-sm text-muted-foreground">+385 91 549 1899</div>
-                  </div>
-                </a>
-              </div>
-            </DialogContent>
-          </Dialog>
+        <div className="text-center mt-8 space-y-4">
+          <Button 
+            size="lg" 
+            className="px-8"
+            asChild
+          >
+            <a
+              href="https://www.njuskalo.hr/trgovina/st-karlo"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Njuškalo
+            </a>
+          </Button>
+          <br />
+          <Button 
+            size="lg" 
+            className="px-8"
+            variant="outline"
+            asChild
+          >
+            <a
+              href="https://www.index.hr/oglasi/korisnik/NaviMotion"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Index Oglasi
+            </a>
+          </Button>
         </div>
       </div>
     </section>
