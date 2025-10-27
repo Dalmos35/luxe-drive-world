@@ -85,7 +85,7 @@ const Najam = ({ language }: NajamProps) => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto mb-12">
+        <div className="max-w-md mx-auto mb-12">
           {/* Standard Cars */}
           <Card className="border-2 hover:border-primary/50 transition-colors">
             <CardHeader>
@@ -101,30 +101,6 @@ const Najam = ({ language }: NajamProps) => {
             <CardContent>
               <ul className="space-y-2">
                 {lang.standardCars.map((car, index) => (
-                  <li key={index} className="flex items-center gap-2 text-foreground">
-                    <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-                    {car}
-                  </li>
-                ))}
-              </ul>
-            </CardContent>
-          </Card>
-
-          {/* Premium Cars */}
-          <Card className="border-2 hover:border-primary/50 transition-colors bg-muted/30">
-            <CardHeader>
-              <div className="flex items-center gap-2 mb-2">
-                <Car className="h-6 w-6 text-primary" />
-                <CardTitle className="text-2xl">{lang.premiumTitle}</CardTitle>
-              </div>
-              <CardDescription className="text-3xl font-bold text-primary">
-                {lang.premiumPrice}
-              </CardDescription>
-              <p className="text-muted-foreground">{lang.premiumDescription}</p>
-            </CardHeader>
-            <CardContent>
-              <ul className="space-y-2">
-                {lang.premiumCars.map((car, index) => (
                   <li key={index} className="flex items-center gap-2 text-foreground">
                     <span className="h-1.5 w-1.5 rounded-full bg-primary" />
                     {car}
