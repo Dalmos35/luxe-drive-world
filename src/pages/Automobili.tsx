@@ -17,6 +17,14 @@ import mercedesRearNew from "@/assets/mercedes-rear-new.jpg";
 import mercedesTrunkOpenNew from "@/assets/mercedes-trunk-open-new.jpg";
 import mercedesDashboardNew from "@/assets/mercedes-dashboard-new.jpg";
 import mercedesDisplay from "@/assets/mercedes-display.jpg";
+import mercedesGlcWhiteFront from "@/assets/mercedes-glc-white-front.jpg";
+import mercedesGlcWhiteInterior from "@/assets/mercedes-glc-white-interior.jpg";
+import mercedesGlcWhiteDashboard from "@/assets/mercedes-glc-white-dashboard.jpg";
+import mercedesGlcWhiteGauges from "@/assets/mercedes-glc-white-gauges.jpg";
+import mercedesGlcWhiteWheel from "@/assets/mercedes-glc-white-wheel.jpg";
+import mercedesGlcWhiteTrunkButton from "@/assets/mercedes-glc-white-trunk-button.jpg";
+import mercedesGlcWhiteTrunkButton2 from "@/assets/mercedes-glc-white-trunk-button2.jpg";
+import mercedesGlcWhiteTrunk from "@/assets/mercedes-glc-white-trunk.jpg";
 
 const Automobili = () => {
   const [selectedCar, setSelectedCar] = useState<number | null>(null);
@@ -85,6 +93,22 @@ const Automobili = () => {
         ? "This Mercedes-Benz GLC 300e combines luxury and environmental consciousness. Perfectly maintained with verified mileage and service book. Equipped with advanced safety systems and premium interior."
         : "Dieser Mercedes-Benz GLC 300e verbindet Luxus und Umweltbewusstsein. Perfekt gepflegt mit geprüftem Kilometerstand und Serviceheft. Ausgestattet mit fortschrittlichen Sicherheitssystemen und Premium-Interieur.",
       gallery: [mercedesFrontNew, mercedesFrontNew2, mercedesRearNew, mercedesTrunkOpenNew, mercedesDashboardNew, mercedesDisplay],
+    },
+    {
+      id: 5,
+      image: mercedesGlcWhiteFront,
+      brand: "Mercedes-Benz",
+      model: "GLC 300e 2xAMG, Night Paket, Park Assist",
+      year: 2021,
+      price: "-",
+      mileage: "-",
+      fuel: language === "hr" ? "Plug In Hibrid Benzin/Struja" : language === "en" ? "Plug-In Hybrid Petrol/Electric" : "Plug-In Hybrid Benzin/Strom",
+      description: language === "hr" 
+        ? "Dolazi uskoro! Mercedes-Benz GLC 300e sa 2xAMG paketom, Night Paketom i Park Assist sustavom. Vrhunska oprema i moderna tehnologija za maksimalnu udobnost i sigurnost." 
+        : language === "en" 
+        ? "Coming soon! Mercedes-Benz GLC 300e with 2xAMG package, Night Package and Park Assist system. Top equipment and modern technology for maximum comfort and safety."
+        : "Kommt bald! Mercedes-Benz GLC 300e mit 2xAMG-Paket, Night-Paket und Park Assist System. Top-Ausstattung und moderne Technologie für maximalen Komfort und Sicherheit.",
+      gallery: [mercedesGlcWhiteFront, mercedesGlcWhiteInterior, mercedesGlcWhiteDashboard, mercedesGlcWhiteGauges, mercedesGlcWhiteWheel, mercedesGlcWhiteTrunkButton, mercedesGlcWhiteTrunkButton2, mercedesGlcWhiteTrunk],
     },
     {
       id: 1,
