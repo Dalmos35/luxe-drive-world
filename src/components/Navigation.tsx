@@ -18,19 +18,19 @@ const Navigation = () => {
               href="https://www.facebook.com/profile.php?id=61581104423446"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-foreground hover:text-accent transition-colors"
+              className="text-foreground hover:text-accent transition-all duration-300 hover:scale-110"
               aria-label="Facebook"
             >
-              <Facebook className="h-5 w-5" />
+              <Facebook className="h-8 w-8" />
             </a>
             <a
               href="https://www.njuskalo.hr/trgovina/st-karlo"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:opacity-80 transition-opacity"
+              className="transition-all duration-300 hover:scale-110 hover:brightness-110"
               aria-label="Njuškalo"
             >
-              <img src={njuskaloLogo} alt="Njuškalo" className="h-5" />
+              <img src={njuskaloLogo} alt="Njuškalo" className="h-8" />
             </a>
           </div>
 
