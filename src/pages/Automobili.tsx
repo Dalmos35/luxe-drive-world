@@ -211,7 +211,7 @@ const Automobili = () => {
                 rel="noopener noreferrer"
                 className="text-accent hover:underline"
               >
-                Pogledajte našu Njuškalo ponudu
+                Pogledajte našu Njuškalo ponudu!
               </a>
             </p>
             <p className="text-sm text-muted-foreground italic mt-2">
