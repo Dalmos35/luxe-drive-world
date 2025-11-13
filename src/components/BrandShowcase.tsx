@@ -67,7 +67,7 @@ const BrandShowcase = ({ language }: BrandShowcaseProps) => {
           <Button
             variant="outline"
             size="lg"
-            onClick={() => window.open("https://www.njuskalo.hr", "_blank")}
+            onClick={() => window.open("https://www.njuskalo.hr/trgovina/st-karlo", "_blank")}
           >
             Njuškalo
           </Button>
