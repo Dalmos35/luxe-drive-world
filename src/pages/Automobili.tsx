@@ -204,6 +204,16 @@ const Automobili = () => {
                 </>
               )}
             </p>
+            <p className="text-sm text-muted-foreground italic mt-2">
+              <a 
+                href="https://www.njuskalo.hr/auti/mercedes-benz-glc-300-4matic-automatik-oglas-48886378" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-accent hover:underline"
+              >
+                Pogledajte našu Njuškalo ponudu
+              </a>
+            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
