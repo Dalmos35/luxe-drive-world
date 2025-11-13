@@ -209,7 +209,7 @@ const Automobili = () => {
                 href="https://www.njuskalo.hr/auti/mercedes-benz-glc-300-4matic-automatik-oglas-48886378" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="text-accent hover:underline"
+                className="text-accent hover:underline transition-all duration-300 hover:scale-105 inline-block"
               >
                 Pogledajte našu Njuškalo ponudu!
               </a>
@@ -219,7 +219,7 @@ const Automobili = () => {
                 href="https://www.index.hr/oglasi/korisnik/NaviMotion" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="text-accent hover:underline"
+                className="text-accent hover:underline transition-all duration-300 hover:scale-105 inline-block"
               >
                 Pogledajte našu Index ponudu!
               </a>
