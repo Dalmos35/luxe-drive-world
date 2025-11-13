@@ -79,22 +79,6 @@ const Automobili = () => {
 
   const cars = [
     {
-      id: 3,
-      image: mercedesFrontNew,
-      brand: "Mercedes-Benz",
-      model: "GLC 300e",
-      year: 2021,
-      price: "€38,000",
-      mileage: "102,920 km",
-      fuel: language === "hr" ? "Plug In Hibrid Benzin/Struja" : language === "en" ? "Plug-In Hybrid Petrol/Electric" : "Plug-In Hybrid Benzin/Strom",
-      description: language === "hr" 
-        ? "Ovaj Mercedes-Benz GLC 300e spaja luksuz i ekološku osviještenost. Savršeno održavan, s provjerenom kilometražom i servisnom knjižicom. Opremljen naprednim sigurnosnim sustavima i premium unutrašnjošću." 
-        : language === "en" 
-        ? "This Mercedes-Benz GLC 300e combines luxury and environmental consciousness. Perfectly maintained with verified mileage and service book. Equipped with advanced safety systems and premium interior."
-        : "Dieser Mercedes-Benz GLC 300e verbindet Luxus und Umweltbewusstsein. Perfekt gepflegt mit geprüftem Kilometerstand und Serviceheft. Ausgestattet mit fortschrittlichen Sicherheitssystemen und Premium-Interieur.",
-      gallery: [mercedesFrontNew, mercedesFrontNew2, mercedesRearNew, mercedesTrunkOpenNew, mercedesDashboardNew, mercedesDisplay],
-    },
-    {
       id: 5,
       image: mercedesGlcWhiteFront,
       brand: "Mercedes-Benz",
