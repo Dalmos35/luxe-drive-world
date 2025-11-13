@@ -204,7 +204,7 @@ const Automobili = () => {
                 </>
               )}
             </p>
-            <p className="text-sm text-muted-foreground italic mt-2">
+            <p className="text-base text-muted-foreground italic mt-2">
               <a 
                 href="https://www.njuskalo.hr/auti/mercedes-benz-glc-300-4matic-automatik-oglas-48886378" 
                 target="_blank" 
@@ -214,7 +214,7 @@ const Automobili = () => {
                 Pogledajte našu Njuškalo ponudu!
               </a>
             </p>
-            <p className="text-sm text-muted-foreground italic mt-2">
+            <p className="text-base text-muted-foreground italic mt-2">
               <a 
                 href="https://www.index.hr/oglasi/korisnik/NaviMotion" 
                 target="_blank" 
