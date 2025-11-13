@@ -84,14 +84,14 @@ const Automobili = () => {
       brand: "Mercedes-Benz",
       model: "GLC 300e 2xAMG, Night Paket, Park Assist",
       year: 2021,
-      price: "-",
-      mileage: "-",
+      price: "€42,500",
+      mileage: "131,957 km",
       fuel: language === "hr" ? "Plug In Hibrid Benzin/Struja" : language === "en" ? "Plug-In Hybrid Petrol/Electric" : "Plug-In Hybrid Benzin/Strom",
       description: language === "hr" 
-        ? "Dolazi uskoro! Mercedes-Benz GLC 300e sa 2xAMG paketom, Night Paketom i Park Assist sustavom. Vrhunska oprema i moderna tehnologija za maksimalnu udobnost i sigurnost." 
+        ? "Mercedes-Benz GLC 300e sa 2xAMG paketom, Night Paketom i Park Assist sustavom. Vrhunska oprema i moderna tehnologija za maksimalnu udobnost i sigurnost." 
         : language === "en" 
-        ? "Coming soon! Mercedes-Benz GLC 300e with 2xAMG package, Night Package and Park Assist system. Top equipment and modern technology for maximum comfort and safety."
-        : "Kommt bald! Mercedes-Benz GLC 300e mit 2xAMG-Paket, Night-Paket und Park Assist System. Top-Ausstattung und moderne Technologie für maximalen Komfort und Sicherheit.",
+        ? "Mercedes-Benz GLC 300e with 2xAMG package, Night Package and Park Assist system. Top equipment and modern technology for maximum comfort and safety."
+        : "Mercedes-Benz GLC 300e mit 2xAMG-Paket, Night-Paket und Park Assist System. Top-Ausstattung und moderne Technologie für maximalen Komfort und Sicherheit.",
       gallery: [mercedesGlcWhiteFront, mercedesGlcWhiteInterior, mercedesGlcWhiteDashboard, mercedesGlcWhiteGauges, mercedesGlcWhiteWheel, mercedesGlcWhiteTrunkButton, mercedesGlcWhiteTrunkButton2, mercedesGlcWhiteTrunk],
     },
     {

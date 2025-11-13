@@ -111,8 +111,8 @@ const FeaturedCars = ({
     brand: "Mercedes-Benz",
     model: "GLC 300e 2xAMG",
     year: 2021,
-    price: "-",
-    mileage: "-",
+    price: "€42,500",
+    mileage: "131,957 km",
     fuel: language === "hr" ? "Plug In Hibrid Benzin/Struja" : language === "en" ? "Plug-In Hybrid Petrol/Electric" : "Plug-In Hybrid Benzin/Strom"
   }];
   return <section id="inventory" className="py-20">
