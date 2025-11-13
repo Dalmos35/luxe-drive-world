@@ -29,7 +29,10 @@ const FeaturedCars = ({
       mileage: "Kilometraža",
       fuel: "Gorivo",
       contact: "Kontaktirajte Nas",
-      certified: "Certificirano"
+      certified: "Certificirano",
+      sold: "Prodano",
+      comingSoon: "U Dolasku",
+      available: "Dostupno"
     },
     en: {
       title: "Featured Inventory",
@@ -38,7 +41,10 @@ const FeaturedCars = ({
       mileage: "Mileage",
       fuel: "Fuel",
       contact: "Contact Us",
-      certified: "Certified"
+      certified: "Certified",
+      sold: "Sold",
+      comingSoon: "Coming Soon",
+      available: "Available"
     },
     de: {
       title: "Ausgewähltes Inventar",
@@ -47,7 +53,10 @@ const FeaturedCars = ({
       mileage: "Kilometerstand",
       fuel: "Kraftstoff",
       contact: "Kontaktieren Sie uns",
-      certified: "Zertifiziert"
+      certified: "Zertifiziert",
+      sold: "Verkauft",
+      comingSoon: "Bald Verfügbar",
+      available: "Verfügbar"
     }
   };
   const t = translations[language as keyof typeof translations];
@@ -100,15 +109,15 @@ const FeaturedCars = ({
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
           {cars.map(car => <Card key={car.id} className="overflow-hidden hover:shadow-[var(--shadow-premium)] transition-all duration-300 group bg-card">
               <div className="relative overflow-hidden">
-                <img src={car.image} alt={`${car.brand} ${car.model}`} className={`w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500 ${car.id === 3 ? 'cursor-pointer' : ''}`} onClick={() => car.id === 3 && setGalleryOpen(true)} />
+                <img src={car.image} alt={`${car.brand} ${car.model}`} className={`w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500 ${car.id === 3 ? 'cursor-pointer opacity-75' : ''}`} onClick={() => car.id === 3 && setGalleryOpen(true)} />
                 {(car.id === 1 || car.id === 2 || car.id === 4) && (
                   <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
-                    U Dolasku
+                    {t.comingSoon}
                   </Badge>
                 )}
                 {car.id === 3 && (
-                  <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
-                    Dostupno
+                  <Badge className="absolute top-4 right-4 bg-destructive text-destructive-foreground">
+                    {t.sold}
                   </Badge>
                 )}
               </div>
