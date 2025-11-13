@@ -14,6 +14,14 @@ import mercedesRearNew from "@/assets/mercedes-rear-new.jpg";
 import mercedesTrunkOpenNew from "@/assets/mercedes-trunk-open-new.jpg";
 import mercedesDashboardNew from "@/assets/mercedes-dashboard-new.jpg";
 import mercedesDisplay from "@/assets/mercedes-display.jpg";
+import mercedesGlcWhiteFront from "@/assets/mercedes-glc-white-front.jpg";
+import mercedesGlcWhiteInterior from "@/assets/mercedes-glc-white-interior.jpg";
+import mercedesGlcWhiteDashboard from "@/assets/mercedes-glc-white-dashboard.jpg";
+import mercedesGlcWhiteGauges from "@/assets/mercedes-glc-white-gauges.jpg";
+import mercedesGlcWhiteWheel from "@/assets/mercedes-glc-white-wheel.jpg";
+import mercedesGlcWhiteTrunkButton from "@/assets/mercedes-glc-white-trunk-button.jpg";
+import mercedesGlcWhiteTrunkButton2 from "@/assets/mercedes-glc-white-trunk-button2.jpg";
+import mercedesGlcWhiteTrunk from "@/assets/mercedes-glc-white-trunk.jpg";
 interface FeaturedCarsProps {
   language: string;
 }
@@ -21,6 +29,7 @@ const FeaturedCars = ({
   language
 }: FeaturedCarsProps) => {
   const [galleryOpen, setGalleryOpen] = useState(false);
+  const [galleryOpen2, setGalleryOpen2] = useState(false);
   const translations = {
     hr: {
       title: "Premium Automobili",
@@ -96,6 +105,15 @@ const FeaturedCars = ({
     price: "-",
     mileage: "45,000 km",
     fuel: language === "hr" ? "Benzin" : language === "en" ? "Petrol" : "Benzin"
+  }, {
+    id: 5,
+    image: mercedesGlcWhiteFront,
+    brand: "Mercedes-Benz",
+    model: "GLC 300e 2xAMG",
+    year: 2021,
+    price: "-",
+    mileage: "-",
+    fuel: language === "hr" ? "Plug In Hibrid Benzin/Struja" : language === "en" ? "Plug-In Hybrid Petrol/Electric" : "Plug-In Hybrid Benzin/Strom"
   }];
   return <section id="inventory" className="py-20">
       <div className="container mx-auto px-4">
@@ -109,7 +127,10 @@ const FeaturedCars = ({
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
           {cars.map(car => <Card key={car.id} className="overflow-hidden hover:shadow-[var(--shadow-premium)] transition-all duration-300 group bg-card">
               <div className="relative overflow-hidden">
-                <img src={car.image} alt={`${car.brand} ${car.model}`} className={`w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500 ${car.id === 3 ? 'cursor-pointer opacity-75' : ''}`} onClick={() => car.id === 3 && setGalleryOpen(true)} />
+                <img src={car.image} alt={`${car.brand} ${car.model}`} className={`w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500 ${car.id === 3 ? 'cursor-pointer opacity-75' : ''} ${car.id === 5 ? 'cursor-pointer' : ''}`} onClick={() => {
+                  if (car.id === 3) setGalleryOpen(true);
+                  if (car.id === 5) setGalleryOpen2(true);
+                }} />
                 {(car.id === 1 || car.id === 2 || car.id === 4) && (
                   <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
                     {t.comingSoon}
@@ -118,6 +139,11 @@ const FeaturedCars = ({
                 {car.id === 3 && (
                   <Badge className="absolute top-4 right-4 bg-destructive text-destructive-foreground">
                     {t.sold}
+                  </Badge>
+                )}
+                {car.id === 5 && (
+                  <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
+                    {t.available}
                   </Badge>
                 )}
               </div>
@@ -174,6 +200,41 @@ const FeaturedCars = ({
                 </CarouselItem>
                 <CarouselItem>
                   <img src={mercedesDisplay} alt="Mercedes-Benz GLC 300e - Display Screen" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+              </CarouselContent>
+              <CarouselPrevious />
+              <CarouselNext />
+            </Carousel>
+          </DialogContent>
+        </Dialog>
+
+        <Dialog open={galleryOpen2} onOpenChange={setGalleryOpen2}>
+          <DialogContent className="max-w-4xl">
+            <Carousel className="w-full">
+              <CarouselContent>
+                <CarouselItem>
+                  <img src={mercedesGlcWhiteFront} alt="Mercedes-Benz GLC 300e 2xAMG - Front View" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={mercedesGlcWhiteInterior} alt="Mercedes-Benz GLC 300e 2xAMG - Interior" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={mercedesGlcWhiteDashboard} alt="Mercedes-Benz GLC 300e 2xAMG - Dashboard" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={mercedesGlcWhiteGauges} alt="Mercedes-Benz GLC 300e 2xAMG - Gauges" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={mercedesGlcWhiteWheel} alt="Mercedes-Benz GLC 300e 2xAMG - Wheel" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={mercedesGlcWhiteTrunkButton} alt="Mercedes-Benz GLC 300e 2xAMG - Trunk Button" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={mercedesGlcWhiteTrunkButton2} alt="Mercedes-Benz GLC 300e 2xAMG - Trunk Control" className="w-full h-[500px] object-cover rounded-lg" />
+                </CarouselItem>
+                <CarouselItem>
+                  <img src={mercedesGlcWhiteTrunk} alt="Mercedes-Benz GLC 300e 2xAMG - Trunk" className="w-full h-[500px] object-cover rounded-lg" />
                 </CarouselItem>
               </CarouselContent>
               <CarouselPrevious />
