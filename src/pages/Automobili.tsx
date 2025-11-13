@@ -88,10 +88,10 @@ const Automobili = () => {
       mileage: "131,957 km",
       fuel: language === "hr" ? "Plug In Hibrid Benzin/Struja" : language === "en" ? "Plug-In Hybrid Petrol/Electric" : "Plug-In Hybrid Benzin/Strom",
       description: language === "hr" 
-        ? "Mercedes-Benz GLC 300e sa 2xAMG paketom, Night Paketom i Park Assist sustavom. Vrhunska oprema i moderna tehnologija za maksimalnu udobnost i sigurnost." 
+        ? "Mercedes Benz GLC 300e, 9g automatik\n2x AMG\nNight Paket\n360 kamere\nPark assist\nNavigacija\nCar play\nDigital extras\n2 kabela za punjac\nAlu 19\" Michelin nove gume\n\nLeazinga bez ucesca\nUskoro kartice do 36 rata\nPoklon tehnicki i polica osiguranja.\nMoguc dogovor oko cijene." 
         : language === "en" 
-        ? "Mercedes-Benz GLC 300e with 2xAMG package, Night Package and Park Assist system. Top equipment and modern technology for maximum comfort and safety."
-        : "Mercedes-Benz GLC 300e mit 2xAMG-Paket, Night-Paket und Park Assist System. Top-Ausstattung und moderne Technologie für maximalen Komfort und Sicherheit.",
+        ? "Mercedes Benz GLC 300e, 9g automatic\n2x AMG\nNight Package\n360 cameras\nPark assist\nNavigation\nCar play\nDigital extras\n2 charging cables\n19\" Michelin alloy wheels with new tires\n\nLeasing without down payment\nPayment cards up to 36 installments coming soon\nFree technical inspection and insurance policy.\nPrice negotiable."
+        : "Mercedes Benz GLC 300e, 9g Automatik\n2x AMG\nNight-Paket\n360 Kameras\nPark Assist\nNavigation\nCar play\nDigital Extras\n2 Ladekabel\n19\" Michelin Alufelgen mit neuen Reifen\n\nLeasing ohne Anzahlung\nKartenzahlung bis 36 Raten bald verfügbar\nKostenlose technische Inspektion und Versicherungspolice.\nPreis verhandelbar.",
       gallery: [mercedesGlcWhiteFront, mercedesGlcWhiteInterior, mercedesGlcWhiteDashboard, mercedesGlcWhiteGauges, mercedesGlcWhiteWheel, mercedesGlcWhiteTrunkButton, mercedesGlcWhiteTrunkButton2, mercedesGlcWhiteTrunk],
     },
     {
