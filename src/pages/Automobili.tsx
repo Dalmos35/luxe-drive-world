@@ -214,6 +214,16 @@ const Automobili = () => {
                 Pogledajte našu Njuškalo ponudu
               </a>
             </p>
+            <p className="text-sm text-muted-foreground italic mt-2">
+              <a 
+                href="https://www.index.hr/oglasi/korisnik/NaviMotion" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-accent hover:underline"
+              >
+                Pogledajte našu Index ponudu!
+              </a>
+            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
