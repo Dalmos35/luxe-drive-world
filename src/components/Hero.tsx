@@ -12,7 +12,7 @@ const Hero = ({ language }: HeroProps) => {
   
   const translations = {
     hr: {
-      title: "Luksuzni Rabljeni Automobili Split",
+      title: "Luksuzni Rabljeni Automobili",
       subtitle: "Doživite Luksuz po Najboljim Cijenama",
       description:
         "Otkrijte našu ekskluzivnu kolekciju rabljenih automobila Audi, BMW, Mercedes-Benz i Volvo. Svaki automobil je pažljivo pregledan i dolazi s našom garancijom kvalitete.",
