@@ -10,7 +10,7 @@ const Contact = ({
   const translations = {
     hr: {
       title: "Kontaktirajte Nas",
-      subtitle: "Rabljeni Automobili Split, te radimo na području cijele Hrvatske",
+      subtitle: "Rabljeni Automobili Split\nRabljeni Automobili Hrvatska",
       cta: "Kontaktirajte Nas Danas",
       phone: "Telefon",
       email: "Email",
@@ -60,7 +60,7 @@ const Contact = ({
           <h2 className="text-3xl md:text-4xl font-bold mb-4 text-foreground">
             {t.title}
           </h2>
-          <p className="text-xl text-muted-foreground mb-8">{t.subtitle}</p>
+          <p className="text-xl text-muted-foreground mb-8 whitespace-pre-line">{t.subtitle}</p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
             <div className="p-6 bg-card rounded-lg">
