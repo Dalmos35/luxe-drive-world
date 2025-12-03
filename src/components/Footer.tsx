@@ -6,7 +6,7 @@ const Footer = ({ language }: FooterProps) => {
   const translations = {
     hr: {
       rights: "Sva prava pridržana.",
-      description: "Premium rabljeni automobili od provjerenih brendova.",
+      description: "Luksuzni rabljeni automobili Split/Hrvatska.",
     },
     en: {
       rights: "All rights reserved.",
