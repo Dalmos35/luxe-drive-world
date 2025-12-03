@@ -10,7 +10,7 @@ const Contact = ({
   const translations = {
     hr: {
       title: "Kontaktirajte Nas",
-      subtitle: "Spremni pronaći vaš savršeni premium automobil?",
+      subtitle: "Rabljeni Automobili Split, te radimo na području cijele Hrvatske",
       cta: "Kontaktirajte Nas Danas",
       phone: "Telefon",
       email: "Email",
