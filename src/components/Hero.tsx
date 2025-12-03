@@ -15,21 +15,21 @@ const Hero = ({ language }: HeroProps) => {
       title: "Luksuzni Rabljeni Automobili",
       subtitle: "Doživite Luksuz po Najboljim Cijenama",
       description:
-        "Otkrijte našu ekskluzivnu kolekciju rabljenih automobila Audi, BMW, Mercedes-Benz i Volvo. Svaki automobil je pažljivo pregledan i dolazi s našom garancijom kvalitete.",
+        "Otkrijte našu ekskluzivnu kolekciju rabljenih automobila Audi, BMW, Mercedes-Benz, Porsche i Volvo. Svaki automobil je pažljivo pregledan i dolazi s našom garancijom kvalitete.",
       cta: "Automobili",
     },
     en: {
       title: "Premium Used Cars",
       subtitle: "Experience Luxury at Unbeatable Prices",
       description:
-        "Discover our exclusive collection of certified pre-owned Audi, BMW, Mercedes-Benz, and Volvo vehicles. Every car is carefully inspected and comes with our quality guarantee.",
+        "Discover our exclusive collection of certified pre-owned Audi, BMW, Mercedes-Benz, Porsche, and Volvo vehicles. Every car is carefully inspected and comes with our quality guarantee.",
       cta: "View Inventory",
     },
     de: {
       title: "Premium Gebrauchtwagen",
       subtitle: "Erleben Sie Luxus zu unschlagbaren Preisen",
       description:
-        "Entdecken Sie unsere exklusive Kollektion von zertifizierten Gebrauchtwagen von Audi, BMW, Mercedes-Benz und Volvo. Jedes Fahrzeug wird sorgfältig geprüft und kommt mit unserer Qualitätsgarantie.",
+        "Entdecken Sie unsere exklusive Kollektion von zertifizierten Gebrauchtwagen von Audi, BMW, Mercedes-Benz, Porsche und Volvo. Jedes Fahrzeug wird sorgfältig geprüft und kommt mit unserer Qualitätsgarantie.",
       cta: "Inventar ansehen",
     },
   };
