@@ -48,6 +48,9 @@ const Navigation = () => {
             <Link to="/najam" className="text-foreground hover:text-accent transition-colors">
               Najam
             </Link>
+            <Link to="/blog" className="text-foreground hover:text-accent transition-colors">
+              Blog
+            </Link>
             <a href="/#about" target="_blank" rel="noopener noreferrer" className="text-foreground hover:text-accent transition-colors">
               O Nama
             </a>
