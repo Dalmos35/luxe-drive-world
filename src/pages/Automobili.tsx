@@ -157,8 +157,8 @@ const Automobili = () => {
           name: "NaviMoto Premium Rabljeni Automobili",
           description: "Kolekcija premium rabljenih automobila u Splitu",
           url: "https://navimoto.lovable.app/automobili",
-          numberOfItems: cars.filter(c => !c.sold).length,
-          itemListElement: cars.filter(c => !c.sold).map((car, i) => ({
+          numberOfItems: cars.length,
+          itemListElement: cars.map((car, i) => ({
             "@type": "ListItem",
             position: i + 1,
             item: {
