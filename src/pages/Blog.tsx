@@ -312,8 +312,423 @@ Kod nas svaki rabljeni automobil dolazi s:
     category: "Savjeti",
     image: "https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&q=80",
   },
-];
+  {
+    id: "bmw-x5-rabljeni-vodic",
+    title: "BMW X5: Zašto je Kralj Rabljenih Premium SUV-ova?",
+    excerpt: "BMW X5 je jedan od najpoželjnijih rabljenih SUV-ova. Koji motor odabrati, na što paziti, koliko košta održavanje? Kompletan vodič za kupce.",
+    content: `BMW X5 je od svog predstavljanja 1999. godine definirao segment premium SUV-ova. Danas je rabljeni X5 jedna od najpametnijih kupnji u klasi. Evo zašto.
 
+## Zašto BMW X5?
+
+BMW X5 nudi savršenu kombinaciju:
+- **Sportske vozne dinamike** - BMW-ov pogon na stražnje kotače s xDrive opcijom
+- **Prostranoga unutrašnjost** - do 7 sjedala u nekim verzijama
+- **Luksuzne opreme** - iDrive sustav, panoramski krov, kožna sjedala
+- **Snažnih motora** - od ekonomičnih dizela do moćnih V8
+
+## Preporučene Generacije
+
+### G05 (2018-danas) - Najbolji Izbor
+Trenutna generacija nudi:
+- Najmoderniji iDrive 7.0 sustav
+- Napredni sustavi pomoći vozaču (Level 2+)
+- Plug-in hibridna verzija xDrive45e s 80+ km električnog dometa
+- Izvanredan komfor vožnje
+
+### F15 (2013-2018) - Odlična Vrijednost
+Prethodna generacija po atraktivnim cijenama:
+- Pouzdani motori (posebno 30d i 40d)
+- Bogata oprema u M Sport paketu
+- Cijena od 20.000-35.000€
+
+## Najpopularniji Motori
+
+### xDrive30d (3.0 diesel, 265 KS)
+- Najbolji omjer snage i potrošnje
+- Prosječna potrošnja: 7-8 l/100km
+- Izvrsna pouzdanost
+
+### xDrive40i (3.0 benzin turbo, 340 KS)
+- Svilenkast i moćan šestocilindarski motor
+- Idealan za autocestu
+- Prosječna potrošnja: 9-11 l/100km
+
+### xDrive45e (Plug-in Hybrid)
+- 394 KS ukupne snage
+- Do 80 km čisto električnog dometa
+- Idealan za grad + autocestu
+
+## Na Što Paziti Kod Kupnje
+
+### Česti Problemi
+- **Lanac razvoda** kod starijih 4-cilindričnih motora
+- **Pneumatski ovjes** - provjerite sve 4 zračne opruge
+- **Elektronika** - iDrive sustav mora raditi besprijekorno
+- **Transfer kutija** kod xDrive modela
+
+### Obvezne Provjere
+- Carvertical izvještaj za povijest vozila
+- Provjera u ovlaštenom BMW servisu
+- Probna vožnja na autocesti i u gradu
+- Provjera svih sustava pomoći vozaču
+
+## Troškovi Održavanja
+
+Godišnji troškovi za X5 30d (prosječno):
+- Veliki servis: 600-900€
+- Mali servis: 300-400€
+- Gume (set): 800-1.200€
+- Kočione pločice: 300-500€
+
+## Cijena na Hrvatskom Tržištu
+
+- **G05 xDrive30d (2019-2021):** 38.000-55.000€
+- **G05 xDrive45e (2020-2022):** 45.000-60.000€
+- **F15 xDrive30d (2015-2018):** 22.000-35.000€
+
+## Zaključak
+
+BMW X5 je odličan izbor za obitelji koje žele luksuz, prostor i sportske performanse. Rabljeni primjerci nude nevjerojatnu vrijednost u usporedbi s novom cijenom.
+
+Tražite BMW X5? [Kontaktirajte nas](/usluge) - možemo ga uvesti iz EU po najboljoj cijeni!`,
+    date: "2026-03-12",
+    readTime: "7 min",
+    category: "Recenzije",
+    image: "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=80",
+  },
+  {
+    id: "audi-q5-recenzija",
+    title: "Audi Q5: Savršeni Kompaktni Premium SUV za Svaki Dan",
+    excerpt: "Audi Q5 je najprodavaniji Audi SUV s razlogom. Quattro pogon, vrhunska kvaliteta izrade i moderna tehnologija. Detaljni vodič za kupce rabljenog Q5.",
+    content: `Audi Q5 je jedan od najuravnoteženijih premium SUV-ova na tržištu. Kompaktan za grad, prostran za obitelj, i sposoban za svaki teren zahvaljujući legendarnom quattro pogonu.
+
+## Zašto Audi Q5?
+
+### Quattro Pogon
+Audijev quattro pogon na sva 4 kotača pruža:
+- Izvrsnu trakciju na svim podlogama
+- Sigurnost u zimskim uvjetima
+- Stabilnost pri velikim brzinama
+- Pouzdanost bez premca
+
+### Kvaliteta Izrade
+Audi je poznat po:
+- Premium materijalima u unutrašnjosti
+- Preciznim spojevima i završnim obradama
+- Dugotrajnosti interijera
+- Minimalnoj buci u kabini
+
+### Virtual Cockpit
+Audijev digitalni instrument displej:
+- 12.3" displej visoke rezolucije
+- Prilagodljivi prikazi
+- Integrirana navigacija
+- Izvanredan dizajn
+
+## Preporučene Generacije
+
+### FY (2017-danas) - Trenutna Generacija
+- Moderna platforma MLB Evo
+- S line i SQ5 sportske verzije
+- Plug-in hibrid 55 TFSIe
+- Napredni Matrix LED farovi
+- Cijena rabljenog: 28.000-50.000€
+
+### 8R (2008-2017) - Prethodna Generacija
+- Provjerena pouzdanost
+- Dostupnija cijena
+- Još uvijek moderan dizajn
+- Cijena rabljenog: 12.000-25.000€
+
+## Najpopularniji Motori
+
+### 40 TDI (2.0 diesel, 190 KS)
+- **Najbolji izbor za većinu kupaca**
+- Prosječna potrošnja: 6-7 l/100km
+- Dovoljno snage za svakodnevnu vožnju
+- Izvrsna pouzdanost
+
+### 45 TFSI (2.0 benzin turbo, 265 KS)
+- Dinamičan i odzivan
+- Idealan za kratke gradske vožnje
+- S-tronic mjenjač za brze promjene
+
+### SQ5 (3.0 V6 TDI/TFSI, 347+ KS)
+- Sportski SUV bez kompromisa
+- 0-100 km/h za 5.1 sekundi
+- Sportski ovjes i kočnice
+- Za entuzijaste
+
+### 55 TFSIe (Plug-in Hybrid)
+- 367 KS ukupne snage
+- Do 62 km električnog dometa
+- Idealan za gradsku vožnju + autocestu
+
+## Na Što Paziti
+
+### Potencijalni Problemi
+- **DSG/S-tronic mjenjač** - potreban servis svakih 60.000 km
+- **Vodena pumpa** kod 2.0 TFSI motora
+- **Mechatronika** kod DSG mjenjača
+- **Uljna potrošnja** kod starijih TFSI motora
+
+### Preporučene Provjere
+- S-tronic/DSG dijagnostika
+- Provjera quattro sustava
+- Test svih elektroničkih sustava
+- Provjera Matrix LED farova (ako ih ima)
+
+## Usporedba s Konkurencijom
+
+| Značajka | Audi Q5 | BMW X3 | Mercedes GLC |
+|----------|---------|--------|--------------|
+| Pogon | quattro (serijski) | xDrive (opcija) | 4MATIC (opcija) |
+| Kvaliteta izrade | ★★★★★ | ★★★★ | ★★★★★ |
+| Vozna dinamika | ★★★★ | ★★★★★ | ★★★★ |
+| Udobnost | ★★★★★ | ★★★★ | ★★★★★ |
+
+## Troškovi Održavanja
+
+Godišnji troškovi za Q5 40 TDI:
+- Veliki servis: 500-750€
+- Mali servis: 250-350€
+- Gume (set): 700-1.000€
+- DSG servis (svaki 3. servis): 400€
+
+## Zaključak
+
+Audi Q5 je idealan za kupce koji cijene kvalitetu izrade, pouzdanost i svestrannost. S quattro pogonom, Q5 je spreman za svaki izazov - od gradske gužve do zimskih cesta.
+
+Zainteresirani za Audi Q5? [Pogledajte našu ponudu](/automobili) ili nas [kontaktirajte za uvoz](/usluge).`,
+    date: "2026-03-08",
+    readTime: "8 min",
+    category: "Recenzije",
+    image: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800&q=80",
+  },
+  {
+    id: "porsche-cayenne-vodic",
+    title: "Porsche Cayenne: Sportski SUV koji Mijenja Pravila Igre",
+    excerpt: "Porsche Cayenne je SUV s dušom sportskog automobila. Performanse, luksuz i prestiž - zašto je rabljeni Cayenne pametna investicija.",
+    content: `Kada je Porsche 2002. predstavio Cayenne, mnogi su bili skeptični. Danas je Cayenne jedan od najuspješnijih modela u povijesti marke i definira segment sportskih SUV-ova.
+
+## Porsche DNA u SUV Formatu
+
+Cayenne nije samo luksuzni SUV - to je **pravi Porsche**:
+- Sportski ovjes s PASM sustavom
+- Precizno upravljanje
+- Nevjerojatne performanse za SUV
+- Porsche Traction Management (PTM)
+
+## Zašto Rabljeni Cayenne?
+
+### Deprecijacija u Vašu Korist
+- **Novi Cayenne:** od 95.000€
+- **Rabljeni Cayenne (3 god):** od 55.000€
+- **Ušteda:** do 40.000€!
+
+### Zadržava Vrijednost
+Porsche ima **najbolju zadržanost vrijednosti** među premium markama. Nakon početne deprecijacije, Cayenne drži cijenu bolje od konkurencije.
+
+## Preporučene Generacije
+
+### E3/9YA (2018-danas) - Treća Generacija
+Najmodernija generacija nudi:
+- **Cayenne:** 3.0 V6 turbo, 340 KS
+- **Cayenne S:** 2.9 V6 bi-turbo, 440 KS
+- **Cayenne E-Hybrid:** 462 KS, plug-in hibrid
+- **Cayenne Turbo:** 4.0 V8, 550 KS
+- **Cayenne Turbo GT:** 4.0 V8, 640 KS (!!)
+
+### 92A (2010-2017) - Druga Generacija
+Izvrsna vrijednost:
+- Pouzdani V6 i V8 motori
+- Cayenne Diesel s izvrsnom ekonomičnosti
+- Cijena od 25.000-45.000€
+- Još uvijek impresivne performanse
+
+## Jedinstvene Značajke
+
+### Sport Chrono Paket
+- Launch Control za maksimalno ubrzanje
+- Sport i Sport+ modovi
+- Kronometar na instrument ploči
+- Oštrija reakcija motora i mjenjača
+
+### PASM (Porsche Active Suspension Management)
+- Elektronički kontrolirani amortizeri
+- Prilagođava se stilu vožnje
+- Komfor za autocestu, sportskost za zavoje
+
+### Porsche Dynamic Chassis Control (PDCC)
+- Aktivni stabilizatori
+- Minimalno naginjanje u zavojima
+- SUV koji se vozi kao sportski auto
+
+## Coupe vs. SUV
+
+Od 2019. Cayenne dolazi i u **Coupe** varijanti:
+- Sportskiji dizajn
+- Niža linija krova
+- Panoramski krov (serijski)
+- Malo manji prtljažnik (ali još uvijek ogroman)
+
+## Na Što Paziti
+
+### Česti Problemi
+- **Curenje rashladne tekućine** kod V8 motora (plastične cijevi)
+- **PDCC sustav** - popravak može biti skup
+- **Transfer kutija** - provjerite da nema vibracija
+- **Zračni ovjes** - provjerite sve 4 opruge
+
+### Obvezne Provjere
+- Porsche PIWIS dijagnostika (jedini pravi način)
+- Provjera turbopunjača
+- Test PASM sustava na različitim modovima
+- Provjera kočionog sustava (PCCB keramičke kočnice su skupe za zamjenu)
+
+## Troškovi Održavanja
+
+Budimo iskreni - Porsche nije jeftin za održavanje:
+- Veliki servis: 800-1.200€
+- Mali servis: 400-600€
+- Gume (set): 1.200-2.000€
+- Kočione pločice + diskovi: 1.500-3.000€
+- PCCB kočnice (ako ih ima): 8.000-15.000€
+
+**Ali:** redovito održavanje sprječava skupe popravke. Porsche koji je servisiran u ovlaštenom servisu je izuzetno pouzdan.
+
+## Cijena na Hrvatskom Tržištu
+
+- **E3 Cayenne (2019-2021):** 55.000-75.000€
+- **E3 Cayenne S (2019-2021):** 65.000-90.000€
+- **E3 Cayenne E-Hybrid (2019-2021):** 60.000-80.000€
+- **92A Cayenne S (2015-2017):** 35.000-50.000€
+
+## Zaključak
+
+Porsche Cayenne je za kupce koji ne žele kompromise. Ako želite SUV koji se vozi kao sportski auto, izgleda spektakularno i drži vrijednost - Cayenne je jedini pravi izbor.
+
+Sanjate o Porsche Cayenne? [Kontaktirajte NaviMoto](/usluge) - pronađemo vam savršeni primjerak iz EU!`,
+    date: "2026-03-01",
+    readTime: "9 min",
+    category: "Recenzije",
+    image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80",
+  },
+  {
+    id: "volvo-xc60-sigurnost",
+    title: "Volvo XC60: Najsigurniji Rabljeni SUV na Tržištu",
+    excerpt: "Volvo XC60 je sinonim za sigurnost. Zašto je idealan obiteljski SUV i kako odabrati pravi rabljeni primjerak? Sve o XC60 na jednom mjestu.",
+    content: `Volvo XC60 je dosljedno jedan od **najsigurnijih automobila na svijetu**. Za obitelji koje stavljaju sigurnost na prvo mjesto, XC60 je nenadmašan izbor.
+
+## Sigurnost Bez Premca
+
+### Euro NCAP: 5 Zvjezdica
+Volvo XC60 redovito osvaja najviše ocjene u testovima sigurnosti:
+- **Zaštita odraslih:** 98%
+- **Zaštita djece:** 87%
+- **Zaštita pješaka:** 76%
+- **Sigurnosni sustavi:** 95%
+
+### Intellisafe Sustav
+Volvo je pionir u sigurnosnoj tehnologiji:
+- **City Safety** - automatsko kočenje u gradu
+- **Pilot Assist** - polu-autonomna vožnja
+- **BLIS** - praćenje mrtvog kuta
+- **Cross Traffic Alert** - upozorenje pri izlazu iz parkirnog mjesta
+- **Run-off Road Protection** - zaštita pri slijetanju s ceste
+
+### Struktura Karoserije
+- Ultra-čvrsti boron čelik
+- Napredni airbag sustav (7+ airbagova)
+- Whiplash zaštita sjedala (WHIPS)
+- Automatsko pozivanje hitnih službi
+
+## Skandinavski Dizajn
+
+Volvo XC60 je i vizualno impresivan:
+- **Thor's Hammer** LED farovi - prepoznatljiv dizajn
+- Čist, minimalistički interijer
+- Premium materijali (drvo, koža, metal)
+- Bowers & Wilkins audio sustav (opcija)
+
+## Preporučene Verzije
+
+### T6 AWD (2.0 benzin turbo + supercharger, 320 KS)
+- Snažan i odzivan
+- Drive-E tehnologija
+- Idealan za autocestu
+
+### T8 Plug-in Hybrid (407 KS)
+- Električni domet do 50 km
+- Najsnažnija verzija
+- Niske emisije CO2
+
+### D5 AWD (2.0 diesel, 235 KS)
+- Ekonomičan za veće kilometraže
+- PowerPulse tehnologija (eliminira turbo lag)
+- Prosječna potrošnja: 6-7 l/100km
+
+### B5 AWD (2.0 benzin mild-hybrid, 250 KS)
+- Najnovija mild-hybrid tehnologija
+- Dobar balans snage i potrošnje
+- 48V električni sustav
+
+## R-Design vs. Inscription
+
+### R-Design
+- Sportskiji izgled
+- Crni detalji
+- Sportska sjedala
+- Čvršći ovjes
+
+### Inscription
+- Elegantniji izgled
+- Kromirana oprema
+- Udobnija sjedala
+- Mekši ovjes
+
+**Naša preporuka:** R-Design za mlađe kupce, Inscription za one koji preferiraju komfor.
+
+## Na Što Paziti
+
+### Potencijalni Problemi
+- **Automatski mjenjač (Aisin)** - redovita zamjena ulja je ključna
+- **Turbo/Supercharger** kod T6 - provjerite rad na visokim okretajima
+- **Infotainment sustav Sensus** - ponekad spor, ali popravljen ažuriranjima
+- **Prednji kočioni diskovi** - trošiviji kod sportskije vožnje
+
+### Preporučene Provjere
+- Volvo VIDA dijagnostika
+- Provjera svih sigurnosnih sustava
+- Test Pilot Assist sustava
+- Provjera City Safety kalibracije
+
+## Troškovi Održavanja
+
+Volvo je iznenađujuće pristupačan za održavanje:
+- Veliki servis: 500-700€
+- Mali servis: 250-350€
+- Gume (set): 700-1.000€
+- Kočione pločice: 250-400€
+
+## Cijena na Hrvatskom Tržištu
+
+- **XC60 D5 R-Design (2018-2020):** 30.000-42.000€
+- **XC60 T6 R-Design (2018-2020):** 33.000-45.000€
+- **XC60 T8 Inscription (2019-2021):** 38.000-55.000€
+- **XC60 B5 (2020-2022):** 35.000-48.000€
+
+## Zaključak
+
+Volvo XC60 je automobil koji štiti ono što vam je najvažnije - vašu obitelj. Kombinacija vrhunske sigurnosti, skandinavskog dizajna i premium udobnosti čini ga jednim od najboljih izbora u segmentu.
+
+Želite Volvo XC60? [Pogledajte našu ponudu](/automobili) ili nas [kontaktirajte za uvoz](/usluge)!`,
+    date: "2026-02-25",
+    readTime: "8 min",
+    category: "Recenzije",
+    image: "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=800&q=80",
+  },
+];
 const categoryColors: Record<string, string> = {
   Savjeti: "bg-accent text-accent-foreground",
   Recenzije: "bg-primary text-primary-foreground",
