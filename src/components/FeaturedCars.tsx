@@ -127,7 +127,7 @@ const FeaturedCars = ({
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
           {cars.map(car => <Card key={car.id} className="overflow-hidden hover:shadow-[var(--shadow-premium)] transition-all duration-300 group bg-card">
               <div className="relative overflow-hidden">
-                <img src={car.image} alt={`${car.brand} ${car.model}`} className={`w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500 ${car.id === 3 ? 'cursor-pointer opacity-75' : ''} ${car.id === 5 ? 'cursor-pointer' : ''}`} onClick={() => {
+                <img src={car.image} alt={`${car.brand} ${car.model}`} className={`w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500 ${(car.id === 3 || car.id === 5) ? 'cursor-pointer opacity-75' : ''}`} onClick={() => {
                   if (car.id === 3) setGalleryOpen(true);
                   if (car.id === 5) setGalleryOpen2(true);
                 }} />
@@ -136,14 +136,9 @@ const FeaturedCars = ({
                     {t.comingSoon}
                   </Badge>
                 )}
-                {car.id === 3 && (
+                {(car.id === 3 || car.id === 5) && (
                   <Badge className="absolute top-4 right-4 bg-destructive text-destructive-foreground">
                     {t.sold}
-                  </Badge>
-                )}
-                {car.id === 5 && (
-                  <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
-                    {t.available}
                   </Badge>
                 )}
               </div>
