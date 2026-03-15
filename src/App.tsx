@@ -7,6 +7,7 @@ import Index from "./pages/Index";
 import Automobili from "./pages/Automobili";
 import Usluge from "./pages/Usluge";
 import Najam from "./pages/Najam";
+import Blog from "./pages/Blog";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
