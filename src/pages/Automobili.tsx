@@ -276,9 +276,9 @@ const Automobili = () => {
                       U Dolasku
                     </Badge>
                   )}
-                  {car.id === 3 && (
-                    <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground">
-                      Dostupno
+                  {car.id === 5 && (
+                    <Badge className="absolute top-4 right-4 bg-destructive text-destructive-foreground">
+                      Prodano
                     </Badge>
                   )}
                 </div>
