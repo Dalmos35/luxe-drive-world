@@ -1,6 +1,7 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Car } from "lucide-react";
+import { Link } from "react-router-dom";
 
 interface NajamProps {
   language: string;
@@ -150,6 +151,22 @@ const Najam = ({ language }: NajamProps) => {
               Index Oglasi
             </a>
           </Button>
+        </div>
+
+        {/* Internal cross-links */}
+        <div className="flex flex-col sm:flex-row gap-4 justify-center mt-8">
+          <Link
+            to="/automobili"
+            className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-card border border-border text-foreground font-semibold rounded-lg hover:bg-accent/10 transition-colors"
+          >
+            🚗 {language === "hr" ? "Pogledajte automobile na prodaju" : language === "en" ? "View cars for sale" : "Autos zum Verkauf ansehen"}
+          </Link>
+          <Link
+            to="/usluge"
+            className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-card border border-border text-foreground font-semibold rounded-lg hover:bg-accent/10 transition-colors"
+          >
+            🔧 {language === "hr" ? "Naše usluge" : language === "en" ? "Our services" : "Unsere Dienste"}
+          </Link>
         </div>
       </div>
     </section>
