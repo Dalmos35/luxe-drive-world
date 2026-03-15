@@ -55,6 +55,7 @@ const Footer = ({ language }: FooterProps) => {
               <li><Link to="/automobili" className="text-sm text-muted-foreground hover:text-accent transition-colors">{t.cars}</Link></li>
               <li><Link to="/usluge" className="text-sm text-muted-foreground hover:text-accent transition-colors">{t.services}</Link></li>
               <li><Link to="/najam" className="text-sm text-muted-foreground hover:text-accent transition-colors">{t.rental}</Link></li>
+              <li><Link to="/blog" className="text-sm text-muted-foreground hover:text-accent transition-colors">Blog</Link></li>
             </ul>
           </nav>
           <div className="text-center">
