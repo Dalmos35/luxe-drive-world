@@ -1,12 +1,13 @@
 import { Button } from "@/components/ui/button";
 import { Phone, Mail, MapPin, Facebook, Instagram } from "lucide-react";
+import { Link } from "react-router-dom";
 import njuskaloLogo from "@/assets/njuskalo-logo.png";
+
 interface ContactProps {
   language: string;
 }
-const Contact = ({
-  language
-}: ContactProps) => {
+
+const Contact = ({ language }: ContactProps) => {
   const translations = {
     hr: {
       title: "Kontaktirajte Nas",
@@ -18,7 +19,12 @@ const Contact = ({
       phoneValue: "+385 (0) 91 549 1899",
       emailValue: "info@navimotion.hr",
       addressValue: "Gajeva, 21000 Split, Hrvatska",
-      socialMedia: "Pratite Nas"
+      socialMedia: "Pratite Nas",
+      findUs: "Pronađite Nas",
+      quickLinks: "Brzi Linkovi",
+      linkAuto: "Pogledajte automobile",
+      linkUsluge: "Naše usluge",
+      linkNajam: "Najam vozila",
     },
     en: {
       title: "Get in Touch",
@@ -30,7 +36,12 @@ const Contact = ({
       phoneValue: "+385 (0) 91 549 1899",
       emailValue: "info@navimotion.hr",
       addressValue: "Gajeva, 21000 Split, Hrvatska",
-      socialMedia: "Follow Us"
+      socialMedia: "Follow Us",
+      findUs: "Find Us",
+      quickLinks: "Quick Links",
+      linkAuto: "View cars",
+      linkUsluge: "Our services",
+      linkNajam: "Car rental",
     },
     de: {
       title: "Kontaktieren Sie uns",
@@ -42,9 +53,15 @@ const Contact = ({
       phoneValue: "+385 (0) 91 549 1899",
       emailValue: "info@navimotion.hr",
       addressValue: "Gajeva, 21000 Split, Hrvatska",
-      socialMedia: "Folgen Sie uns"
-    }
+      socialMedia: "Folgen Sie uns",
+      findUs: "Finden Sie uns",
+      quickLinks: "Schnelle Links",
+      linkAuto: "Autos ansehen",
+      linkUsluge: "Unsere Dienste",
+      linkNajam: "Autovermietung",
+    },
   };
+
   const t = translations[language as keyof typeof translations];
 
   const openInNewTab = (url: string) => {
@@ -54,13 +71,16 @@ const Contact = ({
     }
   };
 
-  return <section id="contact" className="py-20">
+  return (
+    <section id="contact" className="py-20">
       <div className="container mx-auto px-4">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-foreground">
-            {t.title}
-          </h2>
-          <p className="text-xl text-muted-foreground mb-8 whitespace-pre-line">{t.subtitle}</p>
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-foreground">
+              {t.title}
+            </h2>
+            <p className="text-xl text-muted-foreground whitespace-pre-line">{t.subtitle}</p>
+          </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
             <div className="p-6 bg-card rounded-lg">
@@ -84,7 +104,50 @@ const Contact = ({
             </div>
           </div>
 
+          {/* Google Maps */}
           <div className="mb-12">
+            <h3 className="text-2xl font-bold mb-6 text-center text-foreground">{t.findUs}</h3>
+            <div className="rounded-lg overflow-hidden border border-border">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2893.8!2d16.4402!3d43.5081!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x13355dfc6bbcf517%3A0x5e1b8a99e2b1c2c!2sGajeva%20ul.%2C%2021000%2C%20Split!5e0!3m2!1shr!2shr!4v1700000000000"
+                width="100%"
+                height="350"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="NaviMotion lokacija - Gajeva, Split"
+              />
+            </div>
+          </div>
+
+          {/* Quick Links for internal linking */}
+          <div className="mb-12">
+            <h3 className="text-2xl font-bold mb-6 text-center text-foreground">{t.quickLinks}</h3>
+            <div className="flex justify-center gap-4 flex-wrap">
+              <Link
+                to="/automobili"
+                className="px-6 py-3 bg-card rounded-lg hover:bg-accent/10 transition-colors text-foreground font-medium border border-border"
+              >
+                🚗 {t.linkAuto}
+              </Link>
+              <Link
+                to="/usluge"
+                className="px-6 py-3 bg-card rounded-lg hover:bg-accent/10 transition-colors text-foreground font-medium border border-border"
+              >
+                🔧 {t.linkUsluge}
+              </Link>
+              <Link
+                to="/najam"
+                className="px-6 py-3 bg-card rounded-lg hover:bg-accent/10 transition-colors text-foreground font-medium border border-border"
+              >
+                🔑 {t.linkNajam}
+              </Link>
+            </div>
+          </div>
+
+          {/* Social Media */}
+          <div className="mb-12 text-center">
             <h3 className="text-2xl font-bold mb-6 text-foreground">{t.socialMedia}</h3>
             <div className="flex justify-center gap-6 flex-wrap">
               <a href="https://www.facebook.com/profile.php?id=61581104423446"
@@ -125,10 +188,10 @@ const Contact = ({
               </a>
             </div>
           </div>
-
-          
         </div>
       </div>
-    </section>;
+    </section>
+  );
 };
+
 export default Contact;

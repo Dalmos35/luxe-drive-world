@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 interface ServicesProps {
   language: string;
 }
@@ -10,6 +12,8 @@ const Services = ({ language }: ServicesProps) => {
       price: "750 € + Prijevoz",
       description: "Uključuje sve korake – od komunikacije i pregovora s prodavateljem do organizacije prijevoza, uvoza i kompletne administracije. Izražena cijena je s PDV-om.",
       secondServiceTitle: "Posredovanje u prodaji vlastitog automobila",
+      browseAutos: "Pregledajte naše automobile",
+      rentCars: "Pogledajte najam vozila",
     },
     en: {
       title: "Services",
@@ -17,6 +21,8 @@ const Services = ({ language }: ServicesProps) => {
       price: "750 €",
       description: "Includes all steps – from communication and negotiation with the seller to organizing transport, import, and complete administration. The stated price is with VAT.",
       secondServiceTitle: "Mediation in helping to sell your own car",
+      browseAutos: "Browse our cars",
+      rentCars: "View car rental",
     },
     de: {
       title: "Dienstleistungen",
@@ -24,6 +30,8 @@ const Services = ({ language }: ServicesProps) => {
       price: "750 €",
       description: "Umfasst alle Schritte – von der Kommunikation und Verhandlung mit dem Verkäufer bis zur Organisation des Transports, Imports und der vollständigen Verwaltung. Der angegebene Preis ist mit MwSt.",
       secondServiceTitle: "Vermittlung beim Verkauf Ihres eigenen Autos",
+      browseAutos: "Unsere Autos ansehen",
+      rentCars: "Autovermietung ansehen",
     },
   };
 
@@ -53,6 +61,22 @@ const Services = ({ language }: ServicesProps) => {
             <h3 className="text-2xl font-semibold text-foreground mb-4">
               {t.secondServiceTitle}
             </h3>
+          </div>
+
+          {/* Internal cross-links */}
+          <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
+            <Link
+              to="/automobili"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-accent text-accent-foreground font-semibold rounded-lg hover:bg-accent/90 transition-colors"
+            >
+              🚗 {t.browseAutos}
+            </Link>
+            <Link
+              to="/najam"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-card border border-border text-foreground font-semibold rounded-lg hover:bg-accent/10 transition-colors"
+            >
+              🔑 {t.rentCars}
+            </Link>
           </div>
         </div>
       </div>
