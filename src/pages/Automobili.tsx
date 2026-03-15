@@ -147,6 +147,37 @@ const Automobili = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEOHead
+        title="Rabljeni Automobili Split - Mercedes, BMW, Audi | NaviMoto"
+        description="Premium rabljeni automobili Split - Mercedes-Benz GLC, BMW, Audi, Porsche, Volvo. Provjerena vozila s garancijom. Najbolje cijene luksuznih rabljenih auta u Hrvatskoj."
+        canonical="https://navimoto.lovable.app/automobili"
+        jsonLd={{
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          name: "NaviMoto Premium Rabljeni Automobili",
+          description: "Kolekcija premium rabljenih automobila u Splitu",
+          url: "https://navimoto.lovable.app/automobili",
+          numberOfItems: cars.filter(c => !c.sold).length,
+          itemListElement: cars.filter(c => !c.sold).map((car, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            item: {
+              "@type": "Car",
+              name: `${car.brand} ${car.model}`,
+              modelDate: String(car.year),
+              mileageFromOdometer: { "@type": "QuantitativeValue", value: car.mileage },
+              fuelType: car.fuel,
+              offers: {
+                "@type": "Offer",
+                price: car.price.replace(/[^0-9]/g, ""),
+                priceCurrency: "EUR",
+                availability: "https://schema.org/InStock",
+                seller: { "@type": "AutoDealer", name: "NaviMotion j.d.o.o." }
+              }
+            }
+          }))
+        }}
+      />
       <Navigation />
       
       <main className="pt-32 pb-20">
