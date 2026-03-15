@@ -103,6 +103,13 @@ const Navigation = () => {
             >
               Najam
             </Link>
+            <Link
+              to="/blog"
+              className="text-foreground hover:text-accent transition-colors"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              Blog
+            </Link>
             <a
               href="/#about"
               target="_blank"
