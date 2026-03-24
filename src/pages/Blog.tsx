@@ -1,4 +1,5 @@
 import { useState } from "react";
+import porscheSplitImg from "@/assets/porsche-split-vodic.jpg";
 import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
