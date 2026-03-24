@@ -108,7 +108,7 @@ Kao vaš pouzdani lokalni partner, NaviMotion j.d.o.o. olakšava put do savršen
     date: "2026-03-24",
     readTime: "12 min",
     category: "Vodič",
-    image: "/src/assets/porsche-split-vodic.jpg",
+    image: porscheSplitImg,
   },
   {
     id: "kako-kupiti-rabljeni-auto",
