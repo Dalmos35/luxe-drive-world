@@ -1,4 +1,5 @@
 import { useState } from "react";
+import porscheSplitImg from "@/assets/porsche-split-vodic.jpg";
 import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
@@ -20,6 +21,95 @@ interface BlogPost {
 }
 
 const blogPosts: BlogPost[] = [
+  {
+    id: "vodic-luksuzna-vozila-2026",
+    title: "Vodič kroz ponudu, servis i kupnju luksuznih vozila 2026.",
+    excerpt: "Može li se istinski užitak u vožnji mjeriti brojem konjskih snaga ili osjećajem potpune sigurnosti? Kompletni vodič za kupnju i održavanje premium vozila u Dalmaciji.",
+    content: `Može li se istinski užitak u vožnji mjeriti brojem konjskih snaga ili osjećajem potpune sigurnosti dok ulazite u oštri zavoj iznad makarske rivijere? Za više od 1.200 vlasnika premium vozila u Dalmaciji, odgovor leži u besprijekornom spoju inženjerske izvrsnosti i lokalne stručnosti koju nudi porsche split. Slažete se da luksuz gubi svoj sjaj onog trenutka kada se pojavi sumnja u povijest održavanja ili strah od skrivenih kvarova koji mogu rezultirati troškovima većim od 12.500 €. Nitko ne želi da mu planirani bijeg na kristalno čistu obalu pokvari tehnička neispravnost uzrokovana nedostatkom povjerenja u neovlaštene uvoznike i njihova netransparentna obećanja.
+
+Ovaj vodič za 2026. godinu pruža vam sve ključne informacije o tome kako pronaći personalizirano i provjereno vozilo, osigurati vrhunski servis te uživati u vožnji bez ijedne brige o tehničkoj ispravnosti. Provest ćemo vas kroz rigorozne procese provjere rabljenih modela, analizirati specifične uvjete održavanja u izazovnoj mediteranskoj klimi i pokazati vam kako vaša investicija može zadržati svoju maksimalnu vrijednost kroz godine koje dolaze.
+
+## Key Takeaways
+
+- Otkrijte kako se vrhunska njemačka tehnologija spaja s opuštenim dalmatinskim luksuzom, čineći Split savršenom kulisom za legendarne modele poput 911 ili Taycana.
+- Upoznajte ponudu službenog centra Porsche Inter Auto Split i saznajte sve o prednostima kupnje novih vozila u samom srcu Dalmacije.
+- Naučite na što točno paziti pri odabiru rabljenog porsche split modela, uz stručni fokus na zaštitu vozila od specifičnih utjecaja morske soli i vlage.
+- Saznajte kako NaviMotion j.d.o.o., kao vaš pouzdani lokalni partner, olakšava put do savršenog rabljenog vozila kroz strogu selekciju i besprijekornu personaliziranu uslugu.
+
+## Porsche u Splitu: Više od automobila, simbol mediteranskog prestiža
+
+Split je grad koji ne trpi prosječnost. Njegove ulice, obrubljene tisućljetnim kamenom i okupane jadranskim suncem, zahtijevaju karakter koji im može parirati. Vožnja Porschea splitskom rivom ili usponom prema Marjanu nije tek puko kretanje od točke A do točke B; to je pažljivo režiran performans. Spoj hladne, kirurški precizne njemačke mehanike i vrelog dalmatinskog temperamenta stvara sinergiju koju rijetko koji drugi grad može ponuditi. Dok koračamo kroz 2026. godinu, tržište za porsche split doseže svoj vrhunac, privlačeći kolekcionare i entuzijaste koji u automobilu traže odraz vlastite ambicije.
+
+Zašto je baš Split idealna kulisa za modele poput legendarne 911-ice ili progresivnog Taycana? Odgovor leži u kontrastima. Preciznost kojom Porsche savladava zavoje savršeno odgovara dinamici splitskog prometa, dok tiha snaga električnih modela poštuje mir kristalno čistih uvala u okolici. Razumijevanje ovog brenda zahtijeva poznavanje šireg konteksta, a povijest marke Porsche uči nas da je svaki model dizajniran da traje i dominira, baš kao i Dioklecijanova palača koja prkosi vremenu.
+
+Zajednica vlasnika u Dalmaciji značajno se transformirala. Od 2021. do danas, broj registriranih Porsche vozila u Splitsko-dalmatinskoj županiji porastao je za 22%, što potvrđuje da lokalni vozači sve više cijene inženjersku izvrsnost.
+
+### Porsche kao investicija na lokalnom tržištu
+
+Kupnja Porschea u Splitu odavno je prestala biti samo trošak. To je strateški financijski potez. Rabljeni modeli 911 (serija 992) na hrvatskom tržištu zadržavaju do 88% svoje vrijednosti nakon tri godine, što je podatak koji fascinira poslovne krugove. Snažan utjecaj ima i luksuzni turizam. Vlasnici ekskluzivnih vila na otocima i obali sve češće uvrštavaju Porsche u svoju ponudu, jer dnevni najam ovakvih vozila u sezoni doseže iznose od 950 € do 1.400 €. U poslovnim krugovima Splita, Porsche je postao standardni "dress code" koji signalizira pouzdanost i uspjeh bez potrebe za suvišnim riječima.
+
+### Najpopularnije rute za uživanje u vožnji oko Splita
+
+Da biste doista osjetili dušu svog automobila, morate ga izvesti iz gradske gužve. Okolica Splita nudi staze koje kao da su projektirane u Stuttgartu:
+
+- **Jadranska magistrala prema Makarskoj:** Dionica od 60 kilometara koja nudi savršen balans između oštrih zavoja i dugih pravaca uz samu obalu. Ovdje 911-ica pokazuje svoju nadmoć u prianjanju.
+- **Uspon na Biokovo (Sveti Jure):** Za one koji posjeduju Caymana ili Boxstera, serpentine prema vrhu Biokova su ultimativni test agilnosti. Svaki zavoj na ovoj ruti zahtijeva maksimalnu koncentraciju i nagrađuje vozača kirurškom preciznošću upravljača.
+- **Brza cesta prema Dugopolju:** Idealna za testiranje stabilnosti Taycana pri većim brzinama. Ova dionica omogućuje da osjetite trenutačni okretni moment električnog motora uz vrhunsku zvučnu izolaciju kabine.
+
+## Porsche Inter Auto Split: Službeni centar i ponuda novih vozila
+
+Porsche Inter Auto Split predstavlja centralnu točku za sve ljubitelje vrhunskog inženjeringa u Dalmaciji. Ovaj centar nije samo prodajni prostor; on je dom luksuza gdje se susreću precizna njemačka tehnologija i mediteranski stil života. Centar u Splitu nudi cjelovit portfelj grupacije, uključujući najnovije modele, čime pokriva širok spektar potreba, od gradske vožnje do poslovne elegancije.
+
+Proces nabave novog vozila u splitskom salonu temelji se na potpunoj personalizaciji. Kupci ne biraju samo automobil s lagera. Oni sudjeluju u stvaranju jedinstvenog stroja. Kroz sustav Porsche Exclusive Manufaktur, možete birati između više od 150 različitih nijansi boja eksterijera i desetaka varijanti kožnih obloga. Svaki porsche split naručen u ovom centru nosi pečat individualnosti svog vlasnika.
+
+### Aktualni modeli dostupni u splitskom salonu 2026.
+
+Ponuda za 2026. godinu fokusirana je na spoj tradicije i futurizma:
+
+- **Porsche 911** ostaje bezvremenska ikona koja plijeni poglede na splitskoj Rivi. Novi hibridni sustavi donose trenutni odziv na gas koji oduzima dah.
+- **Taycan** postavlja standarde na dalmatinskim prometnicama. Uz poboljšanu infrastrukturu punionica u Splitu i okolici, Taycan omogućuje doseg veći od 600 kilometara s jednim punjenjem.
+- **Cayenne i Macan** ostaju prvi izbor za obitelji. Njihov prostrani prtljažnik i pogon na sva četiri kotača idealni su za vikend izlete na Biokovo ili istraživanje skrivenih plaža.
+
+### Servisni standardi i Top Card pogodnosti
+
+Održavanje vašeg vozila u ovlaštenom centru ključno je za dugovječnost i očuvanje tvorničkog jamstva. Porsche Inter Auto Split koristi isključivo originalne rezervne dijelove koji su prošli rigorozna testiranja.
+
+- **Top Card paketi:** Posebne pogodnosti za vozila starija od 4 godine, uključujući popuste na rad i materijal do 25%.
+- **Mobilno jamstvo:** Sigurnost na cesti 24 sata dnevno, bilo gdje u Europi.
+- **Digitalna servisna knjiga:** Transparentna povijest održavanja koja značajno podiže vrijednost vozila pri budućoj prodaji.
+- **Pick-up & Delivery usluga:** Preuzimanje vozila na vašoj adresi i povratak nakon obavljenog servisa.
+
+Prosječna ocjena zadovoljstva klijenata u 2025. godini iznosila je visokih 4.8 od 5, što potvrđuje posvećenost tima u Splitu svakom detalju.
+
+## Rabljeni Porsche Split: Gdje pronaći provjerena vozila?
+
+Kupnja rabljenog Porschea zahtijeva posebnu pažnju. Evo na što treba paziti:
+
+### Zaštita od mediteranske klime
+
+- **Morska sol i vlaga** mogu utjecati na elektroniku i karoseriju
+- Redovito provjeravajte zaštitu podvozja
+- Keramička zaštita laka je preporučena investicija
+- Garažiranje je ključno za očuvanje vozila
+
+### Checklista za kupnju Porschea u Splitu
+
+- Provjerite kompletnu servisnu povijest u ovlaštenom servisu
+- Zatražite PIWIS dijagnostiku - jedini pravi način provjere Porsche elektronike
+- Testirajte PASM ovjes na različitim podlogama
+- Provjerite stanje turbopunjača i kočionog sustava
+- Provjerite ima li znakova korozije uzrokovane morskom solju
+
+## NaviMotion j.d.o.o. - Vaš pouzdani lokalni partner
+
+Kao vaš pouzdani lokalni partner, NaviMotion j.d.o.o. olakšava put do savršenog rabljenog vozila kroz strogu selekciju i besprijekornu personaliziranu uslugu. Svako vozilo prolazi 150-točkastnu inspekciju prije nego što dođe do vas.
+
+[Pogledajte našu trenutnu ponudu](/automobili) ili nas [kontaktirajte za više informacija](/usluge).`,
+    date: "2026-03-24",
+    readTime: "12 min",
+    category: "Vodič",
+    image: porscheSplitImg,
+  },
   {
     id: "kako-kupiti-rabljeni-auto",
     title: "Kako Kupiti Rabljeni Automobil: Kompletni Vodič za 2026.",
