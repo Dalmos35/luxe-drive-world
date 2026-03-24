@@ -112,7 +112,30 @@ Kao vaš pouzdani lokalni partner, NaviMotion j.d.o.o. olakšava put do savršen
     image: porscheSplitImg,
   },
   {
-    id: "kako-kupiti-rabljeni-auto",
+    id: "navimotion-rabljeni-porsche",
+    title: "Navimotion: Vaš most do savršenog rabljenog Porschea",
+    excerpt: "Strast prema vrhunskom inženjeringu ne poznaje granice. Saznajte kako Navimotion kao vaš lokalni partner olakšava put do savršenog rabljenog Porschea u Splitu.",
+    content: `Strast prema vrhunskom inženjeringu ne poznaje granice, a u Navimotionu tu strast živimo svaki dan. Naša priča započela je na moru, no ljubav prema preciznosti i performansama prirodno nas je dovela do asfalta. Razumijemo da potraga za porsche split modelima može biti izazovna jer tržište luksuznih rabljenih vozila zahtijeva razinu stručnosti koju rijetki posjeduju. Mi nismo samo posrednici; mi smo vaši lokalni partneri koji spajaju dalmatinski temperament s njemačkom preciznošću. Naš tim čine entuzijasti koji prepoznaju razliku između dobrog automobila i onog koji je u besprijekornom stanju, osiguravajući da svaki klijent osjeti sigurnost pri investiciji u legendarnu marku iz Stuttgarta.
+
+Transparentnost je temelj na kojem gradimo povjerenje u svijetu luksuza gdje su ulozi visoki. Kupnja rabljenog Porschea često nosi skrivene rizike, od nejasne povijesti održavanja do prikrivenih oštećenja koja mogu koštati preko 15.000 € u popravcima. U Navimotionu primjenjujemo rigorozne standarde selekcije. Svako vozilo prolazi detaljnu provjeru u 111 točaka, sličnu onoj koju provode tvornički servisi, kako bismo eliminirali svaku sumnju. Fokusirani smo na modele s potpunom servisnom poviješću i originalnom kilometražom, jer znamo da dugoročno zadovoljstvo klijenta vrijedi više od bilo koje brze prodaje.
+
+## Personalizirana usluga pronalaska vozila
+
+Pronaći specifičan model, poput 911 Carrere u određenoj nijansi plave ili Taycana s točno definiranim paketom opreme, zahtijeva pristup europskim bazama podataka koje nisu dostupne općoj javnosti. Naš proces započinje detaljnim savjetovanjem gdje analiziramo vaše navike vožnje i estetske preferencije. Nakon što lociramo potencijalno vozilo, naši stručnjaci obavljaju fizički pregled na lokaciji, bilo da se automobil nalazi u Münchenu ili Milanu. Preuzimamo kompletnu logistiku, uključujući izračun posebnog poreza na motorna vozila (PPMV) koji u Hrvatskoj može značajno varirati ovisno o emisiji CO2, te rješavamo svu papirologiju do same registracije u Splitu.
+
+## Zašto odabrati Navimotion u Splitu?
+
+Split je specifična sredina gdje se povjerenje gradi godinama, a mi to duboko poštujemo. Naša lokalna prisutnost omogućuje nam da budemo dostupni za sve post-prodajne upite, savjete o održavanju ili buduću zamjenu vozila. Ne gledamo na vas kao na broj u tablici, već kao na člana zajednice ljubitelja vrhunskih strojeva. Naš cilj je pružiti osjećaj bezbrižnosti koji obično prati kupnju novog vozila, ali uz pametniju financijsku konstrukciju koju nudi tržište rabljenih automobila. Razumijemo lokalni mentalitet i znamo koliko je bitno da vaš porsche split cestama klizi bez ikakvih tehničkih poteškoća, ostavljajući vam samo čisti užitak u vožnji.
+
+Vjerujemo da proces nabave automobila treba biti jednako elegantan kao i sama vožnja uz obalu. Dok se vi fokusirate na planiranje svoje sljedeće rute prema dubrovačkim zidinama ili preko planinskih prijevoja, mi brinemo o tehničkim detaljima, carinskim deklaracijama i provjeri svakog vijka. Naša mreža partnera diljem Europe osigurava nam pristup vozilima koja su tek stigla na tržište, često i prije nego što se pojave na velikim oglasnicima.
+
+Vaš idealan sportski automobil udaljen je samo jedan razgovor. [Pogledajte našu ponudu rabljenih vozila](/automobili) i dopustite nam da pronađemo Porsche koji savršeno odgovara vašem stilu života. [Kontaktirajte nas](/usluge) za personaliziranu ponudu.`,
+    date: "2026-03-22",
+    readTime: "6 min",
+    category: "Vodič",
+    image: navimotionPorscheImg,
+  },
+  {
     title: "Kako Kupiti Rabljeni Automobil: Kompletni Vodič za 2026.",
     excerpt: "Sve što trebate znati prije kupnje rabljenog automobila - od provjere povijesti vozila do pregovora o cijeni. Savjeti stručnjaka iz NaviMoto tima.",
     content: `Kupnja rabljenog automobila može biti odlična investicija, ali zahtijeva pažljiv pristup. Evo našeg sveobuhvatnog vodiča koji će vam pomoći donijeti pravu odluku.
