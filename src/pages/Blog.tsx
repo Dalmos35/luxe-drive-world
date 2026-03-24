@@ -136,6 +136,7 @@ Vaš idealan sportski automobil udaljen je samo jedan razgovor. [Pogledajte naš
     image: navimotionPorscheImg,
   },
   {
+    id: "kako-kupiti-rabljeni-auto",
     title: "Kako Kupiti Rabljeni Automobil: Kompletni Vodič za 2026.",
     excerpt: "Sve što trebate znati prije kupnje rabljenog automobila - od provjere povijesti vozila do pregovora o cijeni. Savjeti stručnjaka iz NaviMoto tima.",
     content: `Kupnja rabljenog automobila može biti odlična investicija, ali zahtijeva pažljiv pristup. Evo našeg sveobuhvatnog vodiča koji će vam pomoći donijeti pravu odluku.
