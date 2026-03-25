@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 import porscheSplitImg from "@/assets/porsche-split-vodic.jpg";
 import navimotionPorscheImg from "@/assets/navimotion-porsche.jpg";
 import { Link } from "react-router-dom";
