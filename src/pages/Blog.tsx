@@ -1106,6 +1106,11 @@ const Blog = () => {
               </Card>
             ))}
           </div>
+
+          {/* Soro Blog Embed */}
+          <div className="max-w-7xl mx-auto mt-16">
+            <SoroBlogEmbed />
+          </div>
         </div>
       </main>
       <Footer language="hr" />
