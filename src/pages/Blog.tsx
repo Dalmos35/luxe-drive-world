@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 import porscheSplitImg from "@/assets/porsche-split-vodic.jpg";
 import navimotionPorscheImg from "@/assets/navimotion-porsche.jpg";
 import { Link } from "react-router-dom";
@@ -844,6 +844,30 @@ Volvo XC60 je automobil koji štiti ono što vam je najvažnije - vašu obitelj.
     image: "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=800&q=80",
   },
 ];
+const SoroBlogEmbed = () => {
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!containerRef.current) return;
+    const params = new URLSearchParams(window.location.search);
+    let url = 'https://app.trysoro.com/api/embed/46333a61-ae06-4d69-b0ac-8304f8a30e0f';
+    const post = params.get('post');
+    if (post) url += '?post=' + encodeURIComponent(post);
+    const script = document.createElement('script');
+    script.src = url;
+    containerRef.current.appendChild(script);
+    return () => {
+      script.remove();
+    };
+  }, []);
+
+  return (
+    <div ref={containerRef}>
+      <div id="soro-blog"></div>
+    </div>
+  );
+};
+
 const categoryColors: Record<string, string> = {
   Savjeti: "bg-accent text-accent-foreground",
   Recenzije: "bg-primary text-primary-foreground",
@@ -1105,6 +1129,11 @@ const Blog = () => {
                 </CardContent>
               </Card>
             ))}
+          </div>
+
+          {/* Soro Blog Embed */}
+          <div className="max-w-7xl mx-auto mt-16">
+            <SoroBlogEmbed />
           </div>
         </div>
       </main>
