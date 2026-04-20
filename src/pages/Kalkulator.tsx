@@ -553,6 +553,209 @@ const Kalkulator = () => {
               </TabsContent>
             </Tabs>
           </div>
+
+          {/* FAQ sekcija */}
+          <div className="max-w-4xl mx-auto mt-20">
+            <div className="text-center mb-10">
+              <div className="inline-flex items-center gap-2 px-4 py-2 bg-accent/10 rounded-full mb-4">
+                <HelpCircle className="h-4 w-4 text-accent" />
+                <span className="text-sm font-medium text-accent">Najčešća pitanja</span>
+              </div>
+              <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-3">
+                Pitanja i odgovori
+              </h2>
+              <p className="text-muted-foreground">
+                Sve što trebate znati o PPMV-u, uvozu vozila iz EU i leasingu.
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-2 gap-8">
+              {/* PPMV FAQ */}
+              <Card className="bg-card border-border">
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2 text-foreground text-xl">
+                    <Car className="h-5 w-5 text-accent" />
+                    Uvoz vozila i PPMV
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <Accordion type="single" collapsible className="w-full">
+                    <AccordionItem value="ppmv-1">
+                      <AccordionTrigger className="text-left">
+                        Što je PPMV i tko ga plaća?
+                      </AccordionTrigger>
+                      <AccordionContent className="text-muted-foreground">
+                        PPMV (Posebni porez na motorna vozila) jednokratni je porez koji se
+                        plaća prilikom prve registracije vozila u Hrvatskoj. Plaća ga svaka
+                        fizička ili pravna osoba koja uvozi vozilo iz EU ili kupuje novo vozilo,
+                        a iznos ovisi o novonabavnoj cijeni, emisiji CO₂, vrsti goriva i
+                        starosti vozila.
+                      </AccordionContent>
+                    </AccordionItem>
+
+                    <AccordionItem value="ppmv-2">
+                      <AccordionTrigger className="text-left">
+                        Kako se točno izračunava PPMV?
+                      </AccordionTrigger>
+                      <AccordionContent className="text-muted-foreground">
+                        Osnovica je novonabavna cijena vozila pomnožena s postotkom prema CO₂
+                        emisiji (od 1% do 18%). Za dizel se dodaje korekcija ovisno o emisiji.
+                        Zatim se primjenjuje umanjenje za starost vozila (od 0% za nova do 80%
+                        za vozila starija od 10 godina). Hibridi (PHEV) imaju dodatno umanjenje
+                        ovisno o električnom dometu.
+                      </AccordionContent>
+                    </AccordionItem>
+
+                    <AccordionItem value="ppmv-3">
+                      <AccordionTrigger className="text-left">
+                        Plaćaju li hibridi i električna vozila PPMV?
+                      </AccordionTrigger>
+                      <AccordionContent className="text-muted-foreground">
+                        Potpuno električna vozila ne plaćaju PPMV. Plug-in hibridi (PHEV) imaju
+                        umanjenje proporcionalno električnom dometu — ako je domet 100 km ili
+                        više, PPMV iznosi 0 €. Klasični hibridi se obračunavaju po standardnoj
+                        formuli za benzince.
+                      </AccordionContent>
+                    </AccordionItem>
+
+                    <AccordionItem value="ppmv-4">
+                      <AccordionTrigger className="text-left">
+                        Koji su sve troškovi uvoza osim PPMV-a?
+                      </AccordionTrigger>
+                      <AccordionContent className="text-muted-foreground">
+                        Osim PPMV-a plaćate: FZOEU naknadu (~100–150 €), homologaciju (~83 €),
+                        potvrdu proizvođača ako vozilo nema COC dokument (~53 €), prijevoz
+                        vozila iz EU (200–1.000 € ovisno o lokaciji), te troškove registracije
+                        u Hrvatskoj.
+                      </AccordionContent>
+                    </AccordionItem>
+
+                    <AccordionItem value="ppmv-5">
+                      <AccordionTrigger className="text-left">
+                        Je li izračun iz kalkulatora konačan?
+                      </AccordionTrigger>
+                      <AccordionContent className="text-muted-foreground">
+                        Ne. Kalkulator daje vrlo precizan informativan izračun temeljen na
+                        službenim formulama, ali konačan iznos ovjerava Carinska uprava. Za
+                        točnu ponudu i preuzimanje cjelokupnog procesa uvoza, kontaktirajte
+                        NaviMotion tim.
+                      </AccordionContent>
+                    </AccordionItem>
+
+                    <AccordionItem value="ppmv-6">
+                      <AccordionTrigger className="text-left">
+                        Iz kojih zemalja najčešće uvozite vozila?
+                      </AccordionTrigger>
+                      <AccordionContent className="text-muted-foreground">
+                        Najčešće iz Njemačke, Austrije, Nizozemske i Italije, jer ova tržišta
+                        nude široku ponudu premium vozila s kompletnom servisnom poviješću,
+                        često 15–30% jeftinije nego usporedivi modeli u Hrvatskoj.
+                      </AccordionContent>
+                    </AccordionItem>
+                  </Accordion>
+                </CardContent>
+              </Card>
+
+              {/* Leasing FAQ */}
+              <Card className="bg-card border-border">
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2 text-foreground text-xl">
+                    <TrendingUp className="h-5 w-5 text-accent" />
+                    Leasing
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <Accordion type="single" collapsible className="w-full">
+                    <AccordionItem value="leasing-1">
+                      <AccordionTrigger className="text-left">
+                        Je li izračun leasing kalkulatora konačna ponuda?
+                      </AccordionTrigger>
+                      <AccordionContent className="text-muted-foreground">
+                        Ne. Izračun je informativnog karaktera i koristi standardnu anuitetnu
+                        formulu. Konačnu ponudu, uključujući kamatnu stopu i naknade, određuje
+                        leasing kuća na temelju vaše kreditne sposobnosti, vrste vozila i
+                        dogovorenih uvjeta.
+                      </AccordionContent>
+                    </AccordionItem>
+
+                    <AccordionItem value="leasing-2">
+                      <AccordionTrigger className="text-left">
+                        Koja je razlika između operativnog i financijskog leasinga?
+                      </AccordionTrigger>
+                      <AccordionContent className="text-muted-foreground">
+                        Kod <strong className="text-foreground">financijskog leasinga</strong>{" "}
+                        po isplati zadnje rate vozilo postaje vaše vlasništvo. Kod{" "}
+                        <strong className="text-foreground">operativnog leasinga</strong>{" "}
+                        plaćate korištenje vozila kroz određeni period i vraćate ga leasing
+                        kući (ili otkupite po preostaloj vrijednosti). Naš kalkulator računa
+                        financijski leasing.
+                      </AccordionContent>
+                    </AccordionItem>
+
+                    <AccordionItem value="leasing-3">
+                      <AccordionTrigger className="text-left">
+                        Koliko učešća treba osigurati?
+                      </AccordionTrigger>
+                      <AccordionContent className="text-muted-foreground">
+                        Standardno učešće je između 10% i 30% vrijednosti vozila. Veće učešće
+                        znači nižu mjesečnu ratu i manje ukupne kamate. Neke leasing kuće
+                        nude i 0% učešća, ali uz višu kamatnu stopu.
+                      </AccordionContent>
+                    </AccordionItem>
+
+                    <AccordionItem value="leasing-4">
+                      <AccordionTrigger className="text-left">
+                        Mogu li dobiti leasing za rabljeno vozilo iz EU?
+                      </AccordionTrigger>
+                      <AccordionContent className="text-muted-foreground">
+                        Da. NaviMotion omogućuje kupnju rabljenih vozila iz EU uz financiranje
+                        leasingom za pravne i fizičke osobe. Mi preuzimamo cijeli proces:
+                        provjere, pregovore, dokumentaciju, transport i isporuku.
+                      </AccordionContent>
+                    </AccordionItem>
+
+                    <AccordionItem value="leasing-5">
+                      <AccordionTrigger className="text-left">
+                        Koje su prednosti leasinga za pravne osobe?
+                      </AccordionTrigger>
+                      <AccordionContent className="text-muted-foreground">
+                        Pravne osobe mogu rate leasinga uključiti u troškove poslovanja te
+                        koristiti pretporez na PDV (uz određene uvjete). Time se značajno
+                        smanjuje porezna osnovica i poboljšava cash-flow tvrtke.
+                      </AccordionContent>
+                    </AccordionItem>
+
+                    <AccordionItem value="leasing-6">
+                      <AccordionTrigger className="text-left">
+                        Koliko traje proces odobravanja leasinga?
+                      </AccordionTrigger>
+                      <AccordionContent className="text-muted-foreground">
+                        Standardno 2–5 radnih dana od trenutka kada leasing kuća zaprimi
+                        kompletnu dokumentaciju. Za fizičke osobe potrebna je potvrda o
+                        primanjima, a za pravne osobe financijska izvješća tvrtke.
+                      </AccordionContent>
+                    </AccordionItem>
+                  </Accordion>
+                </CardContent>
+              </Card>
+            </div>
+
+            {/* CTA */}
+            <div className="mt-12 p-8 bg-card rounded-lg border border-border text-center">
+              <h3 className="text-2xl font-bold text-foreground mb-3">
+                Imate dodatnih pitanja?
+              </h3>
+              <p className="text-muted-foreground mb-6">
+                NaviMotion tim će vam rado pomoći s izračunom, uvozom i odabirom vozila.
+              </p>
+              <a
+                href="/usluge"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-accent text-accent-foreground font-semibold rounded-lg hover:bg-accent/90 transition-colors"
+              >
+                Kontaktirajte nas
+              </a>
+            </div>
+          </div>
         </div>
       </main>
       <Footer language="hr" />
