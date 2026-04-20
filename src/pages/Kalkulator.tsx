@@ -7,8 +7,9 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
-import { Calculator, Car, TrendingUp, Copy, Check } from "lucide-react";
+import { Calculator, Car, TrendingUp, Copy, Check, HelpCircle } from "lucide-react";
 import { toast } from "@/hooks/use-toast";
 
 /**
