@@ -42,6 +42,9 @@ const Navigation = () => {
             <Link to="/automobili" target="_blank" rel="noopener noreferrer" className="text-foreground hover:text-accent transition-colors">
               Automobili
             </Link>
+            <Link to="/kalkulator" className="text-foreground hover:text-accent transition-colors">
+              Kalkulator
+            </Link>
             <Link to="/usluge" className="text-foreground hover:text-accent transition-colors">
               Usluge
             </Link>
@@ -88,6 +91,13 @@ const Navigation = () => {
               onClick={() => setMobileMenuOpen(false)}
             >
               Automobili
+            </Link>
+            <Link
+              to="/kalkulator"
+              className="text-foreground hover:text-accent transition-colors"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              Kalkulator
             </Link>
             <Link
               to="/usluge"

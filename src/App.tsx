@@ -8,6 +8,7 @@ import Automobili from "./pages/Automobili";
 import Usluge from "./pages/Usluge";
 import Najam from "./pages/Najam";
 import Blog from "./pages/Blog";
+import Kalkulator from "./pages/Kalkulator";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -24,6 +25,7 @@ const App = () => (
           <Route path="/usluge" element={<Usluge />} />
           <Route path="/najam" element={<Najam />} />
           <Route path="/blog" element={<Blog />} />
+          <Route path="/kalkulator" element={<Kalkulator />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
