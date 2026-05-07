@@ -1,6 +1,11 @@
 import { Button } from "@/components/ui/button";
-import { Phone, Mail, MapPin, Facebook, Instagram } from "lucide-react";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Label } from "@/components/ui/label";
+import { Badge } from "@/components/ui/badge";
+import { Phone, Mail, MapPin, Facebook, Instagram, Car, X } from "lucide-react";
 import { Link } from "react-router-dom";
+import { useEffect, useState } from "react";
 import njuskaloLogo from "@/assets/njuskalo-logo.png";
 
 interface ContactProps {
@@ -25,11 +30,42 @@ const Contact = ({ language }: ContactProps) => {
       linkAuto: "Pogledajte automobile",
       linkUsluge: "Naše usluge",
       linkNajam: "Najam vozila",
+      formTitle: "Zatraži ponudu",
+      selectedVehicle: "Odabrano vozilo",
+      clear: "Ukloni",
+      name: "Ime i prezime",
+      phoneField: "Telefon",
+      message: "Poruka",
+      messagePlaceholder: "Vaš upit...",
+      send: "Pošalji upit",
+      sendVia: "ili pošaljite direktno na",
     },
     en: {
       title: "Get in Touch",
       subtitle: "Ready to find your perfect premium car?",
       cta: "Contact Us Today",
+      phone: "Phone",
+      email: "Email",
+      address: "Address",
+      phoneValue: "+385 (0) 91 549 1899",
+      emailValue: "info@navimotion.hr",
+      addressValue: "Gajeva, 21000 Split, Hrvatska",
+      socialMedia: "Follow Us",
+      findUs: "Find Us",
+      quickLinks: "Quick Links",
+      linkAuto: "View cars",
+      linkUsluge: "Our services",
+      linkNajam: "Car rental",
+      formTitle: "Request a quote",
+      selectedVehicle: "Selected vehicle",
+      clear: "Remove",
+      name: "Full name",
+      phoneField: "Phone",
+      message: "Message",
+      messagePlaceholder: "Your inquiry...",
+      send: "Send inquiry",
+      sendVia: "or send directly to",
+    },
       phone: "Phone",
       email: "Email",
       address: "Address",
