@@ -182,7 +182,14 @@ const FeaturedCars = ({
                 </div>
               </CardContent>
               <CardFooter className="p-6 pt-0">
-                
+                <Button
+                  asChild
+                  className="w-full bg-accent text-accent-foreground hover:bg-accent/90"
+                >
+                  <a href={`#contact?vozilo=${encodeURIComponent(`${car.brand} ${car.model}`)}`}>
+                    {t.requestQuote}
+                  </a>
+                </Button>
               </CardFooter>
             </Card>)}
         </div>
