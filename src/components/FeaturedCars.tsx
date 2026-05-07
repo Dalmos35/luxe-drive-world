@@ -39,6 +39,7 @@ const FeaturedCars = ({
       mileage: "Kilometraža",
       fuel: "Gorivo",
       contact: "Kontaktirajte Nas",
+      requestQuote: "Zatraži ponudu",
       certified: "Certificirano",
       sold: "Prodano",
       comingSoon: "U Dolasku",
@@ -51,6 +52,7 @@ const FeaturedCars = ({
       mileage: "Mileage",
       fuel: "Fuel",
       contact: "Contact Us",
+      requestQuote: "Request a Quote",
       certified: "Certified",
       sold: "Sold",
       comingSoon: "Coming Soon",
@@ -63,6 +65,7 @@ const FeaturedCars = ({
       mileage: "Kilometerstand",
       fuel: "Kraftstoff",
       contact: "Kontaktieren Sie uns",
+      requestQuote: "Angebot anfordern",
       certified: "Zertifiziert",
       sold: "Verkauft",
       comingSoon: "Bald Verfügbar",
@@ -179,7 +182,14 @@ const FeaturedCars = ({
                 </div>
               </CardContent>
               <CardFooter className="p-6 pt-0">
-                
+                <Button
+                  asChild
+                  className="w-full bg-accent text-accent-foreground hover:bg-accent/90"
+                >
+                  <a href={`#contact?vozilo=${encodeURIComponent(`${car.brand} ${car.model}`)}`}>
+                    {t.requestQuote}
+                  </a>
+                </Button>
               </CardFooter>
             </Card>)}
         </div>
