@@ -206,8 +206,8 @@ const FeaturedCars = ({
                     url.searchParams.set("vozilo", vozilo);
                     window.history.replaceState({}, "", url.toString());
                     document
-                      .getElementById("contact")
-                      ?.scrollIntoView({ behavior: "smooth" });
+                      .getElementById("request-quote")
+                      ?.scrollIntoView({ behavior: "smooth", block: "start" });
                   }}
                 >
                   {t.requestQuote}
