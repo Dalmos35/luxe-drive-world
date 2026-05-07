@@ -183,12 +183,34 @@ const FeaturedCars = ({
               </CardContent>
               <CardFooter className="p-6 pt-0">
                 <Button
-                  asChild
                   className="w-full bg-accent text-accent-foreground hover:bg-accent/90"
+                  onClick={() => {
+                    const vozilo = `${car.brand} ${car.model}`;
+                    // Google Ads / GA event tracking
+                    if (typeof window !== "undefined" && (window as any).gtag) {
+                      (window as any).gtag("event", "request_quote_click", {
+                        event_category: "engagement",
+                        event_label: vozilo,
+                        vehicle_brand: car.brand,
+                        vehicle_model: car.model,
+                        vehicle_year: car.year,
+                        send_to: "AW-17728213783",
+                      });
+                    }
+                    // Notify Contact form to prefill, then scroll
+                    window.dispatchEvent(
+                      new CustomEvent("prefill-vozilo", { detail: vozilo })
+                    );
+                    const url = new URL(window.location.href);
+                    url.hash = "contact";
+                    url.searchParams.set("vozilo", vozilo);
+                    window.history.replaceState({}, "", url.toString());
+                    document
+                      .getElementById("contact")
+                      ?.scrollIntoView({ behavior: "smooth" });
+                  }}
                 >
-                  <a href={`#contact?vozilo=${encodeURIComponent(`${car.brand} ${car.model}`)}`}>
-                    {t.requestQuote}
-                  </a>
+                  {t.requestQuote}
                 </Button>
               </CardFooter>
             </Card>)}
