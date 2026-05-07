@@ -22,6 +22,7 @@ import mercedesGlcWhiteWheel from "@/assets/mercedes-glc-white-wheel.jpg";
 import mercedesGlcWhiteTrunkButton from "@/assets/mercedes-glc-white-trunk-button.jpg";
 import mercedesGlcWhiteTrunkButton2 from "@/assets/mercedes-glc-white-trunk-button2.jpg";
 import mercedesGlcWhiteTrunk from "@/assets/mercedes-glc-white-trunk.jpg";
+import garantiqBanner from "@/assets/garantiq-banner.jpg";
 interface FeaturedCarsProps {
   language: string;
 }
@@ -122,6 +123,15 @@ const FeaturedCars = ({
             {t.title}
           </h2>
           <p className="text-xl text-muted-foreground">{t.subtitle}</p>
+        </div>
+
+        <div className="max-w-7xl mx-auto mb-10">
+          <img
+            src={garantiqBanner}
+            alt="Garantiq automobilsko jamstvo - 24 mjeseca uključeno u cijenu"
+            className="w-full h-auto rounded-lg shadow-[var(--shadow-premium)]"
+            loading="lazy"
+          />
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
