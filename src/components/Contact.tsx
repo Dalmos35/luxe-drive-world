@@ -13,6 +13,23 @@ interface ContactProps {
 }
 
 const Contact = ({ language }: ContactProps) => {
+  const [vozilo, setVozilo] = useState<string>("");
+  const [name, setName] = useState("");
+  const [phone, setPhone] = useState("");
+  const [message, setMessage] = useState("");
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const fromUrl = params.get("vozilo");
+    if (fromUrl) setVozilo(fromUrl);
+    const handler = (e: Event) => {
+      const detail = (e as CustomEvent<string>).detail;
+      if (detail) setVozilo(detail);
+    };
+    window.addEventListener("prefill-vozilo", handler);
+    return () => window.removeEventListener("prefill-vozilo", handler);
+  }, []);
+
   const translations = {
     hr: {
       title: "Kontaktirajte Nas",
