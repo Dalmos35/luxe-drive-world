@@ -125,11 +125,11 @@ const FeaturedCars = ({
           <p className="text-xl text-muted-foreground">{t.subtitle}</p>
         </div>
 
-        <div className="max-w-7xl mx-auto mb-10">
+        <div className="max-w-7xl mx-auto mb-8 md:mb-10 px-2 sm:px-0">
           <img
             src={garantiqBanner}
             alt="Garantiq automobilsko jamstvo - 24 mjeseca uključeno u cijenu"
-            className="w-full h-auto rounded-lg shadow-[var(--shadow-premium)]"
+            className="w-full h-20 sm:h-28 md:h-36 lg:h-44 object-cover object-center rounded-lg shadow-[var(--shadow-premium)]"
             loading="lazy"
           />
         </div>
