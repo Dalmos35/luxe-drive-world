@@ -158,7 +158,7 @@ const Contact = ({ language }: ContactProps) => {
             <h3 className="text-2xl font-bold mb-6 text-center text-foreground">{t.findUs}</h3>
             <div className="rounded-lg overflow-hidden border border-border">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2894.2!2d16.3691!3d43.5556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zVWxpY2EgTWFya2EgS2F6b3RpY2EgOEEsIEvFoXTEm2VsIEx1a8WZZWnEhw!5e0!3m2!1shr!2shr!4v1700000000000"
+                src="https://maps.google.com/maps?q=Ulica+Marka+Kazotica+8A,+Ka%C5%A1tel+Luk%C5%A1i%C4%87&t=&z=15&ie=UTF8&iwloc=&output=embed"
                 width="100%"
                 height="350"
                 style={{ border: 0 }}
