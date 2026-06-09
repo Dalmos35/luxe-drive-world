@@ -171,6 +171,17 @@ const Contact = ({ language }: ContactProps) => {
                 title="NaviMotion lokacija - Ulica Marka Kazotica 8A, Kaštel Lukšić"
               />
             </div>
+            <div className="mt-4 flex justify-center">
+              <a
+                href="https://www.google.com/maps/dir//Ulica+Marka+Kazotica+8A,+Ka%C5%A1tel+Luk%C5%A1i%C4%87"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 bg-accent text-accent-foreground rounded-md font-medium hover:bg-accent/90 transition-colors"
+              >
+                <Navigation className="h-4 w-4" />
+                {t.directions}
+              </a>
+            </div>
           </div>
 
           {/* Request Quote Form */}
