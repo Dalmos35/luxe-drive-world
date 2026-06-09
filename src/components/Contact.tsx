@@ -3,7 +3,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Badge } from "@/components/ui/badge";
-import { Phone, Mail, MapPin, Facebook, Instagram, Car, X } from "lucide-react";
+import { Phone, Mail, MapPin, Facebook, Instagram, Car, X, Navigation } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import njuskaloLogo from "@/assets/njuskalo-logo.png";
@@ -56,6 +56,7 @@ const Contact = ({ language }: ContactProps) => {
       messagePlaceholder: "Vaš upit...",
       send: "Pošalji upit",
       sendVia: "ili pošaljite direktno na",
+      directions: "Kako doći",
     },
     en: {
       title: "Get in Touch",
@@ -82,6 +83,7 @@ const Contact = ({ language }: ContactProps) => {
       messagePlaceholder: "Your inquiry...",
       send: "Send inquiry",
       sendVia: "or send directly to",
+      directions: "Get directions",
     },
     de: {
       title: "Kontaktieren Sie uns",
@@ -108,6 +110,7 @@ const Contact = ({ language }: ContactProps) => {
       messagePlaceholder: "Ihre Anfrage...",
       send: "Anfrage senden",
       sendVia: "oder senden Sie direkt an",
+      directions: "Wegbeschreibung",
     },
   };
 
@@ -167,6 +170,17 @@ const Contact = ({ language }: ContactProps) => {
                 referrerPolicy="no-referrer-when-downgrade"
                 title="NaviMotion lokacija - Ulica Marka Kazotica 8A, Kaštel Lukšić"
               />
+            </div>
+            <div className="mt-4 flex justify-center">
+              <a
+                href="https://www.google.com/maps/dir//Ulica+Marka+Kazotica+8A,+Ka%C5%A1tel+Luk%C5%A1i%C4%87"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 bg-accent text-accent-foreground rounded-md font-medium hover:bg-accent/90 transition-colors"
+              >
+                <Navigation className="h-4 w-4" />
+                {t.directions}
+              </a>
             </div>
           </div>
 
