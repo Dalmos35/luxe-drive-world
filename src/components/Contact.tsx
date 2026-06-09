@@ -110,6 +110,7 @@ const Contact = ({ language }: ContactProps) => {
       messagePlaceholder: "Ihre Anfrage...",
       send: "Anfrage senden",
       sendVia: "oder senden Sie direkt an",
+      directions: "Wegbeschreibung",
     },
   };
 
