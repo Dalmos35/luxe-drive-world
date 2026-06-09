@@ -56,6 +56,7 @@ const Contact = ({ language }: ContactProps) => {
       messagePlaceholder: "Vaš upit...",
       send: "Pošalji upit",
       sendVia: "ili pošaljite direktno na",
+      directions: "Kako doći",
     },
     en: {
       title: "Get in Touch",
