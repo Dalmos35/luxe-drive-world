@@ -83,6 +83,7 @@ const Contact = ({ language }: ContactProps) => {
       messagePlaceholder: "Your inquiry...",
       send: "Send inquiry",
       sendVia: "or send directly to",
+      directions: "Get directions",
     },
     de: {
       title: "Kontaktieren Sie uns",
