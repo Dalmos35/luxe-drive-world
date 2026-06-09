@@ -3,7 +3,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Badge } from "@/components/ui/badge";
-import { Phone, Mail, MapPin, Facebook, Instagram, Car, X } from "lucide-react";
+import { Phone, Mail, MapPin, Facebook, Instagram, Car, X, Navigation } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import njuskaloLogo from "@/assets/njuskalo-logo.png";
