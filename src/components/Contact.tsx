@@ -94,7 +94,7 @@ const Contact = ({ language }: ContactProps) => {
       address: "Adresse",
       phoneValue: "+385 (0) 91 549 1899",
       emailValue: "info@navimotion.hr",
-      addressValue: "Gajeva, 21000 Split, Hrvatska",
+      addressValue: "Ulica Marka Kazotica 8A, Kaštel Lukšić",
       socialMedia: "Folgen Sie uns",
       findUs: "Finden Sie uns",
       quickLinks: "Schnelle Links",
