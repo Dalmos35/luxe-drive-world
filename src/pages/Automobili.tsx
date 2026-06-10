@@ -26,6 +26,16 @@ import mercedesGlcWhiteWheel from "@/assets/mercedes-glc-white-wheel.jpg";
 import mercedesGlcWhiteTrunkButton from "@/assets/mercedes-glc-white-trunk-button.jpg";
 import mercedesGlcWhiteTrunkButton2 from "@/assets/mercedes-glc-white-trunk-button2.jpg";
 import mercedesGlcWhiteTrunk from "@/assets/mercedes-glc-white-trunk.jpg";
+import volvoFrontNight from "@/assets/volvo-xc60-front-night.jpg.asset.json";
+import volvoFront from "@/assets/volvo-xc60-front.jpg.asset.json";
+import volvoRear from "@/assets/volvo-xc60-rear.jpg.asset.json";
+import volvoSide from "@/assets/volvo-xc60-side.jpg.asset.json";
+import volvoInterior from "@/assets/volvo-xc60-interior.jpg.asset.json";
+import volvoPanorama from "@/assets/volvo-xc60-panorama.jpg.asset.json";
+import volvoDashboard from "@/assets/volvo-xc60-dashboard.jpg.asset.json";
+import volvoSwarovski from "@/assets/volvo-xc60-swarovski.jpg.asset.json";
+import volvoHarman from "@/assets/volvo-xc60-harman.jpg.asset.json";
+import volvo360 from "@/assets/volvo-xc60-360camera.jpg.asset.json";
 
 const Automobili = () => {
   const [selectedCar, setSelectedCar] = useState<number | null>(null);
@@ -142,6 +152,18 @@ const Automobili = () => {
         ? "Coming soon! Porsche Macan - sporty SUV with exceptional performance. Perfect combination of comfort and sporty characteristics."
         : "Kommt bald! Porsche Macan - sportlicher SUV mit außergewöhnlicher Leistung. Perfekte Kombination aus Komfort und sportlichen Eigenschaften.",
       gallery: [porscheMacan],
+    },
+    {
+      id: 6,
+      image: volvoFront.url,
+      brand: "Volvo",
+      model: "XC60 T8",
+      year: 2019,
+      price: "-",
+      mileage: "167,000 km",
+      fuel: language === "hr" ? "Plug In Hibrid" : language === "en" ? "Plug-In Hybrid" : "Plug-In Hybrid",
+      description: "Momentum oprema - max oprema, Swarovski mjenjač, 360° kamere, CarPlay / Android Auto, punjači, kuka, panorama, Harman & Kardon ozvučenje, Virtual Dashboard, Jamstvo godinu dana.",
+      gallery: [volvoFront.url, volvoFrontNight.url, volvoSide.url, volvoRear.url, volvoInterior.url, volvoPanorama.url, volvoDashboard.url, volvo360.url, volvoSwarovski.url, volvoHarman.url],
     },
   ];
 
