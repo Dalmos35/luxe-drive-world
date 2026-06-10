@@ -153,6 +153,18 @@ const Automobili = () => {
         : "Kommt bald! Porsche Macan - sportlicher SUV mit außergewöhnlicher Leistung. Perfekte Kombination aus Komfort und sportlichen Eigenschaften.",
       gallery: [porscheMacan],
     },
+    {
+      id: 6,
+      image: volvoFront.url,
+      brand: "Volvo",
+      model: "XC60 T8",
+      year: 2019,
+      price: "-",
+      mileage: "167,000 km",
+      fuel: language === "hr" ? "Plug In Hibrid" : language === "en" ? "Plug-In Hybrid" : "Plug-In Hybrid",
+      description: "Momentum oprema - max oprema, Swarovski mjenjač, 360° kamere, CarPlay / Android Auto, punjači, kuka, panorama, Harman & Kardon ozvučenje, Virtual Dashboard, Jamstvo godinu dana.",
+      gallery: [volvoFront.url, volvoFrontNight.url, volvoSide.url, volvoRear.url, volvoInterior.url, volvoPanorama.url, volvoDashboard.url, volvo360.url, volvoSwarovski.url, volvoHarman.url],
+    },
   ];
 
   return (
