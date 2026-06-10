@@ -26,6 +26,16 @@ import mercedesGlcWhiteWheel from "@/assets/mercedes-glc-white-wheel.jpg";
 import mercedesGlcWhiteTrunkButton from "@/assets/mercedes-glc-white-trunk-button.jpg";
 import mercedesGlcWhiteTrunkButton2 from "@/assets/mercedes-glc-white-trunk-button2.jpg";
 import mercedesGlcWhiteTrunk from "@/assets/mercedes-glc-white-trunk.jpg";
+import volvoFrontNight from "@/assets/volvo-xc60-front-night.jpg.asset.json";
+import volvoFront from "@/assets/volvo-xc60-front.jpg.asset.json";
+import volvoRear from "@/assets/volvo-xc60-rear.jpg.asset.json";
+import volvoSide from "@/assets/volvo-xc60-side.jpg.asset.json";
+import volvoInterior from "@/assets/volvo-xc60-interior.jpg.asset.json";
+import volvoPanorama from "@/assets/volvo-xc60-panorama.jpg.asset.json";
+import volvoDashboard from "@/assets/volvo-xc60-dashboard.jpg.asset.json";
+import volvoSwarovski from "@/assets/volvo-xc60-swarovski.jpg.asset.json";
+import volvoHarman from "@/assets/volvo-xc60-harman.jpg.asset.json";
+import volvo360 from "@/assets/volvo-xc60-360camera.jpg.asset.json";
 
 const Automobili = () => {
   const [selectedCar, setSelectedCar] = useState<number | null>(null);
