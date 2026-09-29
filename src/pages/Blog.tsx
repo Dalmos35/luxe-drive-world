@@ -19,6 +19,8 @@ interface BlogPost {
   readTime: string;
   category: string;
   image: string;
+  seoTitle?: string;
+  metaDescription?: string;
 }
 
 const blogPosts: BlogPost[] = [
@@ -139,6 +141,8 @@ Vaš idealan sportski automobil udaljen je samo jedan razgovor. [Pogledajte naš
     id: "mercedes-e-klasa-rabljena",
     title: "Rabljena Mercedes E klasa: Vodič za kupnju u Hrvatskoj",
     excerpt: "Mercedes E klasa spaja udobnost, tehnologiju i dugovječnost. Saznajte koje motore birati, na što paziti i koliko košta rabljena E klasa u Hrvatskoj.",
+    seoTitle: "Rabljena Mercedes E klasa Split – cijene i savjeti | NaviMotion",
+    metaDescription: "Kupujete rabljeni Mercedes E klasu? Motori, cijene u Hrvatskoj i na što paziti. Provjerena premium vozila u salonu u Kaštel Lukšiću.",
     content: `Mercedes-Benz E klasa desetljećima je mjerilo poslovne limuzine. Za kupce rabljenih automobila u Splitu i cijeloj Hrvatskoj predstavlja idealan spoj prestiža, udobnosti i pouzdanosti.
 
 ## Generacije koje vrijedi razmotriti
@@ -165,7 +169,13 @@ Ovisno o godištu, kilometraži i opremi, rabljena W213 E klasa u Hrvatskoj kre�
 
 ## Zašto kupiti preko NaviMotiona?
 
-Svako vozilo detaljno provjeravamo prije prodaje i dostavljamo transparentnu povijest vozila. [Pogledajte trenutnu ponudu](/automobili) ili izračunajte trošak uvoza u našem [kalkulatoru](/kalkulator).`,
+Svako vozilo detaljno provjeravamo prije prodaje i dostavljamo transparentnu povijest vozila. [Pogledajte trenutnu ponudu](/automobili) ili izračunajte trošak uvoza u našem [kalkulatoru](/kalkulator).
+
+## Povezana vozila i kontakt
+
+- [Mercedes-Benz GLC 300e u ponudi](/?vozilo=Mercedes-Benz%20GLC%20300e#contact) – zatražite ponudu
+- [Sva vozila u ponudi](/automobili)
+- [Kontaktirajte salon u Kaštel Lukšiću](/#contact)`,
     date: "2026-09-29",
     readTime: "6 min",
     category: "Modeli",
@@ -175,6 +185,8 @@ Svako vozilo detaljno provjeravamo prije prodaje i dostavljamo transparentnu pov
     id: "leasing-ili-kredit-rabljeni-auto",
     title: "Leasing ili kredit za rabljeni automobil: Što se više isplati?",
     excerpt: "Financirate kupnju rabljenog automobila? Usporedili smo leasing i kredit – učešće, kamate, porezne prednosti i fleksibilnost.",
+    seoTitle: "Leasing ili kredit za rabljeni auto – usporedba 2026. | NaviMotion",
+    metaDescription: "Leasing ili kredit za rabljeni automobil? Usporedba učešća, kamata i troškova te leasing kalkulator. Savjeti NaviMotion salona Split.",
     content: `Kupnja premium rabljenog automobila često uključuje financiranje. Dvije najčešće opcije u Hrvatskoj su financijski leasing i potrošački kredit. Evo kako ih usporediti.
 
 ## Financijski leasing
@@ -202,7 +214,13 @@ Svako vozilo detaljno provjeravamo prije prodaje i dostavljamo transparentnu pov
 - Provjerite naknade za prijevremenu otplatu
 - Izračunajte ukupan trošak kroz cijelo razdoblje
 
-Mjesečnu ratu možete odmah izračunati u našem [leasing kalkulatoru](/kalkulator), a zatim odabrati vozilo iz [ponude](/automobili).`,
+Mjesečnu ratu možete odmah izračunati u našem [leasing kalkulatoru](/kalkulator), a zatim odabrati vozilo iz [ponude](/automobili).
+
+## Povezana vozila i kontakt
+
+- [Mercedes-Benz GLC 300e – leasing bez učešća](/?vozilo=Mercedes-Benz%20GLC%20300e#contact)
+- [Volvo XC60 T8 u ponudi](/?vozilo=Volvo%20XC60%20T8#contact)
+- [Kontaktirajte salon za ponudu financiranja](/#contact)`,
     date: "2026-09-27",
     readTime: "5 min",
     category: "Savjeti",
@@ -212,6 +230,8 @@ Mjesečnu ratu možete odmah izračunati u našem [leasing kalkulatoru](/kalkula
     id: "otkup-automobila-split",
     title: "Otkup automobila u Splitu: Kako brzo i sigurno prodati auto",
     excerpt: "Želite prodati automobil bez oglasa i pregovaranja? Saznajte kako funkcionira otkup automobila, koji su dokumenti potrebni i kako postići najbolju cijenu.",
+    seoTitle: "Otkup automobila Split – brza procjena i isplata | NaviMotion",
+    metaDescription: "Otkup rabljenih automobila u Splitu i Dalmaciji. Brza procjena, sigurna isplata, papirologija na nama. Mercedes, BMW, Audi, Porsche, Volvo.",
     content: `Prodaja automobila putem oglasa često znači tjedne čekanja, desetke poziva i neozbiljne kupce. Otkup automobila brža je i sigurnija alternativa.
 
 ## Kako funkcionira otkup?
@@ -236,7 +256,12 @@ Mjesečnu ratu možete odmah izračunati u našem [leasing kalkulatoru](/kalkula
 
 ## Zašto NaviMotion?
 
-Posebno nas zanimaju premium vozila – Mercedes-Benz, BMW, Audi, Porsche i Volvo – na području Splita i cijele Hrvatske. Više o uslugama pročitajte na stranici [Usluge](/usluge) ili nas kontaktirajte za procjenu.`,
+Posebno nas zanimaju premium vozila – Mercedes-Benz, BMW, Audi, Porsche i Volvo – na području Splita i cijele Hrvatske. Više o uslugama pročitajte na stranici [Usluge](/usluge) ili nas kontaktirajte za procjenu.
+
+## Kontakt i ponuda
+
+- [Zatražite procjenu vozila – kontaktirajte salon](/#contact)
+- [Pogledajte vozila u ponudi](/automobili)`,
     date: "2026-09-24",
     readTime: "5 min",
     category: "Otkup",
@@ -246,6 +271,8 @@ Posebno nas zanimaju premium vozila – Mercedes-Benz, BMW, Audi, Porsche i Volv
     id: "najam-vozila-split-savjeti",
     title: "Najam vozila u Splitu: Savjeti za bezbrižno putovanje",
     excerpt: "Planirate najam automobila u Splitu? Donosimo savjete o odabiru vozila, osiguranju, gorivu i vožnji po Dalmaciji.",
+    seoTitle: "Najam vozila Split – savjeti za najam auta | NaviMotion",
+    metaDescription: "Najam automobila u Splitu: kako odabrati vozilo, osiguranje, gorivo i vožnja po Dalmaciji. Pouzdana vozila za kratkoročni i dugoročni najam.",
     content: `Split je savršeno polazište za istraživanje Dalmacije – od Trogira i Omiša do Makarske rivijere. Najam vozila daje vam slobodu da otkrijete skrivene uvale i zaleđe svojim tempom.
 
 ## Kako odabrati pravo vozilo
@@ -269,7 +296,12 @@ Posebno nas zanimaju premium vozila – Mercedes-Benz, BMW, Audi, Porsche i Volv
 
 ## Najam kod NaviMotiona
 
-Nudimo pouzdana, održavana vozila za kratkoročni i dugoročni najam. Pogledajte ponudu na stranici [Najam](/najam).`,
+Nudimo pouzdana, održavana vozila za kratkoročni i dugoročni najam. Pogledajte ponudu na stranici [Najam](/najam).
+
+## Kontakt i ponuda
+
+- [Ponuda vozila za najam](/najam)
+- [Kontaktirajte salon za rezervaciju](/#contact)`,
     date: "2026-09-21",
     readTime: "4 min",
     category: "Najam",
@@ -279,6 +311,8 @@ Nudimo pouzdana, održavana vozila za kratkoročni i dugoročni najam. Pogledajt
     id: "plug-in-hibrid-isplativost",
     title: "Rabljeni plug-in hibrid: Isplati li se u Hrvatskoj 2026.?",
     excerpt: "Plug-in hibridi poput Volva XC60 T8 i Mercedesa GLC 300e sve su traženiji. Analiziramo potrošnju, PPMV, punjenje i stanje baterije.",
+    seoTitle: "Rabljeni plug-in hibrid – isplati li se u Hrvatskoj? | NaviMotion",
+    metaDescription: "Isplati li se rabljeni plug-in hibrid? Potrošnja, PPMV, baterija i punjenje. Volvo XC60 T8 i Mercedes GLC 300e u ponudi u Splitu.",
     content: `Plug-in hibridi (PHEV) nude najbolje od dva svijeta – električnu vožnju za svakodnevne kratke relacije i benzinski motor za duža putovanja bez brige o dometu.
 
 ## Prednosti plug-in hibrida
@@ -303,7 +337,13 @@ Kućna utičnica napuni prosječnu bateriju preko noći, a mreža javnih punioni
 
 Ako dnevno vozite do 50 km i možete puniti kod kuće ili na poslu, PHEV može značajno smanjiti troškove goriva. Za vozače koji većinom voze autocestom, dizel može i dalje biti ekonomičniji.
 
-Izračunajte PPMV za hibrid u našem [kalkulatoru](/kalkulator) i pogledajte hibride u [ponudi](/automobili).`,
+Izračunajte PPMV za hibrid u našem [kalkulatoru](/kalkulator) i pogledajte hibride u [ponudi](/automobili).
+
+## Povezana vozila i kontakt
+
+- [Volvo XC60 T8 plug-in hibrid (2019.)](/?vozilo=Volvo%20XC60%20T8#contact) – zatražite ponudu
+- [Mercedes-Benz GLC 300e plug-in hibrid (2021.)](/?vozilo=Mercedes-Benz%20GLC%20300e#contact)
+- [Kontaktirajte salon u Kaštel Lukšiću](/#contact)`,
     date: "2026-09-18",
     readTime: "6 min",
     category: "Hibridi",
@@ -1165,8 +1205,8 @@ const Blog = () => {
     return (
       <div className="min-h-screen bg-background">
         <SEOHead
-          title={`${selectedPost.title} | NaviMoto Blog`}
-          description={selectedPost.excerpt}
+          title={selectedPost.seoTitle ?? `${selectedPost.title} | NaviMoto Blog`}
+          description={selectedPost.metaDescription ?? selectedPost.excerpt}
           canonical={`https://navimoto.lovable.app/blog#${selectedPost.id}`}
           jsonLd={jsonLdArticle!}
         />
