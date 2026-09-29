@@ -138,6 +138,56 @@ Vaš idealan sportski automobil udaljen je samo jedan razgovor. [Pogledajte naš
     image: navimotionPorscheImg,
   },
   {
+    id: "volvo-xc60-t8-vs-mercedes-glc-300e",
+    seoTitle: "Volvo XC60 T8 vs Mercedes GLC 300e – usporedba | NaviMotion",
+    metaDescription: "Usporedba plug-in hibrida Volvo XC60 T8 i Mercedes GLC 300e: snaga, električni domet, oprema i troškovi. Oba modela u ponudi u Splitu.",
+    title: "Volvo XC60 T8 ili Mercedes GLC 300e: Koji plug-in hibrid odabrati?",
+    excerpt: "Dva najtraženija premium plug-in hibrida na hrvatskom tržištu. Usporedili smo snagu, električni domet, opremu i troškove održavanja.",
+    content: `Volvo XC60 T8 i Mercedes-Benz GLC 300e premium su SUV-ovi s plug-in hibridnim pogonom. Oba modela imamo u ponudi, pa ih ovdje uspoređujemo.
+
+## Snaga i performanse
+
+- **Volvo XC60 T8** – benzinski motor od 2.0 litre i elektromotor, ukupno preko 300 KS, pogon na sve kotače
+- **Mercedes GLC 300e** – 2.0 benzinac i elektromotor, oko 320 KS i 9-stupanjski automatski mjenjač
+
+Oba automobila ubrzavaju od 0 do 100 km/h za oko 5,5–6 sekundi.
+
+## Električni domet
+
+Stariji modeli (2019.–2021.) u stvarnoj vožnji prelaze oko 30–40 km samo na struju. To je dovoljno za svakodnevnu vožnju po Splitu, Kaštelima i Trogiru bez paljenja benzinskog motora.
+
+## Oprema i udobnost
+
+### Volvo XC60 T8
+- Skandinavski interijer, ručica mjenjača od **Orrefors kristala**
+- Harman Kardon ozvučenje, panoramski krov, 360 kamere
+- Vrhunska sigurnosna oprema
+
+### Mercedes GLC 300e
+- AMG Line izgled, MBUX multimedija
+- Night paket, Park Assist, 360 kamere
+- Tiha i profinjena vožnja
+
+## Troškovi
+
+Kod oba modela punjenje kod kuće značajno smanjuje trošak goriva. Niske CO₂ emisije znače i niži PPMV pri uvozu. Prije kupnje provjerite stanje baterije i servisnu povijest.
+
+## Koji odabrati?
+
+Ako vam je najvažnija sigurnost i skandinavski dizajn, odaberite **XC60 T8**. Ako želite sportski izgled i prestiž zvijezde, odaberite **GLC 300e**.
+
+## Povezana vozila i kontakt
+
+- [Volvo XC60 T8 plug-in hibrid (2019.)](/?vozilo=Volvo%20XC60%20T8#contact) – zatražite ponudu
+- [Mercedes-Benz GLC 300e plug-in hibrid (2021.)](/?vozilo=Mercedes-Benz%20GLC%20300e#contact) – zatražite ponudu
+- [Sva vozila u ponudi](/automobili)
+- [Kontaktirajte salon u Kaštel Lukšiću](/#contact)`,
+    date: "2026-09-29",
+    readTime: "6 min",
+    category: "Hibridi",
+    image: "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=800&q=80",
+  },
+  {
     id: "mercedes-e-klasa-rabljena",
     title: "Rabljena Mercedes E klasa: Vodič za kupnju u Hrvatskoj",
     excerpt: "Mercedes E klasa spaja udobnost, tehnologiju i dugovječnost. Saznajte koje motore birati, na što paziti i koliko košta rabljena E klasa u Hrvatskoj.",
