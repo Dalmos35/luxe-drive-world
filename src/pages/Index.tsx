@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import BrandShowcase from "@/components/BrandShowcase";
@@ -74,6 +75,11 @@ const jsonLd = {
 };
 
 const Index = () => {
+  useEffect(() => {
+    if (!window.location.hash) return;
+    const t = setTimeout(() => document.querySelector(window.location.hash)?.scrollIntoView({ behavior: "smooth" }), 300);
+    return () => clearTimeout(t);
+  }, []);
   return (
     <div className="min-h-screen bg-background">
       <SEOHead
