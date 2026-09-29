@@ -136,6 +136,180 @@ Vaš idealan sportski automobil udaljen je samo jedan razgovor. [Pogledajte naš
     image: navimotionPorscheImg,
   },
   {
+    id: "mercedes-e-klasa-rabljena",
+    title: "Rabljena Mercedes E klasa: Vodič za kupnju u Hrvatskoj",
+    excerpt: "Mercedes E klasa spaja udobnost, tehnologiju i dugovječnost. Saznajte koje motore birati, na što paziti i koliko košta rabljena E klasa u Hrvatskoj.",
+    content: `Mercedes-Benz E klasa desetljećima je mjerilo poslovne limuzine. Za kupce rabljenih automobila u Splitu i cijeloj Hrvatskoj predstavlja idealan spoj prestiža, udobnosti i pouzdanosti.
+
+## Generacije koje vrijedi razmotriti
+
+- **W213 (2016.–2023.)** – moderni interijer s dvostrukim zaslonom, napredni asistenti vožnje, vrlo tražena na tržištu
+- **W214 (od 2023.)** – najnovija generacija s MBUX Superscreen sustavom, za kupce koji žele najsvježiju tehnologiju
+
+## Koji motor odabrati?
+
+- **E 220d** – najpopularniji izbor, niska potrošnja (oko 5 l/100 km) i dug vijek motora
+- **E 300e / E 300de** – plug-in hibrid, idealan za gradsku vožnju na struju i niži PPMV
+- **E 350 / E 400** – za one koji traže više snage i mekoću šesterocilindraša
+
+## Na što paziti kod kupnje
+
+- Kompletna servisna povijest kod ovlaštenog servisa
+- Stanje zračnog ovjesa (Air Body Control), ako ga vozilo ima
+- Ispravnost multimedije i softverskih ažuriranja
+- Kod hibrida – zdravlje baterije i dokumentacija punjenja
+
+## Cijene rabljene E klase
+
+Ovisno o godištu, kilometraži i opremi, rabljena W213 E klasa u Hrvatskoj kreće se otprilike od 22.000 € do 45.000 €. Paketi AMG Line i Night značajno podižu vrijednost pri kasnijoj preprodaji.
+
+## Zašto kupiti preko NaviMotiona?
+
+Svako vozilo detaljno provjeravamo prije prodaje i dostavljamo transparentnu povijest vozila. [Pogledajte trenutnu ponudu](/automobili) ili izračunajte trošak uvoza u našem [kalkulatoru](/kalkulator).`,
+    date: "2026-09-29",
+    readTime: "6 min",
+    category: "Modeli",
+    image: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&q=80",
+  },
+  {
+    id: "leasing-ili-kredit-rabljeni-auto",
+    title: "Leasing ili kredit za rabljeni automobil: Što se više isplati?",
+    excerpt: "Financirate kupnju rabljenog automobila? Usporedili smo leasing i kredit – učešće, kamate, porezne prednosti i fleksibilnost.",
+    content: `Kupnja premium rabljenog automobila često uključuje financiranje. Dvije najčešće opcije u Hrvatskoj su financijski leasing i potrošački kredit. Evo kako ih usporediti.
+
+## Financijski leasing
+
+- Vozilo je u vlasništvu leasing kuće do otplate zadnje rate
+- Učešće najčešće od 10% do 30%
+- Brže odobrenje, vozilo služi kao jamstvo
+- Za tvrtke: mogućnost odbitka troškova i PDV-a (ovisno o vrsti vozila)
+- Obavezno kasko osiguranje
+
+## Potrošački kredit
+
+- Vi ste vlasnik vozila od prvog dana
+- Nema obveze kasko osiguranja
+- Stroža provjera kreditne sposobnosti
+- Kamate ponekad više nego kod leasinga
+
+## Što odabrati?
+
+**Leasing** je praktičniji za tvrtke i obrtnike te za kupce koji žele manje učešće. **Kredit** je bolji ako želite punu slobodu raspolaganja vozilom i ne želite plaćati kasko.
+
+## Savjeti prije potpisivanja
+
+- Usporedite efektivnu kamatnu stopu (EKS), ne samo nominalnu
+- Provjerite naknade za prijevremenu otplatu
+- Izračunajte ukupan trošak kroz cijelo razdoblje
+
+Mjesečnu ratu možete odmah izračunati u našem [leasing kalkulatoru](/kalkulator), a zatim odabrati vozilo iz [ponude](/automobili).`,
+    date: "2026-09-27",
+    readTime: "5 min",
+    category: "Savjeti",
+    image: "https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&q=80",
+  },
+  {
+    id: "otkup-automobila-split",
+    title: "Otkup automobila u Splitu: Kako brzo i sigurno prodati auto",
+    excerpt: "Želite prodati automobil bez oglasa i pregovaranja? Saznajte kako funkcionira otkup automobila, koji su dokumenti potrebni i kako postići najbolju cijenu.",
+    content: `Prodaja automobila putem oglasa često znači tjedne čekanja, desetke poziva i neozbiljne kupce. Otkup automobila brža je i sigurnija alternativa.
+
+## Kako funkcionira otkup?
+
+1. **Javite nam se** s osnovnim podacima – marka, model, godište, kilometraža
+2. **Procjena** – pregledamo vozilo i damo konkretnu ponudu
+3. **Dogovor i isplata** – nakon prihvaćanja ponude sređujemo papirologiju i isplatu
+
+## Potrebni dokumenti
+
+- Prometna dozvola
+- Osobna iskaznica vlasnika
+- Servisna knjiga i rezervni ključevi (ako postoje)
+- Kod vozila na leasing – suglasnost leasing kuće
+
+## Kako postići bolju cijenu?
+
+- Očistite vozilo iznutra i izvana
+- Pripremite kompletnu servisnu povijest
+- Riješite sitne kvarove i upaljene lampice na ploči
+- Budite realni – usporedite cijene sličnih vozila na oglasnicima
+
+## Zašto NaviMotion?
+
+Posebno nas zanimaju premium vozila – Mercedes-Benz, BMW, Audi, Porsche i Volvo – na području Splita i cijele Hrvatske. Više o uslugama pročitajte na stranici [Usluge](/usluge) ili nas kontaktirajte za procjenu.`,
+    date: "2026-09-24",
+    readTime: "5 min",
+    category: "Otkup",
+    image: "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800&q=80",
+  },
+  {
+    id: "najam-vozila-split-savjeti",
+    title: "Najam vozila u Splitu: Savjeti za bezbrižno putovanje",
+    excerpt: "Planirate najam automobila u Splitu? Donosimo savjete o odabiru vozila, osiguranju, gorivu i vožnji po Dalmaciji.",
+    content: `Split je savršeno polazište za istraživanje Dalmacije – od Trogira i Omiša do Makarske rivijere. Najam vozila daje vam slobodu da otkrijete skrivene uvale i zaleđe svojim tempom.
+
+## Kako odabrati pravo vozilo
+
+- **Gradski automobil** – lako parkiranje u uskim ulicama Splita
+- **Karavan ili SUV** – za obitelji i više prtljage
+- **Automatski mjenjač** – udobniji u ljetnim gužvama
+
+## Na što paziti kod najma
+
+- Provjerite što pokriva osiguranje i visinu franšize
+- Fotografirajte vozilo pri preuzimanju
+- Dogovorite pravilo goriva (pun–pun je najpraktičniji)
+- Provjerite je li dopušten ulazak u BiH ili prijelaz trajektom
+
+## Savjeti za vožnju po Dalmaciji
+
+- Ljeti rezervirajte vozilo unaprijed
+- Parking u centru Splita je ograničen – koristite javne garaže
+- Jadranska magistrala je slikovita, ali zahtijeva oprez u zavojima
+
+## Najam kod NaviMotiona
+
+Nudimo pouzdana, održavana vozila za kratkoročni i dugoročni najam. Pogledajte ponudu na stranici [Najam](/najam).`,
+    date: "2026-09-21",
+    readTime: "4 min",
+    category: "Najam",
+    image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0afa?w=800&q=80",
+  },
+  {
+    id: "plug-in-hibrid-isplativost",
+    title: "Rabljeni plug-in hibrid: Isplati li se u Hrvatskoj 2026.?",
+    excerpt: "Plug-in hibridi poput Volva XC60 T8 i Mercedesa GLC 300e sve su traženiji. Analiziramo potrošnju, PPMV, punjenje i stanje baterije.",
+    content: `Plug-in hibridi (PHEV) nude najbolje od dva svijeta – električnu vožnju za svakodnevne kratke relacije i benzinski motor za duža putovanja bez brige o dometu.
+
+## Prednosti plug-in hibrida
+
+- **Niža potrošnja** – gradske vožnje od 30–50 km moguće su samo na struju
+- **Niži PPMV** pri uvozu zahvaljujući niskim CO₂ emisijama
+- **Snaga** – modeli poput Volva XC60 T8 imaju preko 300 KS
+- **Tiha i ugodna vožnja** u gradu
+
+## Na što paziti kod rabljenog PHEV-a
+
+- **Stanje baterije** – zatražite dijagnostiku kapaciteta
+- Ispravnost kabela i punjača
+- Servisna povijest i softverska ažuriranja
+- Jamstvo na bateriju (često 8 godina ili 160.000 km)
+
+## Punjenje u Hrvatskoj
+
+Kućna utičnica napuni prosječnu bateriju preko noći, a mreža javnih punionica u Splitu i duž autoceste stalno raste.
+
+## Kome se isplati?
+
+Ako dnevno vozite do 50 km i možete puniti kod kuće ili na poslu, PHEV može značajno smanjiti troškove goriva. Za vozače koji većinom voze autocestom, dizel može i dalje biti ekonomičniji.
+
+Izračunajte PPMV za hibrid u našem [kalkulatoru](/kalkulator) i pogledajte hibride u [ponudi](/automobili).`,
+    date: "2026-09-18",
+    readTime: "6 min",
+    category: "Hibridi",
+    image: "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=800&q=80",
+  },
+  {
     id: "kako-kupiti-rabljeni-auto",
     title: "Kako Kupiti Rabljeni Automobil: Kompletni Vodič za 2026.",
     excerpt: "Sve što trebate znati prije kupnje rabljenog automobila - od provjere povijesti vozila do pregovora o cijeni. Savjeti stručnjaka iz NaviMoto tima.",
