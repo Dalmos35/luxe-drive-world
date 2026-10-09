@@ -25,6 +25,348 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+    id: "provjera-rabljenog-auta-checklista",
+    title: "Provjera rabljenog automobila prije kupnje: Checklista u 12 koraka",
+    seoTitle: "Provjera rabljenog auta prije kupnje – checklista | NaviMotion",
+    metaDescription: "Na što paziti pri pregledu rabljenog automobila? Checklista u 12 koraka: dokumenti, karoserija, motor, probna vožnja i dijagnostika.",
+    excerpt: "Pregled rabljenog automobila ne mora biti stresan. Donosimo checklistu u 12 koraka koja vam pomaže izbjeći skupe pogreške.",
+    content: `Kupnja rabljenog automobila jedna je od većih financijskih odluka. Dobra vijest: većina problema može se otkriti prije potpisa ugovora, ako znate gdje gledati.
+
+## Dokumenti i povijest
+
+- **Prometna dozvola i vlasnik:** ime prodavatelja mora odgovarati vlasniku ili mora postojati punomoć.
+- **VIN broj:** usporedite broj na vozilu (vjetrobransko staklo, okvir vrata) s dokumentima.
+- **Servisna knjižica:** tražite pečate ili digitalni zapis servisa, s kilometrima i datumima.
+- **Povijest vozila:** provjerite prijašnje štete i kilometražu putem dostupnih online servisa.
+
+## Karoserija i interijer
+
+- **Razmaci između panela:** neujednačeni razmaci često znače popravak nakon sudara.
+- **Debljina laka:** mjerač debljine laka brzo otkriva prebojane dijelove.
+- **Hrđa:** pregledajte pragove, rubove blatobrana i donji dio vrata – posebno kod vozila s obale.
+- **Istrošenost interijera:** upravljač, papučice i sjedalo vozača moraju odgovarati prijeđenim kilometrima.
+
+## Motor i probna vožnja
+
+- **Hladan start:** zamolite da motor ne bude zagrijan prije dolaska.
+- **Zvukovi i dim:** kuckanje, zviždanje ili plavi/crni dim upozoravaju na kvar.
+- **Mjenjač i kočnice:** promjene brzina moraju biti glatke, a kočenje ravno.
+- **Dijagnostika:** očitanje grešaka putem OBD uređaja otkriva skrivene probleme.
+
+## Zaključak
+
+Provjera traje sat vremena, a može vam uštedjeti tisuće eura. Sva vozila u našoj [ponudi](/automobili) prolaze detaljnu provjeru, a za pitanja nas [kontaktirajte](/#contact).`,
+    date: "2026-10-09",
+    readTime: "6 min",
+    category: "Savjeti",
+    image: "https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=800&q=80",
+  },
+  {
+    id: "vraceni-kilometri-kako-prepoznati",
+    title: "Vraćeni kilometri: Kako prepoznati namještenu kilometražu",
+    seoTitle: "Kako prepoznati vraćene kilometre na rabljenom autu | NaviMotion",
+    metaDescription: "Vraćeni kilometri jedan su od najčešćih problema rabljenih vozila. Saznajte znakove namještene kilometraže i kako se zaštititi.",
+    excerpt: "Namještena kilometraža skriva stvarno stanje vozila. Ovo su znakovi na koje morate obratiti pozornost.",
+    content: `Smanjivanje kilometraže ilegalna je praksa, ali se i dalje pojavljuje na tržištu rabljenih vozila. Auto s "manje" kilometara prodaje se skuplje, a kupac kasnije plaća popravke.
+
+## Najčešći znakovi
+
+- **Istrošenost ne odgovara kilometrima:** sjajan upravljač, izlizane papučice ili ulegnuto sjedalo kod auta s malo kilometara.
+- **Nedostaje servisna povijest:** prazna ili "izgubljena" servisna knjižica razlog je za oprez.
+- **Nelogični zapisi:** kilometri u servisnim zapisima ili na tehničkom pregledu veći su od trenutnih.
+- **Nova naljepnica servisa bez računa:** naljepnica na stupu vrata nije dokaz.
+
+## Kako se zaštititi
+
+- **Usporedite zapise:** podaci s tehničkih pregleda i servisa trebaju rasti kroz vrijeme.
+- **Dijagnostika:** neki kontrolni moduli pamte kilometre neovisno o instrument ploči.
+- **Kupujte od provjerenog prodavatelja:** tražite pisano jamstvo za kilometražu u ugovoru.
+
+## Zaključak
+
+Ako vam se ponuda čini predobrom, vjerojatno jest. Kod nas dobivate transparentnu povijest vozila – pogledajte [ponudu automobila](/automobili).`,
+    date: "2026-10-08",
+    readTime: "5 min",
+    category: "Savjeti",
+    image: "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800&q=80",
+  },
+  {
+    id: "dizel-ili-benzin-2026",
+    title: "Dizel ili benzin u 2026.: Koji motor odabrati?",
+    seoTitle: "Dizel ili benzin 2026 – koji motor odabrati | NaviMotion",
+    metaDescription: "Dizel ili benzin? Usporedba potrošnje, održavanja i isplativosti ovisno o tome koliko i gdje vozite.",
+    excerpt: "Odluka između dizela i benzina ovisi o vašem načinu vožnje. Donosimo jasnu usporedbu prednosti i mana.",
+    content: `Dizel je godinama bio prvi izbor hrvatskih vozača. Danas izbor nije tako jednostavan – odgovor ovisi o tome koliko, gdje i kako vozite.
+
+## Kada je dizel bolji izbor
+
+- **Puno kilometara:** ako godišnje prelazite veliku kilometražu, posebno autocestom.
+- **Niža potrošnja:** dizel troši manje goriva na duljim relacijama.
+- **Vuča:** veći okretni moment pomaže pri vuči prikolice ili kamp kućice.
+
+## Kada je benzin bolji izbor
+
+- **Gradska vožnja:** kratke relacije ne odgovaraju filteru čestica (DPF) kod dizela.
+- **Jednostavnije održavanje:** manje skupih komponenti poput DPF-a i AdBlue sustava.
+- **Mirniji rad:** tiši motor i ugodnija vožnja na kraćim relacijama.
+
+## Treća opcija: hibrid
+
+Za vozače koji puno voze po gradu, hibrid ili plug-in hibrid može biti najisplativiji. Više o tome pročitajte u našem članku o plug-in hibridima.
+
+## Zaključak
+
+Napravite jednostavan izračun: koliko kilometara godišnje vozite i gdje. Pomoći ćemo vam odabrati pravo vozilo – [kontaktirajte nas](/#contact).`,
+    date: "2026-10-07",
+    readTime: "5 min",
+    category: "Vodič",
+    image: "https://images.unsplash.com/photo-1545262810-77515befe149?w=800&q=80",
+  },
+  {
+    id: "elektricni-auto-dalmacija",
+    title: "Električni automobil u Dalmaciji: Punjenje, doseg i iskustva",
+    seoTitle: "Električni auto u Dalmaciji – punjenje i doseg | NaviMotion",
+    metaDescription: "Isplati li se električni automobil u Splitu i Dalmaciji? Sve o punjenju kod kuće, javnim punionicama i dosegu ljeti i zimi.",
+    excerpt: "Je li električni automobil praktičan za život u Dalmaciji? Odgovaramo na najčešća pitanja o punjenju i dosegu.",
+    content: `Električni automobili sve su češći na hrvatskim cestama. Blaga dalmatinska klima i kraće gradske relacije čine ih zanimljivom opcijom za mnoge vozače.
+
+## Punjenje kod kuće
+
+- **Kućni punjač (wallbox):** najpraktičnije i najjeftinije rješenje za svakodnevno punjenje.
+- **Obična utičnica:** moguće, ali sporo – prikladno samo za povremeno punjenje.
+- **Noćna tarifa:** punjenjem noću dodatno smanjujete trošak.
+
+## Javne punionice
+
+Mreža punionica uz autoceste i u gradovima stalno raste. Prije dužeg puta isplanirajte stanice putem aplikacije.
+
+## Doseg kroz godišnja doba
+
+- **Ljeto:** klima utječe na doseg, ali manje od grijanja zimi.
+- **Zima:** hladnoća smanjuje doseg; dizalica topline (toplinska pumpa) pomaže.
+- **Brzina:** vožnja autocestom troši bateriju brže od gradske vožnje.
+
+## Rabljeni električni auto
+
+Kod kupnje rabljenog EV-a najvažnije je stanje baterije (SoH). Tražite izvještaj o zdravlju baterije prije kupnje.
+
+## Zaključak
+
+Ako imate mogućnost punjenja kod kuće, električni auto može biti vrlo isplativ. Za pomoć pri odabiru [javite nam se](/#contact).`,
+    date: "2026-10-06",
+    readTime: "6 min",
+    category: "Vodič",
+    image: "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=800&q=80",
+  },
+  {
+    id: "priprema-auta-za-prodaju",
+    title: "Kako pripremiti automobil za prodaju i dobiti bolju cijenu",
+    seoTitle: "Kako pripremiti auto za prodaju – savjeti | NaviMotion",
+    metaDescription: "Savjeti kako pripremiti automobil za prodaju: čišćenje, dokumenti, sitni popravci i realna cijena. Besplatna procjena vrijednosti.",
+    excerpt: "Dobro pripremljen automobil prodaje se brže i skuplje. Evo što napraviti prije nego objavite oglas ili ga ponudite na otkup.",
+    content: `Prvi dojam prodaje automobil. Nekoliko jednostavnih koraka može značajno podići cijenu koju ćete dobiti.
+
+## Čišćenje i izgled
+
+- **Detaljno pranje:** vanjsko pranje, poliranje i čišćenje felgi.
+- **Interijer:** usisavanje, čišćenje sjedala i uklanjanje mirisa.
+- **Motorni prostor:** uredan motorni prostor ostavlja dojam brige o vozilu.
+
+## Dokumenti
+
+- **Servisna knjižica i računi:** dokaz redovnog održavanja povećava povjerenje kupca.
+- **Rezervni ključ i priručnik:** njihov nedostatak smanjuje vrijednost.
+- **Važeći tehnički pregled:** auto s registracijom lakše se prodaje.
+
+## Sitni popravci
+
+Zamijenite pregorjele žarulje, metlice brisača i nadolijte tekućine. Veće popravke ne morate raditi – često se ne isplate.
+
+## Realna cijena
+
+Provjerite okvirnu vrijednost u našem [kalkulatoru procjene](/kalkulator) i usporedite sa sličnim oglasima.
+
+## Brža opcija: otkup
+
+Ako ne želite čekati kupce, ponudite nam vozilo na otkup – [zatražite ponudu](/kalkulator) i dobit ćete odgovor brzo.`,
+    date: "2026-10-05",
+    readTime: "5 min",
+    category: "Savjeti",
+    image: "https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?w=800&q=80",
+  },
+  {
+    id: "registracija-tehnicki-pregled",
+    title: "Registracija i tehnički pregled: Što trebate znati",
+    seoTitle: "Registracija vozila i tehnički pregled u Hrvatskoj | NaviMotion",
+    metaDescription: "Vodič kroz registraciju i tehnički pregled vozila u Hrvatskoj: potrebni dokumenti, najčešći razlozi pada i savjeti za pripremu.",
+    excerpt: "Tehnički pregled ne mora biti stresan. Saznajte što pripremiti i koji su najčešći razlozi zbog kojih auto ne prođe.",
+    content: `Godišnja registracija obavezna je za svako vozilo u prometu. Uz malo pripreme, tehnički pregled prolazi bez problema.
+
+## Što ponijeti
+
+- **Prometna dozvola** i osobna iskaznica.
+- **Polica obveznog osiguranja** (AO) – može se ugovoriti i na samoj stanici.
+- **Oprema:** prva pomoć, sigurnosni trokut i reflektirajući prsluk.
+
+## Najčešći razlozi pada
+
+- **Svjetla:** pregorjele žarulje ili loše podešena svjetla.
+- **Kočnice:** neujednačeno kočenje lijevo-desno.
+- **Gume:** premala dubina profila.
+- **Ispušni plinovi:** prekoračene vrijednosti emisija.
+- **Lampica greške:** upaljene kontrolne lampice na ploči.
+
+## Savjet
+
+Napravite brzu provjeru tjedan dana prije pregleda: svjetla, gume, brisači i tekućine. Tako izbjegavate ponovni dolazak.
+
+## Uvezeno vozilo
+
+Kod uvoza iz EU potrebni su dodatni koraci i plaćanje PPMV-a. Izračunajte trošak u našem [kalkulatoru uvoza](/kalkulator) ili prepustite uvoz nama putem [naših usluga](/usluge).`,
+    date: "2026-10-04",
+    readTime: "5 min",
+    category: "Vodič",
+    image: "https://images.unsplash.com/photo-1486006920555-c77dcf18193c?w=800&q=80",
+  },
+  {
+    id: "klima-u-automobilu-ljeto",
+    title: "Klima u automobilu: Održavanje za vruća dalmatinska ljeta",
+    seoTitle: "Održavanje klime u autu – savjeti za ljeto | NaviMotion",
+    metaDescription: "Kako održavati klima uređaj u automobilu? Punjenje plina, filter kabine, dezinfekcija i savjeti za vruće ljetne dane.",
+    excerpt: "Ljeti u Dalmaciji klima u autu je nužnost. Ovo su savjeti kako da radi besprijekorno i ne razvija neugodne mirise.",
+    content: `Kada temperature prijeđu 35 °C, ispravna klima postaje pitanje udobnosti i sigurnosti. Redovno održavanje produljuje vijek sustava.
+
+## Redovno održavanje
+
+- **Servis klime:** provjera i nadopuna rashladnog plina prema preporuci proizvođača.
+- **Filter kabine:** zamijenite ga barem jednom godišnje – utječe na zrak koji udišete.
+- **Dezinfekcija:** uklanja bakterije i neugodne mirise iz sustava.
+
+## Savjeti za korištenje
+
+- **Prozračite auto prije uključivanja klime:** otvorite prozore na minutu.
+- **Ne pretjerujte s razlikom temperature:** prevelika razlika između vani i unutra opterećuje organizam.
+- **Koristite klimu i zimi:** povremeno uključivanje održava brtve podmazanima i suši zrak.
+- **Isključite klimu prije gašenja motora:** ventilator osuši isparivač i sprječava plijesan.
+
+## Znakovi kvara
+
+Slabo hlađenje, čudni zvukovi ili miris po plijesni znak su da je vrijeme za servis.
+
+## Zaključak
+
+Klima je jedan od sustava koji se najčešće zanemaruje. Za više savjeta pročitajte naš članak o održavanju premium automobila ili pogledajte [našu ponudu](/automobili).`,
+    date: "2026-10-03",
+    readTime: "4 min",
+    category: "Održavanje",
+    image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800&q=80",
+  },
+  {
+    id: "automatski-mjenjac-odrzavanje",
+    title: "Automatski mjenjač: Vrste, prednosti i održavanje",
+    seoTitle: "Automatski mjenjač – vrste i održavanje | NaviMotion",
+    metaDescription: "Klasični automatik, DSG ili CVT? Razlike između automatskih mjenjača, na što paziti kod rabljenog auta i kako ih održavati.",
+    excerpt: "Automatski mjenjači sve su popularniji. Objašnjavamo razlike između vrsta i kako produljiti njihov vijek.",
+    content: `Sve više kupaca bira automatski mjenjač – udobniji je u gradu i često štedljiviji od ručnog. No nisu svi automatici isti.
+
+## Vrste automatskih mjenjača
+
+- **Klasični automatik (pretvarač momenta):** vrlo udoban i izdržljiv, čest kod premium vozila.
+- **Dvostruka spojka (DSG, PDK):** brze promjene i sportski karakter.
+- **CVT:** kontinuirani prijenos, glatka i štedljiva vožnja.
+
+## Održavanje
+
+- **Ulje mjenjača:** mnogi proizvođači navode "trajno punjenje", ali redovna zamjena produljuje vijek.
+- **Zagrijavanje:** izbjegavajte agresivnu vožnju dok je mjenjač hladan.
+- **Parkiranje:** prvo ručna kočnica, zatim položaj P.
+
+## Na što paziti kod rabljenog vozila
+
+- **Trzaji ili kašnjenje** pri promjeni brzina.
+- **Proklizavanje** – okretaji rastu, a auto ne ubrzava.
+- **Servisna povijest** zamjene ulja mjenjača.
+
+## Zaključak
+
+Dobro održavan automatski mjenjač služi stotinama tisuća kilometara. Većina vozila u našoj [ponudi](/automobili) ima automatski mjenjač – pitajte nas za detalje.`,
+    date: "2026-10-02",
+    readTime: "5 min",
+    category: "Održavanje",
+    image: "https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=800&q=80",
+  },
+  {
+    id: "kasko-ili-ao-osiguranje",
+    title: "Kasko ili samo obvezno osiguranje: Što odabrati?",
+    seoTitle: "Kasko ili AO osiguranje automobila – usporedba | NaviMotion",
+    metaDescription: "Razlika između obveznog (AO) i kasko osiguranja automobila. Kada se isplati kasko i na što paziti u polici.",
+    excerpt: "Obvezno osiguranje pokriva štetu drugima, kasko pokriva vaš auto. Kada se isplati platiti više?",
+    content: `Osiguranje je trošak koji svaki vlasnik plaća, ali malo tko detaljno čita policu. Razumijevanje razlika može vam uštedjeti novac i živce.
+
+## Obvezno osiguranje (AO)
+
+- **Zakonska obveza** za svako registrirano vozilo.
+- **Pokriva štetu koju napravite drugima** – ne i štetu na vlastitom vozilu.
+
+## Kasko osiguranje
+
+- **Pokriva vaše vozilo:** sudar, krađu, tuču, poplavu, vandalizam – ovisno o paketu.
+- **Djelomični ili potpuni kasko:** razlikuju se opsegom pokrića.
+- **Franšiza (sudjelovanje):** viša franšiza znači nižu premiju.
+
+## Kada se kasko isplati
+
+- **Novije i vrjednije vozilo** – posebno premium modeli.
+- **Vozilo na leasing ili kredit** – banka ga često zahtijeva.
+- **Parkiranje na ulici** ili u područjima s čestim tučama.
+
+## Savjet
+
+Usporedite ponude više osiguravatelja i pažljivo pročitajte isključenja. Za vozila na leasing izračunajte ukupni mjesečni trošak u našem [leasing kalkulatoru](/kalkulator).`,
+    date: "2026-10-01",
+    readTime: "5 min",
+    category: "Savjeti",
+    image: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+  },
+  {
+    id: "gume-ljetne-zimske-cjelogodisnje",
+    title: "Ljetne, zimske ili cjelogodišnje gume: Vodič za Dalmaciju",
+    seoTitle: "Ljetne, zimske ili cjelogodišnje gume – vodič | NaviMotion",
+    metaDescription: "Koje gume odabrati u Dalmaciji? Usporedba ljetnih, zimskih i cjelogodišnjih guma, dubina profila i savjeti za vožnju prema unutrašnjosti.",
+    excerpt: "Blaga obalna zima, ali hladno zaleđe – koje gume su pravi izbor? Usporedba i praktični savjeti.",
+    content: `Gume su jedina veza automobila s cestom. Pravi izbor ovisi o tome vozite li samo uz obalu ili često idete prema zaleđu i kontinentu.
+
+## Ljetne gume
+
+- **Najbolje prianjanje** na toplom i suhom asfaltu.
+- **Kraći put kočenja** ljeti.
+- **Nisu za zimske uvjete** – na niskim temperaturama guma postaje tvrda.
+
+## Zimske gume
+
+- **Mekša smjesa** koja radi na niskim temperaturama.
+- **Nužne za vožnju prema unutrašnjosti**, Gorskom kotaru ili Lici zimi.
+- **Pratite zakonske propise** o zimskoj opremi u zimskom razdoblju.
+
+## Cjelogodišnje gume
+
+- **Praktičan kompromis** za vozače koji uglavnom voze uz obalu.
+- **Nema sezonske zamjene** i skladištenja.
+- **Manje performanse** od specijaliziranih guma u ekstremnim uvjetima.
+
+## Dubina profila i starost
+
+Redovno provjeravajte dubinu profila i starost gume (DOT oznaka). Stara guma gubi svojstva i kad profil izgleda dobro.
+
+## Zaključak
+
+Za većinu vozača uz obalu cjelogodišnje gume su dobar izbor, a za česte vožnje u zaleđe preporučujemo zimske. Pogledajte i našu [ponudu najma](/najam) za putovanja.`,
+    date: "2026-09-30",
+    readTime: "5 min",
+    category: "Održavanje",
+    image: "https://images.unsplash.com/photo-1578844251758-2f71da64c96f?w=800&q=80",
+  },
+  {
     id: "vodic-luksuzna-vozila-2026",
     title: "Vodič kroz ponudu, servis i kupnju luksuznih vozila 2026.",
     excerpt: "Može li se istinski užitak u vožnji mjeriti brojem konjskih snaga ili osjećajem potpune sigurnosti? Kompletni vodič za kupnju i održavanje premium vozila u Dalmaciji.",
