@@ -9,7 +9,8 @@ import { Label } from "@/components/ui/label";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
-import { Calculator, Car, TrendingUp, Copy, Check, HelpCircle } from "lucide-react";
+import { Calculator, Car, TrendingUp, Copy, Check, HelpCircle, Gauge } from "lucide-react";
+import ProcjenaCalculator from "@/components/ProcjenaCalculator";
 import { toast } from "@/hooks/use-toast";
 
 /**
@@ -533,14 +534,18 @@ const Kalkulator = () => {
 
           <div className="max-w-4xl mx-auto">
             <Tabs defaultValue="uvoz" className="w-full">
-              <TabsList className="grid w-full grid-cols-2 mb-8">
-                <TabsTrigger value="uvoz" className="flex items-center gap-2">
-                  <Car className="h-4 w-4" />
+              <TabsList className="grid w-full grid-cols-3 mb-8 h-auto">
+                <TabsTrigger value="uvoz" className="flex items-center gap-2 whitespace-normal text-xs sm:text-sm">
+                  <Car className="h-4 w-4 shrink-0" />
                   Kalkulator uvoza (PPMV)
                 </TabsTrigger>
-                <TabsTrigger value="leasing" className="flex items-center gap-2">
-                  <TrendingUp className="h-4 w-4" />
+                <TabsTrigger value="leasing" className="flex items-center gap-2 whitespace-normal text-xs sm:text-sm">
+                  <TrendingUp className="h-4 w-4 shrink-0" />
                   Leasing kalkulator
+                </TabsTrigger>
+                <TabsTrigger value="procjena" className="flex items-center gap-2 whitespace-normal text-xs sm:text-sm">
+                  <Gauge className="h-4 w-4 shrink-0" />
+                  Procjena vrijednosti
                 </TabsTrigger>
               </TabsList>
 
@@ -550,6 +555,10 @@ const Kalkulator = () => {
 
               <TabsContent value="leasing">
                 <LeasingCalculator />
+              </TabsContent>
+
+              <TabsContent value="procjena">
+                <ProcjenaCalculator />
               </TabsContent>
             </Tabs>
           </div>
