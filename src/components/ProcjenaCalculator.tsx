@@ -8,16 +8,20 @@ import { Gauge, Info } from "lucide-react";
 
 // Okvirne cijene novog vozila (€) po modelu — pojednostavljeni model procjene
 const MODELI: Record<string, Record<string, number>> = {
-  Audi: { A3: 35000, A4: 45000, A6: 60000, Q3: 42000, Q5: 58000, Q7: 80000 },
-  BMW: { "Serija 1": 34000, "Serija 3": 47000, "Serija 5": 62000, X1: 43000, X3: 58000, X5: 85000 },
-  "Mercedes-Benz": { "A klasa": 35000, "C klasa": 48000, "E klasa": 63000, GLA: 43000, GLC: 60000, GLE: 85000 },
-  Porsche: { Macan: 80000, Cayenne: 110000, Panamera: 120000, "911": 130000 },
-  Volvo: { XC40: 42000, XC60: 60000, XC90: 80000, S60: 48000, V60: 50000 },
-  Volkswagen: { Polo: 22000, Golf: 30000, Passat: 40000, Tiguan: 40000, Touareg: 75000 },
-  Škoda: { Fabia: 19000, Octavia: 29000, Superb: 40000, Kodiaq: 42000 },
-  Toyota: { Yaris: 21000, Corolla: 28000, "C-HR": 32000, RAV4: 42000 },
-  Renault: { Clio: 19000, Megane: 26000, Captur: 25000 },
-  Peugeot: { "208": 20000, "308": 28000, "3008": 36000, "5008": 40000 },
+  Audi: { A1: 26000, A3: 35000, A4: 47000, A5: 52000, A6: 62000, A8: 105000, Q2: 32000, Q3: 43000, Q5: 60000, Q7: 85000, Q8: 95000, "e-tron": 80000 },
+  BMW: { "Serija 1": 35000, "Serija 2": 40000, "Serija 3": 48000, "Serija 4": 55000, "Serija 5": 64000, "Serija 7": 115000, X1: 44000, X2: 46000, X3: 60000, X4: 66000, X5: 88000, X6: 95000, i4: 60000, iX: 90000 },
+  "Mercedes-Benz": { "A klasa": 36000, "B klasa": 38000, "C klasa": 50000, "E klasa": 65000, "S klasa": 120000, CLA: 44000, GLA: 44000, GLB: 48000, GLC: 62000, GLE: 88000, GLS: 110000, EQC: 75000 },
+  Porsche: { Macan: 82000, Cayenne: 115000, Panamera: 125000, "911": 135000, Taycan: 110000 },
+  Volvo: { XC40: 43000, XC60: 62000, XC90: 85000, S60: 50000, S90: 62000, V60: 52000, V90: 64000 },
+  Volkswagen: { Polo: 22000, Golf: 31000, "T-Roc": 30000, Passat: 42000, Arteon: 50000, Tiguan: 41000, Touareg: 78000, "ID.3": 40000, "ID.4": 48000 },
+  Škoda: { Fabia: 19000, Scala: 23000, Octavia: 30000, Superb: 42000, Kamiq: 25000, Karoq: 32000, Kodiaq: 44000, Enyaq: 48000 },
+  Toyota: { Yaris: 21000, Corolla: 29000, "C-HR": 33000, RAV4: 43000, Camry: 42000 },
+  Renault: { Clio: 19000, Megane: 27000, Captur: 25000, Kadjar: 30000, Austral: 35000 },
+  Peugeot: { "208": 21000, "308": 29000, "2008": 26000, "3008": 37000, "5008": 41000, "508": 42000 },
+  Hyundai: { i20: 19000, i30: 25000, Tucson: 35000, "Santa Fe": 48000, Kona: 28000 },
+  Kia: { Ceed: 25000, Sportage: 35000, Sorento: 48000, Niro: 34000 },
+  Ford: { Fiesta: 20000, Focus: 27000, Kuga: 36000, Mondeo: 38000 },
+  "Land Rover": { Evoque: 55000, Discovery: 75000, "Range Rover Sport": 110000 },
 };
 
 const GODINE = Array.from({ length: 30 }, (_, i) => new Date().getFullYear() - i);
