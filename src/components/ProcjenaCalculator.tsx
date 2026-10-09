@@ -1,4 +1,7 @@
 import { useState } from "react";
+import { supabase } from "@/integrations/supabase/client";
+import { Textarea } from "@/components/ui/textarea";
+import { toast } from "@/hooks/use-toast";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -48,6 +51,30 @@ const ProcjenaCalculator = () => {
   const [kw, setKw] = useState("");
   const [rez, setRez] = useState<ReturnType<typeof procijeni> | null>(null);
 
+  const [showForm, setShowForm] = useState(false);
+  const [ime, setIme] = useState("");
+  const [tel, setTel] = useState("");
+  const [mail, setMail] = useState("");
+  const [nap, setNap] = useState("");
+  const [slanje, setSlanje] = useState(false);
+  const [poslano, setPoslano] = useState(false);
+
+  const posalji = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setSlanje(true);
+    const { error } = await supabase.functions.invoke("otkup-request", {
+      body: {
+        ime, telefon: tel, email: mail, napomena: nap, marka, model,
+        godina: parseInt(godina), kilometraza: parseInt(km) || 0,
+        snaga_kw: kw ? parseInt(kw) : null, procjena_eur: rez?.mid ?? null,
+      },
+    });
+    setSlanje(false);
+    if (error) { toast({ title: "Slanje nije uspjelo", description: "Provjerite podatke ili nas nazovite.", variant: "destructive" }); return; }
+    setPoslano(true);
+    (window as any).gtag?.("event", "otkup_form_submit", { send_to: "AW-17728213783" });
+  };
+
   const moze = marka && model && godina && km;
 
   const izracunaj = () => {
@@ -68,7 +95,7 @@ const ProcjenaCalculator = () => {
         <div className="grid sm:grid-cols-2 gap-4">
           <div>
             <Label>Marka</Label>
-            <Select value={marka} onValueChange={(v) => { setMarka(v); setModel(""); setRez(null); }}>
+            <Select value={marka} onValueChange={(v) => { setMarka(v); setModel(""); setRez(null); setShowForm(false); setPoslano(false); }}>
               <SelectTrigger className="mt-1"><SelectValue placeholder="Odaberite marku" /></SelectTrigger>
               <SelectContent>
                 {Object.keys(MODELI).map((m) => <SelectItem key={m} value={m}>{m}</SelectItem>)}
@@ -77,7 +104,7 @@ const ProcjenaCalculator = () => {
           </div>
           <div>
             <Label>Model</Label>
-            <Select value={model} onValueChange={(v) => { setModel(v); setRez(null); }} disabled={!marka}>
+            <Select value={model} onValueChange={(v) => { setModel(v); setRez(null); setShowForm(false); setPoslano(false); }} disabled={!marka}>
               <SelectTrigger className="mt-1"><SelectValue placeholder={marka ? "Odaberite model" : "Prvo odaberite marku"} /></SelectTrigger>
               <SelectContent>
                 {marka && Object.keys(MODELI[marka]).map((m) => <SelectItem key={m} value={m}>{m}</SelectItem>)}
@@ -86,7 +113,7 @@ const ProcjenaCalculator = () => {
           </div>
           <div>
             <Label>Godina</Label>
-            <Select value={godina} onValueChange={(v) => { setGodina(v); setRez(null); }}>
+            <Select value={godina} onValueChange={(v) => { setGodina(v); setRez(null); setShowForm(false); setPoslano(false); }}>
               <SelectTrigger className="mt-1"><SelectValue /></SelectTrigger>
               <SelectContent>
                 {GODINE.map((g) => <SelectItem key={g} value={String(g)}>{g}</SelectItem>)}
@@ -95,11 +122,11 @@ const ProcjenaCalculator = () => {
           </div>
           <div>
             <Label htmlFor="proc-km">Kilometraža</Label>
-            <Input id="proc-km" type="number" min={0} placeholder="npr. 120000" className="mt-1" value={km} onChange={(e) => { setKm(e.target.value); setRez(null); }} />
+            <Input id="proc-km" type="number" min={0} placeholder="npr. 120000" className="mt-1" value={km} onChange={(e) => { setKm(e.target.value); setRez(null); setShowForm(false); setPoslano(false); }} />
           </div>
           <div className="sm:col-span-2">
             <Label htmlFor="proc-kw">Snaga (kW)</Label>
-            <Input id="proc-kw" type="number" min={0} placeholder="npr. 140" className="mt-1" value={kw} onChange={(e) => { setKw(e.target.value); setRez(null); }} />
+            <Input id="proc-kw" type="number" min={0} placeholder="npr. 140" className="mt-1" value={kw} onChange={(e) => { setKw(e.target.value); setRez(null); setShowForm(false); setPoslano(false); }} />
           </div>
         </div>
 
@@ -113,10 +140,30 @@ const ProcjenaCalculator = () => {
             <p className="text-4xl font-bold text-accent">{fmt(rez.mid)}</p>
             <p className="text-foreground">Raspon: {fmt(rez.min)} – {fmt(rez.max)}</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center pt-3">
-              <Button asChild><a href="/#contact">Zatraži ponudu za otkup</a></Button>
+              <Button onClick={() => setShowForm(true)}>Zatraži ponudu za otkup</Button>
               <Button asChild variant="outline"><a href="/automobili">Pregledaj ponudu vozila</a></Button>
             </div>
           </div>
+        )}
+
+        {rez && showForm && (
+          poslano ? (
+            <div className="rounded-lg border border-accent/40 bg-accent/10 p-6 text-center text-foreground">
+              Hvala! Zaprimili smo vaš zahtjev za otkup {marka} {model}. Javit ćemo vam se uskoro.
+            </div>
+          ) : (
+            <form onSubmit={posalji} className="rounded-lg border border-border bg-background/50 p-6 space-y-4 animate-fade-in">
+              <h3 className="text-lg font-semibold text-foreground">Zatraži ponudu za otkup</h3>
+              <p className="text-sm text-muted-foreground">Vozilo: <span className="text-accent font-medium">{marka} {model}, {godina}., {parseInt(km).toLocaleString("hr-HR")} km</span></p>
+              <div className="grid sm:grid-cols-2 gap-4">
+                <div><Label htmlFor="o-ime">Ime i prezime *</Label><Input id="o-ime" required minLength={2} maxLength={100} className="mt-1" value={ime} onChange={(e) => setIme(e.target.value)} /></div>
+                <div><Label htmlFor="o-tel">Telefon *</Label><Input id="o-tel" type="tel" required minLength={6} maxLength={30} className="mt-1" value={tel} onChange={(e) => setTel(e.target.value)} /></div>
+                <div className="sm:col-span-2"><Label htmlFor="o-mail">Email</Label><Input id="o-mail" type="email" maxLength={255} className="mt-1" value={mail} onChange={(e) => setMail(e.target.value)} /></div>
+                <div className="sm:col-span-2"><Label htmlFor="o-nap">Napomena (stanje, oprema, servisna povijest)</Label><Textarea id="o-nap" maxLength={1000} className="mt-1" value={nap} onChange={(e) => setNap(e.target.value)} /></div>
+              </div>
+              <Button type="submit" className="w-full" disabled={slanje}>{slanje ? "Šaljem..." : "Pošalji zahtjev"}</Button>
+            </form>
+          )
         )}
 
         <div className="flex gap-3 rounded-lg bg-muted p-4 text-sm text-muted-foreground">
