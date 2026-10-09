@@ -175,7 +175,8 @@ const ProcjenaCalculator = () => {
             <p className="text-4xl font-bold text-accent">{fmt(rez.mid)}</p>
             <p className="text-foreground">Raspon: {fmt(rez.min)} – {fmt(rez.max)}</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center pt-3">
-              <Button onClick={() => setShowForm(true)}>Zatraži ponudu za otkup</Button>
+              <Button asChild><a href="tel:+385915491899">Zatraži ponudu za otkup: +385 91 549 1899</a></Button>
+              <Button variant="outline" onClick={() => setShowForm(true)}>Pošalji upit</Button>
               <Button asChild variant="outline"><a href="/automobili">Pregledaj ponudu vozila</a></Button>
             </div>
             <p className="text-sm text-muted-foreground pt-2">
