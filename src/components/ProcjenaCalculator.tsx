@@ -178,6 +178,10 @@ const ProcjenaCalculator = () => {
               <Button onClick={() => setShowForm(true)}>Zatraži ponudu za otkup</Button>
               <Button asChild variant="outline"><a href="/automobili">Pregledaj ponudu vozila</a></Button>
             </div>
+            <p className="text-sm text-muted-foreground pt-2">
+              Ili nas nazovite:{" "}
+              <a href="tel:+385915491899" className="text-accent font-semibold hover:underline">+385 91 549 1899</a>
+            </p>
           </div>
         )}
 
