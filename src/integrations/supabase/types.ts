@@ -14,6 +14,51 @@ export type Database = {
   }
   public: {
     Tables: {
+      otkup_requests: {
+        Row: {
+          created_at: string
+          email: string | null
+          godina: number
+          id: string
+          ime: string
+          kilometraza: number
+          marka: string
+          model: string
+          napomena: string | null
+          procjena_eur: number | null
+          snaga_kw: number | null
+          telefon: string
+        }
+        Insert: {
+          created_at?: string
+          email?: string | null
+          godina: number
+          id?: string
+          ime: string
+          kilometraza: number
+          marka: string
+          model: string
+          napomena?: string | null
+          procjena_eur?: number | null
+          snaga_kw?: number | null
+          telefon: string
+        }
+        Update: {
+          created_at?: string
+          email?: string | null
+          godina?: number
+          id?: string
+          ime?: string
+          kilometraza?: number
+          marka?: string
+          model?: string
+          napomena?: string | null
+          procjena_eur?: number | null
+          snaga_kw?: number | null
+          telefon?: string
+        }
+        Relationships: []
+      }
       user_roles: {
         Row: {
           id: string
