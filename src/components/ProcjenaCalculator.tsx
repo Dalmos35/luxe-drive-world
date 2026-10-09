@@ -24,6 +24,41 @@ const MODELI: Record<string, Record<string, number>> = {
   Hyundai: { i20: 19000, i30: 25000, Tucson: 35000, "Santa Fe": 48000, Kona: 28000 },
   Kia: { Ceed: 25000, Sportage: 35000, Sorento: 48000, Niro: 34000 },
   Ford: { Fiesta: 20000, Focus: 27000, Kuga: 36000, Mondeo: 38000 },
+  "Alfa Romeo": { Giulietta: 28000, Giulia: 48000, Stelvio: 55000, Tonale: 40000 },
+  "Aston Martin": { Vantage: 160000, DB11: 210000, DBX: 230000 },
+  Bentley: { "Continental GT": 250000, Bentayga: 230000, "Flying Spur": 240000 },
+  BYD: { Atto3: 40000, Seal: 46000, Dolphin: 32000 },
+  Cadillac: { XT4: 45000, XT5: 55000, Escalade: 110000 },
+  Chevrolet: { Spark: 12000, Cruze: 20000, Captiva: 30000, Camaro: 50000 },
+  Citroën: { C3: 19000, C4: 26000, "C5 Aircross": 33000, Berlingo: 26000 },
+  Cupra: { Born: 40000, Formentor: 40000, Leon: 33000, Ateca: 42000 },
+  Dacia: { Sandero: 14000, Logan: 13000, Duster: 20000, Jogger: 19000, Spring: 18000 },
+  Dodge: { Challenger: 50000, Charger: 48000, RAM: 65000 },
+  DS: { "DS 3": 32000, "DS 4": 38000, "DS 7": 48000 },
+  Ferrari: { Roma: 230000, "296 GTB": 300000, "F8 Tributo": 260000, Purosangue: 400000 },
+  Fiat: { Panda: 15000, "500": 18000, Tipo: 20000, "500X": 26000, Doblo: 24000 },
+  Honda: { Jazz: 24000, Civic: 32000, "HR-V": 32000, "CR-V": 42000 },
+  Jaguar: { XE: 48000, XF: 58000, "F-Pace": 65000, "E-Pace": 50000, "I-Pace": 85000 },
+  Jeep: { Renegade: 30000, Compass: 38000, Wrangler: 60000, "Grand Cherokee": 75000 },
+  Lamborghini: { Huracan: 250000, Urus: 260000, Revuelto: 500000 },
+  Lancia: { Ypsilon: 18000, Delta: 25000 },
+  Lexus: { CT: 32000, IS: 48000, ES: 55000, NX: 58000, RX: 75000, UX: 42000 },
+  Maserati: { Ghibli: 85000, Levante: 95000, Quattroporte: 120000, Grecale: 80000 },
+  Mazda: { Mazda2: 20000, Mazda3: 28000, Mazda6: 36000, "CX-30": 31000, "CX-5": 38000, "CX-60": 52000 },
+  McLaren: { GT: 210000, "720S": 280000, Artura: 240000 },
+  MG: { ZS: 25000, HS: 30000, MG4: 35000 },
+  Mini: { Cooper: 28000, Countryman: 38000, Clubman: 34000 },
+  Mitsubishi: { "Space Star": 15000, ASX: 25000, "Eclipse Cross": 32000, Outlander: 42000, L200: 38000 },
+  Nissan: { Micra: 18000, Juke: 25000, Qashqai: 32000, "X-Trail": 42000, Leaf: 38000 },
+  Opel: { Corsa: 20000, Astra: 27000, Insignia: 37000, Mokka: 27000, Crossland: 24000, Grandland: 33000 },
+  Polestar: { "Polestar 2": 52000, "Polestar 3": 90000 },
+  "Rolls-Royce": { Ghost: 330000, Cullinan: 380000, Phantom: 470000 },
+  Seat: { Ibiza: 19000, Leon: 27000, Arona: 23000, Ateca: 31000, Tarraco: 40000 },
+  Smart: { ForTwo: 22000, ForFour: 23000, "#1": 40000 },
+  SsangYong: { Tivoli: 22000, Korando: 30000, Rexton: 45000 },
+  Subaru: { Impreza: 27000, XV: 30000, Forester: 38000, Outback: 44000 },
+  Suzuki: { Swift: 17000, Ignis: 16000, Vitara: 25000, "S-Cross": 28000, Jimny: 25000 },
+  Tesla: { "Model 3": 45000, "Model Y": 50000, "Model S": 100000, "Model X": 110000 },
   "Land Rover": { Evoque: 55000, Discovery: 75000, "Range Rover Sport": 110000 },
 };
 
@@ -98,7 +133,7 @@ const ProcjenaCalculator = () => {
             <Select value={marka} onValueChange={(v) => { setMarka(v); setModel(""); setRez(null); setShowForm(false); setPoslano(false); }}>
               <SelectTrigger className="mt-1"><SelectValue placeholder="Odaberite marku" /></SelectTrigger>
               <SelectContent>
-                {Object.keys(MODELI).map((m) => <SelectItem key={m} value={m}>{m}</SelectItem>)}
+                {Object.keys(MODELI).sort((a, b) => a.localeCompare(b, "hr")).map((m) => <SelectItem key={m} value={m}>{m}</SelectItem>)}
               </SelectContent>
             </Select>
           </div>
