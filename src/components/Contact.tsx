@@ -225,9 +225,7 @@ const Contact = ({ language }: ContactProps) => {
                     send_to: "AW-17728213783",
                   });
                 }
-                const subject = vozilo ? `Upit za vozilo: ${vozilo}` : "Upit s web stranice";
-                const body = `Ime: ${name}%0D%0ATelefon: ${phone}%0D%0AVozilo: ${vozilo || "-"}%0D%0A%0D%0APoruka:%0D%0A${message}`;
-                window.location.href = `mailto:info@navimotion.hr?subject=${encodeURIComponent(subject)}&body=${body}`;
+                window.location.href = "tel:+385915491899";
               }}
               className="space-y-4"
             >
@@ -257,8 +255,7 @@ const Contact = ({ language }: ContactProps) => {
                 {t.send}
               </Button>
               <p className="text-xs text-center text-muted-foreground">
-                {t.sendVia}{" "}
-                <a href="mailto:info@navimotion.hr" className="text-accent hover:underline">info@navimotion.hr</a>
+                <a href="tel:+385915491899" className="text-accent hover:underline">+385 91 549 1899</a>
               </p>
             </form>
           </div>
