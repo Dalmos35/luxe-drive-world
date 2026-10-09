@@ -134,19 +134,12 @@ const Contact = ({ language }: ContactProps) => {
             <p className="text-xl text-muted-foreground whitespace-pre-line">{t.subtitle}</p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
             <div className="p-6 bg-card rounded-lg">
               <Phone className="h-8 w-8 text-accent mx-auto mb-3" />
               <h3 className="font-semibold mb-2 text-foreground">{t.phone}</h3>
               <a href="tel:+385915491899" className="text-muted-foreground hover:text-accent transition-colors">
                 {t.phoneValue}
-              </a>
-            </div>
-            <div className="p-6 bg-card rounded-lg">
-              <Mail className="h-8 w-8 text-accent mx-auto mb-3" />
-              <h3 className="font-semibold mb-2 text-foreground">{t.email}</h3>
-              <a href="mailto:info@navimotion.hr" className="text-muted-foreground hover:text-accent transition-colors">
-                {t.emailValue}
               </a>
             </div>
             <div className="p-6 bg-card rounded-lg">
