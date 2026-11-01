@@ -59,7 +59,7 @@ const CarFilters = ({ cars, filters: f, onChange }: Props) => {
 
   const makeCounts = useMemo(() => countBy(applyFilters(cars, f, "makes"), (c) => brandName(c.make)), [cars, f]);
   const modelCounts = useMemo(
-    () => countBy(applyFilters(cars, f, "models"), (c) => `${brandName(c.make)}|${c.model}`),
+    () => countBy<string>(applyFilters(cars, f, "models"), (c) => `${brandName(c.make)}|${c.model}`),
     [cars, f],
   );
   const fuelCounts = useMemo(() => countBy(applyFilters(cars, f, "fuels"), (c) => fuelLabel(c)), [cars, f]);
