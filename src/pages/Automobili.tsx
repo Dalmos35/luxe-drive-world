@@ -9,87 +9,88 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
-import { Dialog, DialogContent } from "@/components/ui/dialog";
+import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
-import { Calendar, Gauge, Fuel, Facebook, Phone, Zap, Camera, SlidersHorizontal, Cog } from "lucide-react";
-import { supabase } from "@/integrations/supabase/client";
+import { Calendar, Gauge, Cog, Phone, SlidersHorizontal, Facebook, CarFront, Hash } from "lucide-react";
 import {
-  BRANDS,
-  EMPTY_FILTERS,
-  type Filters,
-  type Listing,
-  type SortKey,
-  applyFilters,
-  brandName,
-  countActive,
-  countBy,
-  fuelLabel,
-  gearLabel,
-  sortCars,
-} from "@/lib/carSearch";
-
-export type { Listing };
+  EMPTY_CAR_FILTERS,
+  type Car,
+  type CarFilters as Filters,
+  type CarSort,
+  countActiveFilters,
+  fetchCars,
+  filterCars,
+  sortCarList,
+} from "@/lib/cars";
 
 const PHONE = "+385915491899";
 const PHONE_LABEL = "+385 91 549 1899";
 const PAGE = 24;
 
-const SORTS: { value: SortKey; label: string }[] = [
-  { value: "newest", label: "Najnovije" },
-  { value: "price_asc", label: "Cijena: najniža" },
-  { value: "price_desc", label: "Cijena: najviša" },
-  { value: "km_asc", label: "Kilometraža: najmanja" },
+const SORTS: { value: CarSort; label: string }[] = [
+  { value: "default", label: "Najnovije dodano" },
   { value: "year_desc", label: "Godište: najnovije" },
+  { value: "year_asc", label: "Godište: najstarije" },
+  { value: "km_asc", label: "Kilometraža: najmanja" },
+  { value: "km_desc", label: "Kilometraža: najveća" },
 ];
 
-const fmtPrice = (p: number | null) =>
-  p ? `${p.toLocaleString("hr-HR", { maximumFractionDigits: 0 })} €` : "Na upit";
-const fmtKm = (km: number | null) => (km != null ? `${km.toLocaleString("hr-HR")} km` : "-");
-const fmtPower = (kw: number | null) => (kw ? `${kw} kW (${Math.round(kw * 1.36)} KS)` : null);
+const fmtKm = (km: number | null) => (km != null ? `${km.toLocaleString("hr-HR")} km` : "Nije navedeno");
+const fmtYear = (y: number | null) => (y ? `${y}.` : "Nije navedeno");
 
-const fetchListings = async (): Promise<{ configured: boolean; cars: Listing[] }> => {
-  const { data, error } = await supabase.functions.invoke("mobile-listings", { method: "GET" });
-  if (error) throw error;
-  return data;
-};
+function CarImage({ car, className }: { car: Car; className: string }) {
+  const [broken, setBroken] = useState(false);
+  if (!car.image || broken) {
+    return (
+      <div className={`${className} flex flex-col items-center justify-center gap-2 bg-muted text-muted-foreground`}>
+        <CarFront className="h-10 w-10" />
+        <span className="text-xs">Fotografija uskoro</span>
+      </div>
+    );
+  }
+  return <img src={car.image} alt={car.title} loading="lazy" onError={() => setBroken(true)} className={className} />;
+}
+
+function Spec({ icon: Icon, label, value }: { icon: typeof Calendar; label: string; value: string }) {
+  return (
+    <div className="flex items-start gap-2">
+      <Icon className="h-4 w-4 mt-0.5 text-accent shrink-0" />
+      <div className="min-w-0">
+        <p className="text-[11px] uppercase tracking-wide text-muted-foreground">{label}</p>
+        <p className="text-sm font-semibold text-foreground truncate">{value}</p>
+      </div>
+    </div>
+  );
+}
 
 const Automobili = () => {
-  const [selected, setSelected] = useState<Listing | null>(null);
-  const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
-  const [sort, setSort] = useState<SortKey>("newest");
+  const [selected, setSelected] = useState<Car | null>(null);
+  const [filters, setFilters] = useState<Filters>(EMPTY_CAR_FILTERS);
+  const [sort, setSort] = useState<CarSort>("default");
   const [limit, setLimit] = useState(PAGE);
   const [sheetOpen, setSheetOpen] = useState(false);
 
-  const { data, isLoading, isError } = useQuery({
-    queryKey: ["mobile-listings"],
-    queryFn: fetchListings,
-    staleTime: 5 * 60_000,
-  });
+  const { data, isLoading, isError } = useQuery({ queryKey: ["cars"], queryFn: fetchCars, staleTime: 60_000 });
 
-  const cars = useMemo(() => data?.cars ?? [], [data]);
-  const results = useMemo(() => sortCars(applyFilters(cars, filters), sort), [cars, filters, sort]);
-  const brandCounts = useMemo(() => countBy(cars, (c) => brandName(c.make)), [cars]);
-  const active = countActive(filters);
+  const cars = useMemo(() => data ?? [], [data]);
+  const results = useMemo(() => sortCarList(filterCars(cars, filters), sort), [cars, filters, sort]);
+  const active = countActiveFilters(filters);
 
   useEffect(() => setLimit(PAGE), [filters, sort]);
-
-  const pickBrand = (b: string) =>
-    setFilters((f) => ({ ...f, makes: f.makes.length === 1 && f.makes[0] === b ? [] : [b], models: [] }));
 
   const filterPanel = <CarFilters cars={cars} filters={filters} onChange={setFilters} />;
 
   return (
     <div className="min-h-screen bg-background">
       <SEOHead
-        title="Rabljeni Automobili Split - BMW, Mercedes, Porsche, Volvo, Jaguar | NaviMotion"
-        description="Premium rabljeni automobili Split - BMW, Mercedes-Benz, Porsche, Volvo i Jaguar. Provjerena vozila s jamstvom iz ponude NaviMotiona i partnera."
+        title="Rabljeni Automobili Split - Ponuda Vozila | NaviMotion"
+        description="Pregledajte aktualnu ponudu rabljenih automobila u NaviMotionu, Split i Kaštel Lukšić. Filtrirajte po marki, godištu, kilometraži i mjenjaču."
         canonical="https://navimotion.hr/automobili"
         jsonLd={{
           "@context": "https://schema.org",
           "@type": "ItemList",
-          name: "NaviMotion Premium Rabljeni Automobili",
+          name: "NaviMotion ponuda vozila",
           url: "https://navimotion.hr/automobili",
           numberOfItems: cars.length,
           itemListElement: cars.slice(0, 50).map((c, i) => ({
@@ -97,16 +98,11 @@ const Automobili = () => {
             position: i + 1,
             item: {
               "@type": "Car",
-              name: `${brandName(c.make)} ${c.title}`,
+              name: c.title,
+              brand: c.brand,
               modelDate: c.year ? String(c.year) : undefined,
+              image: c.image ?? undefined,
               mileageFromOdometer: c.mileage != null ? { "@type": "QuantitativeValue", value: c.mileage, unitCode: "KMT" } : undefined,
-              offers: {
-                "@type": "Offer",
-                price: c.price ?? undefined,
-                priceCurrency: "EUR",
-                availability: "https://schema.org/InStock",
-                seller: { "@type": "AutoDealer", name: "NaviMotion j.d.o.o." },
-              },
             },
           })),
         }}
@@ -114,22 +110,20 @@ const Automobili = () => {
       <Navigation />
 
       <main className="pt-20">
-        {/* Header band */}
         <section className="bg-muted/50 border-b border-border">
           <div className="container mx-auto px-4 py-8 md:py-10">
-            <nav className="text-sm text-muted-foreground mb-2" aria-label="Breadcrumb">
+            <nav className="text-sm text-muted-foreground mb-2" aria-label="Putanja">
               <Link to="/" className="hover:text-accent">Početna</Link> <span className="mx-1">›</span> Automobili
             </nav>
-            <h1 className="text-3xl md:text-4xl font-bold text-foreground">Premium rabljena vozila</h1>
+            <h1 className="text-3xl md:text-4xl font-bold text-foreground">Ponuda vozila</h1>
             <p className="text-muted-foreground mt-1">
-              {isLoading ? "Učitavanje ponude..." : `${cars.length.toLocaleString("hr-HR")} vozila u ponudi`} · naša ponuda i ponuda partnera
+              {isLoading ? "Učitavanje ponude..." : `${cars.length.toLocaleString("hr-HR")} vozila u ponudi`}
             </p>
           </div>
         </section>
 
         <div className="container mx-auto px-4 py-8 pb-20">
           <div className="grid lg:grid-cols-[280px_1fr] gap-8">
-            {/* Sidebar (desktop) */}
             <aside className="hidden lg:block">
               <div className="sticky top-24 bg-card border border-border rounded-lg p-4 max-h-[calc(100vh-7rem)] overflow-y-auto">
                 {filterPanel}
@@ -137,8 +131,7 @@ const Automobili = () => {
             </aside>
 
             <section>
-              {/* Toolbar */}
-              <div className="flex flex-wrap items-center gap-3 pb-4 border-b border-border">
+              <div className="flex flex-wrap items-center gap-3 pb-4 mb-6 border-b border-border">
                 <Sheet open={sheetOpen} onOpenChange={setSheetOpen}>
                   <SheetTrigger asChild>
                     <Button variant="outline" className="lg:hidden gap-2">
@@ -158,8 +151,8 @@ const Automobili = () => {
                 <p className="text-sm text-muted-foreground" aria-live="polite">
                   <span className="font-bold text-foreground">{results.length.toLocaleString("hr-HR")} vozila</span> pronađeno
                 </p>
-                <div className="ml-auto w-full sm:w-56">
-                  <Select value={sort} onValueChange={(v) => setSort(v as SortKey)}>
+                <div className="ml-auto w-full sm:w-60">
+                  <Select value={sort} onValueChange={(v) => setSort(v as CarSort)}>
                     <SelectTrigger aria-label="Sortiraj">
                       <SelectValue />
                     </SelectTrigger>
@@ -172,33 +165,14 @@ const Automobili = () => {
                 </div>
               </div>
 
-              {/* Brand quick picks */}
-              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2 py-4 border-b border-border mb-6">
-                {BRANDS.map((b) => {
-                  const on = filters.makes.length === 1 && filters.makes[0] === b;
-                  return (
-                    <button
-                      key={b}
-                      onClick={() => pickBrand(b)}
-                      className={`text-left px-3 py-2 rounded-md text-sm font-semibold transition-colors ${
-                        on ? "bg-accent text-accent-foreground" : "hover:bg-muted text-foreground"
-                      }`}
-                    >
-                      {b} <span className={`font-normal text-xs ${on ? "" : "text-muted-foreground"}`}>{brandCounts.get(b) ?? 0}</span>
-                    </button>
-                  );
-                })}
-              </div>
-
               {isLoading ? (
                 <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
                   {Array.from({ length: 6 }).map((_, i) => (
                     <Card key={i} className="overflow-hidden">
-                      <Skeleton className="h-52 w-full rounded-none" />
+                      <Skeleton className="aspect-[4/3] w-full rounded-none" />
                       <CardContent className="p-4 space-y-3">
                         <Skeleton className="h-5 w-3/4" />
-                        <Skeleton className="h-4 w-1/2" />
-                        <Skeleton className="h-6 w-1/3" />
+                        <Skeleton className="h-10 w-full" />
                       </CardContent>
                     </Card>
                   ))}
@@ -209,22 +183,20 @@ const Automobili = () => {
                     {isError
                       ? "Ponudu trenutno nije moguće učitati"
                       : cars.length === 0
-                        ? "Ponuda se upravo ažurira"
+                        ? "Trenutno nema vozila u ponudi"
                         : "Nema vozila za odabrane filtre"}
                   </h2>
                   <p className="text-muted-foreground mb-6">
                     {cars.length > 0
                       ? "Promijenite filtre ili nas nazovite – pronaći ćemo vozilo po vašoj želji."
-                      : "Nova vozila uskoro stižu na stranicu. Nazovite nas za trenutnu ponudu."}
+                      : "Nova vozila uskoro stižu. Nazovite nas za aktualnu ponudu."}
                   </p>
                   <div className="flex flex-wrap justify-center gap-3">
                     {cars.length > 0 && active > 0 && (
-                      <Button variant="outline" onClick={() => setFilters(EMPTY_FILTERS)}>Očisti filtre</Button>
+                      <Button variant="outline" onClick={() => setFilters(EMPTY_CAR_FILTERS)}>Očisti filtre</Button>
                     )}
                     <Button asChild className="bg-accent text-accent-foreground hover:bg-accent/90 gap-2">
-                      <a href={`tel:${PHONE}`}>
-                        <Phone className="h-4 w-4" /> {PHONE_LABEL}
-                      </a>
+                      <a href={`tel:${PHONE}`}><Phone className="h-4 w-4" /> {PHONE_LABEL}</a>
                     </Button>
                   </div>
                 </div>
@@ -234,36 +206,26 @@ const Automobili = () => {
                     {results.slice(0, limit).map((car) => (
                       <Card
                         key={car.id}
-                        className="overflow-hidden hover:shadow-[var(--shadow-premium)] transition-all duration-300 group bg-card flex flex-col cursor-pointer"
+                        role="button"
+                        tabIndex={0}
                         onClick={() => setSelected(car)}
+                        onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && setSelected(car)}
+                        className="overflow-hidden group bg-card flex flex-col cursor-pointer transition-all duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-premium)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                       >
                         <div className="relative overflow-hidden">
-                          <img
-                            src={car.images[0]}
-                            alt={`${brandName(car.make)} ${car.title}`}
-                            loading="lazy"
-                            className="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-500"
-                          />
-                          <Badge className="absolute bottom-3 right-3 bg-primary/90 text-primary-foreground gap-1">
-                            <Camera className="h-3 w-3" /> {car.images.length}
-                          </Badge>
+                          <CarImage car={car} className="w-full aspect-[4/3] object-cover transition-transform duration-500 group-hover:scale-105" />
+                          <Badge className="absolute top-3 left-3 bg-primary/90 text-primary-foreground">{car.brand}</Badge>
                         </div>
-                        <CardContent className="p-4 flex-1 flex flex-col">
-                          <h3 className="font-bold text-foreground line-clamp-1" title={`${brandName(car.make)} ${car.title}`}>
-                            {brandName(car.make)} {car.title}
-                          </h3>
-                          <p className="text-sm text-muted-foreground mt-0.5">
-                            {car.year ?? "-"} · {fuelLabel(car)} · {gearLabel(car.gearbox)}
-                          </p>
-                          <p className="text-2xl font-bold text-accent my-3">{fmtPrice(car.price)}</p>
-                          <div className="mt-auto pt-3 border-t border-border grid grid-cols-2 gap-y-1.5 text-sm text-muted-foreground">
-                            <span className="flex items-center gap-1.5"><Calendar className="h-3.5 w-3.5" /> {car.year ?? "-"}</span>
-                            <span className="flex items-center gap-1.5"><Gauge className="h-3.5 w-3.5" /> {fmtKm(car.mileage)}</span>
-                            {fmtPower(car.powerKw) && (
-                              <span className="flex items-center gap-1.5"><Zap className="h-3.5 w-3.5" /> {fmtPower(car.powerKw)}</span>
-                            )}
-                            <span className="flex items-center gap-1.5"><Fuel className="h-3.5 w-3.5" /> {fuelLabel(car)}</span>
+                        <CardContent className="p-4 flex-1 flex flex-col gap-4">
+                          <h3 className="font-bold text-lg text-foreground line-clamp-2" title={car.title}>{car.title}</h3>
+                          <div className="mt-auto pt-4 border-t border-border grid grid-cols-3 gap-2">
+                            <Spec icon={Calendar} label="Godište" value={fmtYear(car.year)} />
+                            <Spec icon={Gauge} label="Kilometraža" value={fmtKm(car.mileage)} />
+                            <Spec icon={Cog} label="Mjenjač" value={car.gearbox} />
                           </div>
+                          <Button variant="outline" className="w-full group-hover:border-accent group-hover:text-accent">
+                            Pogledaj detalje
+                          </Button>
                         </CardContent>
                       </Card>
                     ))}
@@ -279,12 +241,7 @@ const Automobili = () => {
               )}
 
               <div className="flex flex-wrap items-center justify-center gap-4 mt-12">
-                <Button
-                  variant="outline"
-                  size="lg"
-                  className="gap-2"
-                  onClick={() => window.open("https://www.facebook.com/profile.php?id=61581104423446&locale=hr_HR", "_blank")}
-                >
+                <Button variant="outline" size="lg" className="gap-2" onClick={() => window.open("https://www.facebook.com/profile.php?id=61581104423446&locale=hr_HR", "_blank")}>
                   <Facebook className="h-5 w-5" /> Facebook
                 </Button>
                 <Button variant="outline" size="lg" onClick={() => window.open("https://www.njuskalo.hr/trgovina/st-karlo", "_blank")}>
@@ -299,46 +256,19 @@ const Automobili = () => {
         </div>
 
         <Dialog open={selected !== null} onOpenChange={(o) => !o && setSelected(null)}>
-          <DialogContent className="max-w-4xl max-h-[90vh] overflow-y-auto">
+          <DialogContent className="max-w-3xl max-h-[90vh] overflow-y-auto">
             {selected && (
-              <div className="space-y-4">
-                <div>
-                  <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-2">
-                    {brandName(selected.make)} {selected.title}
-                  </h2>
-                  <p className="text-2xl font-bold text-accent mb-4">{fmtPrice(selected.price)}</p>
-                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm text-muted-foreground">
-                    <div className="flex items-center gap-2"><Calendar className="h-4 w-4" /> {selected.year ?? "-"}</div>
-                    <div className="flex items-center gap-2"><Gauge className="h-4 w-4" /> {fmtKm(selected.mileage)}</div>
-                    <div className="flex items-center gap-2"><Fuel className="h-4 w-4" /> {fuelLabel(selected)}</div>
-                    <div className="flex items-center gap-2"><Cog className="h-4 w-4" /> {gearLabel(selected.gearbox)}</div>
-                    {fmtPower(selected.powerKw) && (
-                      <div className="flex items-center gap-2"><Zap className="h-4 w-4" /> {fmtPower(selected.powerKw)}</div>
-                    )}
-                  </div>
+              <div className="space-y-5">
+                <DialogTitle className="text-2xl md:text-3xl font-bold text-foreground pr-6">{selected.title}</DialogTitle>
+                <CarImage car={selected} className="w-full aspect-[16/10] object-cover rounded-lg" />
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 bg-muted/50 rounded-lg p-4">
+                  <Spec icon={Calendar} label="Godište" value={fmtYear(selected.year)} />
+                  <Spec icon={Gauge} label="Kilometraža" value={fmtKm(selected.mileage)} />
+                  <Spec icon={Cog} label="Mjenjač" value={selected.gearbox} />
+                  <Spec icon={Hash} label="Šifra oglasa" value={selected.id.startsWith("car-") ? "-" : selected.id} />
                 </div>
-                <Carousel className="w-full">
-                  <CarouselContent>
-                    {selected.images.map((img, idx) => (
-                      <CarouselItem key={idx}>
-                        <img
-                          src={img}
-                          alt={`${brandName(selected.make)} ${selected.title} - slika ${idx + 1}`}
-                          className="w-full h-[260px] sm:h-[400px] object-cover rounded-lg"
-                        />
-                      </CarouselItem>
-                    ))}
-                  </CarouselContent>
-                  <CarouselPrevious className="left-2" />
-                  <CarouselNext className="right-2" />
-                </Carousel>
-                {selected.description && (
-                  <p className="text-sm text-muted-foreground whitespace-pre-line">{selected.description}</p>
-                )}
                 <Button asChild className="w-full bg-accent text-accent-foreground hover:bg-accent/90 gap-2">
-                  <a href={`tel:${PHONE}`}>
-                    <Phone className="h-4 w-4" /> Kontaktirajte nas {PHONE_LABEL}
-                  </a>
+                  <a href={`tel:${PHONE}`}><Phone className="h-4 w-4" /> Nazovite nas {PHONE_LABEL}</a>
                 </Button>
               </div>
             )}
