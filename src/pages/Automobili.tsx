@@ -218,11 +218,19 @@ const Automobili = () => {
                         </div>
                         <CardContent className="p-4 flex-1 flex flex-col gap-4">
                           <h3 className="font-bold text-lg text-foreground line-clamp-2" title={car.title}>{car.title}</h3>
-                          <div className="mt-auto pt-4 border-t border-border grid grid-cols-3 gap-2">
-                            <Spec icon={Calendar} label="Godište" value={fmtYear(car.year)} />
-                            <Spec icon={Gauge} label="Kilometraža" value={fmtKm(car.mileage)} />
-                            <Spec icon={Cog} label="Mjenjač" value={car.gearbox} />
-                          </div>
+                          <dl className="mt-auto pt-3 border-t border-border space-y-2 text-sm">
+                            {[
+                              { icon: Calendar, label: "Godište", value: fmtYear(car.year) },
+                              { icon: Gauge, label: "Kilometraža", value: fmtKm(car.mileage) },
+                              { icon: Cog, label: "Mjenjač", value: car.gearbox },
+                            ].map(({ icon: Icon, label, value }) => (
+                              <div key={label} className="flex items-center gap-2">
+                                <Icon className="h-4 w-4 text-accent shrink-0" />
+                                <dt className="text-muted-foreground">{label}</dt>
+                                <dd className="ml-auto font-semibold text-foreground text-right">{value}</dd>
+                              </div>
+                            ))}
+                          </dl>
                           <Button variant="outline" className="w-full group-hover:border-accent group-hover:text-accent">
                             Pogledaj detalje
                           </Button>
