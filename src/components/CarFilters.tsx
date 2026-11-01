@@ -5,48 +5,21 @@ import { Button } from "@/components/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Search, X } from "lucide-react";
-import {
-  BRANDS,
-  EMPTY_FILTERS,
-  type Filters,
-  type Listing,
-  applyFilters,
-  brandName,
-  countActive,
-  countBy,
-  fuelLabel,
-  gearLabel,
-} from "@/lib/carSearch";
+import { EMPTY_CAR_FILTERS, type Car, type CarFilters as Filters, countActiveFilters, filterCars, tally } from "@/lib/cars";
 
 const THIS_YEAR = new Date().getFullYear();
-const YEARS = Array.from({ length: THIS_YEAR - 1999 }, (_, i) => String(THIS_YEAR - i));
-const KM = ["10000", "25000", "50000", "75000", "100000", "150000", "200000"];
+const YEARS = Array.from({ length: THIS_YEAR - 1989 }, (_, i) => String(THIS_YEAR - i));
+const KM = ["10000", "25000", "50000", "75000", "100000", "150000", "200000", "250000"];
 const ALL = "all";
 
-type Props = {
-  cars: Listing[];
-  filters: Filters;
-  onChange: (f: Filters) => void;
-};
+type Props = { cars: Car[]; filters: Filters; onChange: (f: Filters) => void };
 
 const toggle = (arr: string[], v: string) => (arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v]);
 
-function CheckRow({
-  label,
-  count,
-  checked,
-  onToggle,
-}: {
-  label: string;
-  count: number;
-  checked: boolean;
-  onToggle: () => void;
-}) {
+function CheckRow({ label, count, checked, onToggle }: { label: string; count: number; checked: boolean; onToggle: () => void }) {
   const disabled = count === 0 && !checked;
   return (
-    <label
-      className={`flex items-center gap-3 py-1.5 text-sm cursor-pointer ${disabled ? "opacity-40 cursor-not-allowed" : ""}`}
-    >
+    <label className={`flex items-center gap-3 py-1.5 text-sm cursor-pointer ${disabled ? "opacity-40 cursor-not-allowed" : ""}`}>
       <Checkbox checked={checked} onCheckedChange={onToggle} disabled={disabled} />
       <span className="flex-1 text-foreground">{label}</span>
       <span className="text-xs text-muted-foreground tabular-nums">{count}</span>
@@ -57,34 +30,18 @@ function CheckRow({
 const CarFilters = ({ cars, filters: f, onChange }: Props) => {
   const set = (patch: Partial<Filters>) => onChange({ ...f, ...patch });
 
-  const makeCounts = useMemo(() => countBy(applyFilters(cars, f, "makes"), (c) => brandName(c.make)), [cars, f]);
-  const modelCounts = useMemo(
-    () => countBy<string>(applyFilters(cars, f, "models"), (c) => `${brandName(c.make)}|${c.model}`),
-    [cars, f],
-  );
-  const fuelCounts = useMemo(() => countBy(applyFilters(cars, f, "fuels"), (c) => fuelLabel(c)), [cars, f]);
-  const gearCounts = useMemo(() => countBy(applyFilters(cars, f, "gearboxes"), (c) => gearLabel(c.gearbox)), [cars, f]);
-
-  const models = useMemo(() => {
-    const all = new Set<string>();
-    cars.forEach((c) => {
-      const m = brandName(c.make);
-      if (f.makes.includes(m) && c.model) all.add(`${m}|${c.model}`);
-    });
-    return [...all].sort();
-  }, [cars, f.makes]);
-
-  const fuels = useMemo(() => [...new Set(cars.map((c) => fuelLabel(c)))].filter((x) => x !== "-").sort(), [cars]);
-  const gears = useMemo(() => [...new Set(cars.map((c) => gearLabel(c.gearbox)))].filter((x) => x !== "-").sort(), [cars]);
-
-  const active = countActive(f);
+  const allBrands = useMemo(() => tally(cars, (c) => c.brand).map(([b]) => b), [cars]);
+  const allGears = useMemo(() => tally(cars, (c) => c.gearbox).map(([g]) => g), [cars]);
+  const brandCounts = useMemo(() => new Map(tally(filterCars(cars, f, "brands"), (c) => c.brand)), [cars, f]);
+  const gearCounts = useMemo(() => new Map(tally(filterCars(cars, f, "gearboxes"), (c) => c.gearbox)), [cars, f]);
+  const active = countActiveFilters(f);
 
   return (
     <div className="space-y-2">
       <div className="flex items-center justify-between">
         <h2 className="font-bold text-foreground">Filtriraj ponudu</h2>
         {active > 0 && (
-          <Button variant="ghost" size="sm" className="h-8 gap-1 text-accent" onClick={() => onChange(EMPTY_FILTERS)}>
+          <Button variant="ghost" size="sm" className="h-8 gap-1 text-accent" onClick={() => onChange(EMPTY_CAR_FILTERS)}>
             <X className="h-3.5 w-3.5" /> Očisti ({active})
           </Button>
         )}
@@ -95,78 +52,41 @@ const CarFilters = ({ cars, filters: f, onChange }: Props) => {
         <Input
           value={f.q}
           onChange={(e) => set({ q: e.target.value })}
-          placeholder="Traži model, npr. X5, GLC..."
+          placeholder="Traži marku ili model..."
           className="pl-9"
           aria-label="Pretraži vozila"
         />
       </div>
 
-      <Accordion type="multiple" defaultValue={["marka", "model", "cijena", "godina", "km", "gorivo", "mjenjac", "snaga"]}>
+      <Accordion type="multiple" defaultValue={["marka", "godiste", "km", "mjenjac"]}>
         <AccordionItem value="marka">
           <AccordionTrigger className="text-sm font-semibold">Marka</AccordionTrigger>
           <AccordionContent>
-            {BRANDS.map((b) => (
-              <CheckRow
-                key={b}
-                label={b}
-                count={makeCounts.get(b) ?? 0}
-                checked={f.makes.includes(b)}
-                onToggle={() => {
-                  const makes = toggle(f.makes, b);
-                  set({ makes, models: f.models.filter((m) => makes.includes(m.split("|")[0])) });
-                }}
-              />
-            ))}
-          </AccordionContent>
-        </AccordionItem>
-
-        <AccordionItem value="model">
-          <AccordionTrigger className="text-sm font-semibold">Model</AccordionTrigger>
-          <AccordionContent>
-            {models.length === 0 ? (
-              <p className="text-sm text-muted-foreground">Najprije odaberite marku vozila.</p>
+            {allBrands.length === 0 ? (
+              <p className="text-sm text-muted-foreground">Nema podataka.</p>
             ) : (
               <div className="max-h-64 overflow-y-auto pr-1">
-                {models.map((m) => {
-                  const [make, model] = m.split("|");
-                  return (
-                    <CheckRow
-                      key={m}
-                      label={f.makes.length > 1 ? `${make} ${model}` : model}
-                      count={modelCounts.get(m) ?? 0}
-                      checked={f.models.includes(m)}
-                      onToggle={() => set({ models: toggle(f.models, m) })}
-                    />
-                  );
-                })}
+                {allBrands.map((b) => (
+                  <CheckRow key={b} label={b} count={brandCounts.get(b) ?? 0} checked={f.brands.includes(b)} onToggle={() => set({ brands: toggle(f.brands, b) })} />
+                ))}
               </div>
             )}
           </AccordionContent>
         </AccordionItem>
 
-        <AccordionItem value="cijena">
-          <AccordionTrigger className="text-sm font-semibold">Cijena (€)</AccordionTrigger>
-          <AccordionContent>
-            <div className="grid grid-cols-2 gap-2 p-1">
-              <Input inputMode="numeric" placeholder="Od" value={f.priceMin} onChange={(e) => set({ priceMin: e.target.value })} aria-label="Cijena od" />
-              <Input inputMode="numeric" placeholder="Do" value={f.priceMax} onChange={(e) => set({ priceMax: e.target.value })} aria-label="Cijena do" />
-            </div>
-          </AccordionContent>
-        </AccordionItem>
-
-        <AccordionItem value="godina">
-          <AccordionTrigger className="text-sm font-semibold">Prva registracija</AccordionTrigger>
+        <AccordionItem value="godiste">
+          <AccordionTrigger className="text-sm font-semibold">Godište</AccordionTrigger>
           <AccordionContent>
             <div className="grid grid-cols-2 gap-2 p-1">
               {(["yearFrom", "yearTo"] as const).map((k) => (
                 <Select key={k} value={f[k] || ALL} onValueChange={(v) => set({ [k]: v === ALL ? "" : v })}>
-                  <SelectTrigger aria-label={k === "yearFrom" ? "Godina od" : "Godina do"}>
+                  <SelectTrigger aria-label={k === "yearFrom" ? "Godište od" : "Godište do"}>
                     <SelectValue />
                   </SelectTrigger>
                   <SelectContent>
                     <SelectItem value={ALL}>{k === "yearFrom" ? "Od godine" : "Do godine"}</SelectItem>
                     {YEARS.map((y) => (
-                      <SelectItem key={y} value={y}>{y}</SelectItem>
+                      <SelectItem key={y} value={y}>{y}.</SelectItem>
                     ))}
                   </SelectContent>
                 </Select>
@@ -194,38 +114,16 @@ const CarFilters = ({ cars, filters: f, onChange }: Props) => {
           </AccordionContent>
         </AccordionItem>
 
-        <AccordionItem value="gorivo">
-          <AccordionTrigger className="text-sm font-semibold">Gorivo</AccordionTrigger>
-          <AccordionContent>
-            {fuels.length === 0 ? (
-              <p className="text-sm text-muted-foreground">Nema podataka.</p>
-            ) : (
-              fuels.map((x) => (
-                <CheckRow key={x} label={x} count={fuelCounts.get(x) ?? 0} checked={f.fuels.includes(x)} onToggle={() => set({ fuels: toggle(f.fuels, x) })} />
-              ))
-            )}
-          </AccordionContent>
-        </AccordionItem>
-
-        <AccordionItem value="mjenjac">
+        <AccordionItem value="mjenjac" className="border-b-0">
           <AccordionTrigger className="text-sm font-semibold">Mjenjač</AccordionTrigger>
           <AccordionContent>
-            {gears.length === 0 ? (
+            {allGears.length === 0 ? (
               <p className="text-sm text-muted-foreground">Nema podataka.</p>
             ) : (
-              gears.map((x) => (
-                <CheckRow key={x} label={x} count={gearCounts.get(x) ?? 0} checked={f.gearboxes.includes(x)} onToggle={() => set({ gearboxes: toggle(f.gearboxes, x) })} />
+              allGears.map((g) => (
+                <CheckRow key={g} label={g} count={gearCounts.get(g) ?? 0} checked={f.gearboxes.includes(g)} onToggle={() => set({ gearboxes: toggle(f.gearboxes, g) })} />
               ))
             )}
-          </AccordionContent>
-        </AccordionItem>
-
-        <AccordionItem value="snaga" className="border-b-0">
-          <AccordionTrigger className="text-sm font-semibold">Snaga (KS)</AccordionTrigger>
-          <AccordionContent>
-            <div className="p-1">
-              <Input inputMode="numeric" placeholder="Najmanje KS, npr. 200" value={f.powerMin} onChange={(e) => set({ powerMin: e.target.value })} aria-label="Snaga od" />
-            </div>
           </AccordionContent>
         </AccordionItem>
       </Accordion>
