@@ -6,7 +6,9 @@ export type CarRow = {
   year: string | null;
   mileage: string | null;
   image_url: string | null;
-  gearbox: string | null;
+  gearbox?: string | null;
+  transmition?: string | null;
+  transmission?: string | null;
 };
 
 export type Car = {
@@ -84,12 +86,12 @@ export const mapRow = (r: CarRow, i: number): Car => {
     year: toYear(r.year),
     mileage: toInt(r.mileage),
     image: r.image_url?.trim() || null,
-    gearbox: gearboxLabel(r.gearbox),
+    gearbox: gearboxLabel(r.gearbox ?? r.transmition ?? r.transmission ?? null),
   };
 };
 
 export async function fetchCars(): Promise<Car[]> {
-  const { data, error } = await carsDb.from("cars").select("ad_id, brand_model, year, mileage, image_url, gearbox");
+  const { data, error } = await carsDb.from("cars").select("*");
   if (error) throw error;
   return (data as CarRow[]).map(mapRow);
 }
