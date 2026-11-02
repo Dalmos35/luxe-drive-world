@@ -215,6 +215,9 @@ const Automobili = () => {
                         <div className="relative overflow-hidden">
                           <CarImage car={car} className="w-full aspect-[4/3] object-cover transition-transform duration-500 group-hover:scale-105" />
                           <Badge className="absolute top-3 left-3 bg-primary/90 text-primary-foreground">{car.brand}</Badge>
+                          {car.vehicleType && (
+                            <Badge className="absolute top-3 right-3 bg-accent text-accent-foreground">{car.vehicleType}</Badge>
+                          )}
                         </div>
                         <CardContent className="p-4 flex-1 flex flex-col gap-4">
                           <h3 className="font-bold text-lg text-foreground line-clamp-2" title={car.title}>{car.title}</h3>
@@ -268,6 +271,7 @@ const Automobili = () => {
             {selected && (
               <div className="space-y-5">
                 <DialogTitle className="text-2xl md:text-3xl font-bold text-foreground pr-6">{selected.title}</DialogTitle>
+                {selected.vehicleType && <Badge className="bg-accent text-accent-foreground">{selected.vehicleType}</Badge>}
                 <CarImage car={selected} className="w-full aspect-[16/10] object-cover rounded-lg" />
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 bg-muted/50 rounded-lg p-4">
                   <Spec icon={Calendar} label="Godište" value={fmtYear(selected.year)} />
