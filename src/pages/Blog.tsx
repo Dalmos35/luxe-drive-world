@@ -46,7 +46,7 @@ Odabir premium limuzine ili prostranog SUV-a osigurava da svako putovanje prođe
 ## Zaključak
 
 Za više informacija o vozilima i uvjetima [kontaktirajte nas](/#contact).`,
-    date: "2026-11-03",
+    date: "2026-11-02",
     readTime: "2 min",
     category: "Najam",
     image: "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=800&q=80",
@@ -68,7 +68,7 @@ Dugoročni najam vozila namjenskih za taksi prijevoz rješava taj problem fiksni
 ## Zaključak
 
 Razmišljate o vozilu za rad na platformama? [Kontaktirajte nas](/#contact) ili pogledajte [ponudu vozila](/automobili).`,
-    date: "2026-11-03",
+    date: "2026-11-02",
     readTime: "2 min",
     category: "Poslovni korisnici",
     image: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&q=80",
@@ -90,7 +90,7 @@ Uz to, vozači moraju osigurati savršenu čistoću i ugodnu, tihu atmosferu. Zb
 ## Zaključak
 
 Tražite limuzinu za premium transfere? Pogledajte [ponudu vozila](/automobili) ili nas [kontaktirajte](/#contact).`,
-    date: "2026-11-03",
+    date: "2026-11-02",
     readTime: "2 min",
     category: "Poslovni korisnici",
     image: "https://images.unsplash.com/photo-1485291571150-772bcfc10da5?w=800&q=80",
@@ -112,7 +112,7 @@ Tvrtke koje nude vozila za ridesharing platforme imaju vlastite servisne mreže 
 ## Zaključak
 
 Za suradnju i vozila za vaš vozni park [kontaktirajte nas](/#contact).`,
-    date: "2026-11-03",
+    date: "2026-11-02",
     readTime: "2 min",
     category: "Poslovni korisnici",
     image: "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=800&q=80",
@@ -134,7 +134,7 @@ Uvijek provjerite što točno pokriva osnovno osiguranje i koliki je iznos fran�
 ## Zaključak
 
 Pogledajte našu ponudu [najma vozila](/najam) ili nas [kontaktirajte](/#contact).`,
-    date: "2026-11-03",
+    date: "2026-11-02",
     readTime: "2 min",
     category: "Najam",
     image: "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?w=800&q=80",
