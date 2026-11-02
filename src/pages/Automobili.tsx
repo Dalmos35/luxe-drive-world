@@ -241,7 +241,19 @@ const Automobili = () => {
                         className="overflow-hidden group bg-card flex flex-col cursor-pointer transition-all duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-premium)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                       >
                         <div className="relative overflow-hidden">
-                          <CarImage car={car} hoverZoom className="w-full aspect-[4/3]" />
+                          <div className="relative w-full aspect-[4/3] bg-white rounded-t-xl overflow-hidden flex items-center justify-center p-2 border-b border-gray-100">
+                            {/* Main Car Image with blend mode to drop its background */}
+                            <img
+                              src={car.image ?? undefined}
+                              alt={car.title}
+                              className="w-full h-full object-contain mix-blend-multiply"
+                              loading="lazy"
+                            />
+                            {/* NaviMotion Logo / Watermark Placeholder */}
+                            <div className="absolute bottom-3 right-3 bg-black text-white text-xs font-bold px-3 py-1.5 rounded shadow-lg tracking-wider">
+                              NaviMotion
+                            </div>
+                          </div>
                           <Badge className="absolute top-3 left-3 bg-primary/90 text-primary-foreground">{car.brand}</Badge>
                           {car.vehicleType && (
                             <Badge className="absolute top-3 right-3 bg-accent text-accent-foreground">{car.vehicleType}</Badge>
