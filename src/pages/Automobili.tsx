@@ -249,6 +249,10 @@ const Automobili = () => {
                               className="w-full h-full object-contain mix-blend-multiply [clip-path:inset(24%_0_12%_0)] -translate-y-[6%] scale-110"
                               loading="lazy"
                             />
+                            {/* Sequential Number Badge */}
+                            <div className="absolute top-3 left-3 bg-black/80 backdrop-blur-sm text-white text-sm font-bold w-8 h-8 flex items-center justify-center rounded-full z-10 border border-white/20 shadow-md">
+                              {index + 1}
+                            </div>
                             {/* NaviMotion Logo / Watermark Placeholder */}
                             <div className="absolute bottom-3 right-3 bg-black text-white text-xs font-bold px-3 py-1.5 rounded shadow-lg tracking-wider">
                               NaviMotion
