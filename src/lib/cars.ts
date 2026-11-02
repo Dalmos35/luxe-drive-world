@@ -96,7 +96,7 @@ export const mapRow = (r: CarRow, i: number): Car => {
     year: toYear(r.year, r.mileage),
     mileage: toKm(r.mileage),
     image: r.image_url?.trim() || null,
-    vehicleType: r.vehicle_type?.trim() || null,
+    vehicleType: /^(nepoznato|n\/a|unknown|-)?$/i.test(r.vehicle_type?.trim() ?? "") ? null : r.vehicle_type!.trim(),
   };
 };
 
