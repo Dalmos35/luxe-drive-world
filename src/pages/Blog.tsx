@@ -30,6 +30,116 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+    id: "luksuzni-rent-a-car-dalmacija",
+    title: "Zašto je luksuzni rent-a-car savršen izbor za istraživanje Dalmacije",
+    seoTitle: "Luksuzni rent-a-car za istraživanje Dalmacije | NaviMotion",
+    metaDescription: "Zašto odabrati premium vozilo za putovanje Dalmacijom i obalom oko Splita: udobnost, sigurnost i savršeno održavana vozila.",
+    excerpt: "Vožnja jadranskom obalom i istraživanje skrivenih dragulja oko Splita zahtijevaju vozilo koje nudi više od pukog prijevoza od točke A do točke B. Luksuzni rent-a-car segment doživljava procvat jer gosti sve više traže premium iskustvo, potpunu udobnost i maksimalnu sigurnost.",
+    content: `## Više od prijevoza
+
+Vožnja jadranskom obalom i istraživanje skrivenih dragulja oko Splita zahtijevaju vozilo koje nudi više od pukog prijevoza od točke A do točke B. Luksuzni rent-a-car segment doživljava procvat jer gosti sve više traže premium iskustvo, potpunu udobnost i maksimalnu sigurnost.
+
+## Premium iskustvo na cesti
+
+Odabir premium limuzine ili prostranog SUV-a osigurava da svako putovanje prođe u besprijekornoj tišini i uz vrhunsku klimatizaciju. Umjesto stresa oko neprovjerenih vozila, premium najam garantira savršeno održavana vozila s vrhunskim paketima opreme, čime sam put postaje jednako važan i ugodan kao i sama destinacija.
+
+## Zaključak
+
+Za više informacija o vozilima i uvjetima [kontaktirajte nas](/#contact).`,
+    date: "2026-11-03",
+    readTime: "2 min",
+    category: "Najam",
+    image: "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=800&q=80",
+  },
+  {
+    id: "vlastiti-auto-ili-najam-uber-bolt",
+    title: "Isplati li se više voziti vlastiti auto ili unajmiti vozilo za platforme poput Ubera i Bolta?",
+    seoTitle: "Vlastiti auto ili najam za Uber i Bolt? | NaviMotion",
+    metaDescription: "Isplati li se voziti Uber ili Bolt vlastitim autom ili unajmiti vozilo? Usporedba troškova, amortizacije i servisa za vozače.",
+    excerpt: "Početnici u svijetu ridesharinga često kreću s vlastitim vozilima, no ubrzo shvaćaju da skriveni troškovi drastično smanjuju profit. Svakodnevna gradska vožnja, gužve i stotine putnika tjedno ubrzano troše komponente automobila, a pad vrijednosti vlastitog vozila postaje ogroman teret.",
+    content: `## Skriveni troškovi vlastitog vozila
+
+Početnici u svijetu ridesharinga često kreću s vlastitim vozilima, no ubrzo shvaćaju da skriveni troškovi drastično smanjuju profit. Svakodnevna gradska vožnja, gužve i stotine putnika tjedno ubrzano troše komponente automobila, a pad vrijednosti vlastitog vozila postaje ogroman teret.
+
+## Fiksni trošak umjesto iznenađenja
+
+Dugoročni najam vozila namjenskih za taksi prijevoz rješava taj problem fiksnim tjednim ili mjesečnim troškom. U cijenu najma obično su uključeni svi servisi, skupa osiguranja, pa čak i zamjensko vozilo u slučaju kvara. Na taj način vozač točno zna koliki mu je trošak poslovanja i štiti svoju privatnu imovinu.
+
+## Zaključak
+
+Razmišljate o vozilu za rad na platformama? [Kontaktirajte nas](/#contact) ili pogledajte [ponudu vozila](/automobili).`,
+    date: "2026-11-03",
+    readTime: "2 min",
+    category: "Poslovni korisnici",
+    image: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&q=80",
+  },
+  {
+    id: "standardi-uber-black-vozilo",
+    title: "Standardi za Uber Black: Što čini savršeno vozilo za premium transfere",
+    seoTitle: "Uber Black standardi: savršeno vozilo za premium transfere | NaviMotion",
+    metaDescription: "Koje kriterije mora zadovoljiti vozilo za Uber Black i premium transfere – boja, interijer, prostor i zašto su hibridne limuzine favoriti.",
+    excerpt: "Klijentela koja naručuje premium usluge poput Uber Blacka očekuje besprijekornu razinu usluge i komfora. Vozila u ovoj kategoriji moraju zadovoljiti stroge kriterije, koji najčešće uključuju elegantnu crnu boju, zatamnjena stakla, prostranu unutrašnjost i sjedala presvučena vrhunskom kožom.",
+    content: `## Što očekuju klijenti
+
+Klijentela koja naručuje premium usluge poput Uber Blacka očekuje besprijekornu razinu usluge i komfora. Vozila u ovoj kategoriji moraju zadovoljiti stroge kriterije, koji najčešće uključuju elegantnu crnu boju, zatamnjena stakla, prostranu unutrašnjost i sjedala presvučena vrhunskom kožom.
+
+## Zašto hibridne limuzine
+
+Uz to, vozači moraju osigurati savršenu čistoću i ugodnu, tihu atmosferu. Zbog toga su luksuzne hibridne limuzine apsolutni favoriti u ovom segmentu. Bešumno kretanje na električni pogon, obilje prostora za noge i napredni ovjes stvaraju okruženje u kojem se putnici mogu potpuno opustiti.
+
+## Zaključak
+
+Tražite limuzinu za premium transfere? Pogledajte [ponudu vozila](/automobili) ili nas [kontaktirajte](/#contact).`,
+    date: "2026-11-03",
+    readTime: "2 min",
+    category: "Poslovni korisnici",
+    image: "https://images.unsplash.com/photo-1485291571150-772bcfc10da5?w=800&q=80",
+  },
+  {
+    id: "fleet-management-profesionalni-vozaci",
+    title: "Prednosti specijaliziranog fleet managementa za profesionalne vozače",
+    seoTitle: "Fleet management za profesionalne vozače | NaviMotion",
+    metaDescription: "Prednosti specijaliziranog upravljanja voznim parkom za taksi i ridesharing vozače: servisi, gume, štete i manje izgubljenih dana.",
+    excerpt: "Upravljanje voznim parkom postalo je okosnica modernog taksi poslovanja. Umjesto da vozač sam brine o terminima tehničkog pregleda, zamjeni guma, nabavi dijelova i rješavanju šteta, sve te logističke noćne more preuzima specijalizirana tvrtka.",
+    content: `## Okosnica taksi poslovanja
+
+Upravljanje voznim parkom postalo je okosnica modernog taksi poslovanja. Umjesto da vozač sam brine o terminima tehničkog pregleda, zamjeni guma, nabavi dijelova i rješavanju šteta, sve te logističke noćne more preuzima specijalizirana tvrtka.
+
+## Vozač se bavi vožnjom, ne logistikom
+
+Tvrtke koje nude vozila za ridesharing platforme imaju vlastite servisne mreže i podršku koja vozačima omogućuje da budu na cesti i zarađuju, umjesto da gube dane po radionicama. Takav model poslovanja eliminira stres neočekivanih kvarova i omogućuje vozačima da se potpuno fokusiraju na pružanje vrhunske usluge klijentima.
+
+## Zaključak
+
+Za suradnju i vozila za vaš vozni park [kontaktirajte nas](/#contact).`,
+    date: "2026-11-03",
+    readTime: "2 min",
+    category: "Poslovni korisnici",
+    image: "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=800&q=80",
+  },
+  {
+    id: "ljetna-sezona-split-najam-automobila",
+    title: "Ljetna sezona u Splitu: Kako izbjeći zamke pri najmu automobila",
+    seoTitle: "Najam automobila u Splitu ljeti: kako izbjeći zamke | NaviMotion",
+    metaDescription: "Kako izbjeći prenapuhane cijene i skrivene troškove pri najmu automobila u Splitu tijekom ljetne sezone: osiguranje, franšiza i uvjeti.",
+    excerpt: "Tijekom ljetnih mjeseci, potražnja za rent-a-car uslugama leti u nebo, što često dovodi do prenapuhanih cijena i sumnjivih ponuda na tržištu. Kako biste izbjegli skrivene troškove, ključno je birati provjerene lokalne tvrtke koje nude transparentne uvjete najma bez sitnih slova ugovora.",
+    content: `## Ljetna potražnja i cijene
+
+Tijekom ljetnih mjeseci, potražnja za rent-a-car uslugama leti u nebo, što često dovodi do prenapuhanih cijena i sumnjivih ponuda na tržištu. Kako biste izbjegli skrivene troškove, ključno je birati provjerene lokalne tvrtke koje nude transparentne uvjete najma bez sitnih slova ugovora.
+
+## Na što obratiti pažnju
+
+Uvijek provjerite što točno pokriva osnovno osiguranje i koliki je iznos franšize. Pouzdan rent-a-car partner pružit će vam detaljne upute, besprijekorno čisto i sigurno vozilo spremno za najzahtjevnije ljetne rute, osiguravajući bezbrižan početak odmora.
+
+## Zaključak
+
+Pogledajte našu ponudu [najma vozila](/najam) ili nas [kontaktirajte](/#contact).`,
+    date: "2026-11-03",
+    readTime: "2 min",
+    category: "Najam",
+    image: "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?w=800&q=80",
+  },
+  {
     id: "vodic-kroz-hibride-mild-full-plug-in",
     title: "Vodič kroz hibride: Razlike između Mild, Full i Plug-in hibrida",
     seoTitle: "Mild, Full ili Plug-in hibrid: razlike i odabir | NaviMotion",
