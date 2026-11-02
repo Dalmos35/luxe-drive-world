@@ -1,6 +1,11 @@
 import { useState, useEffect, useRef } from "react";
 import porscheSplitImg from "@/assets/porsche-split-vodic.jpg";
 import navimotionPorscheImg from "@/assets/navimotion-porsche.jpg";
+import hibridiVodicImg from "@/assets/blog-hibridi-vodic.jpg";
+import hibridiPrijevozImg from "@/assets/blog-hibridi-premium-prijevoz.jpg";
+import uvozHibridaImg from "@/assets/blog-uvoz-hibrida-ppmv.jpg";
+import odrzavanjeHibridaImg from "@/assets/blog-odrzavanje-hibrida.jpg";
+import krajDizelaImg from "@/assets/blog-kraj-ere-dizela.jpg";
 import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
@@ -24,6 +29,116 @@ interface BlogPost {
 }
 
 const blogPosts: BlogPost[] = [
+  {
+    id: "vodic-kroz-hibride-mild-full-plug-in",
+    title: "Vodič kroz hibride: Razlike između Mild, Full i Plug-in hibrida",
+    seoTitle: "Mild, Full ili Plug-in hibrid: razlike i odabir | NaviMotion",
+    metaDescription: "Koja je razlika između Mild (MHEV), Full (HEV) i Plug-in (PHEV) hibrida? Saznajte kako rade i koji se sustav najviše isplati za vašu vožnju.",
+    excerpt: "Razlike između MHEV, HEV i PHEV sustava i kako odabrati hibrid koji odgovara vašim dnevnim rutinama.",
+    content: `## Tri vrste hibrida
+
+Kupnja hibridnog vozila donosi brojne prednosti, ali tržište danas nudi tri potpuno različita sustava. Mild Hybrid (MHEV) koristi mali elektromotor isključivo kao pomoć benzinskom ili dizelskom motoru pri ubrzanju i radu start-stop sustava, čime minimalno smanjuje potrošnju bez mogućnosti vožnje samo na struju. Full Hybrid (HEV), kakav je popularizirala Toyota, ima snažniju bateriju koja se puni isključivo u vožnji i regenerativnim kočenjem, a omogućuje kratke relacije po gradu potpuno bešumno i na električni pogon.
+
+## Plug-in hibrid: most prema električnoj vožnji
+
+Za najzahtjevnije vozače, Plug-in Hybrid (PHEV) predstavlja savršen most između klasičnih i električnih automobila. PHEV vozila dolaze s velikim baterijama koje se pune na utičnicu, osiguravajući između 50 i 100 kilometara čiste električne domene, dok se za duža putovanja oslanjaju na snažan motor s unutarnjim izgaranjem. Odabir ovisi o vašim dnevnim rutinama, ali za gradske i prigradske uvjete, PHEV i HEV sustavi donose najveću financijsku isplativost.
+
+## Zaključak
+
+Pogledajte hibridna vozila u našoj [ponudi](/automobili) ili nas [kontaktirajte](/#contact) za savjet pri odabiru.`,
+    date: "2026-11-02",
+    readTime: "3 min",
+    category: "Hibridi",
+    image: hibridiVodicImg,
+  },
+  {
+    id: "hibridi-premium-prijevoz-uber-black",
+    title: "Zašto su hibridi superioran izbor za premium prijevoz i Uber Black flote?",
+    seoTitle: "Hibridi za premium prijevoz i Uber Black flote | NaviMotion",
+    metaDescription: "Zašto su hibridna vozila najbolji izbor za luksuzni prijevoz putnika i Uber Black flote: tišina, udobnost i niži operativni troškovi.",
+    excerpt: "Tišina u kabini, uglađena vožnja i niži troškovi – zašto profesionalni vozači prelaze na hibride.",
+    content: `## Udobnost koju putnici primjećuju
+
+Standardi u luksuznom prijevozu putnika drastično su se promijenili, a uglađenost vožnje postala je važnija od sirove snage. Hibridna vozila, posebice u premium segmentu, omogućuju potpuno nečujno kretanje u gradskim gužvama, eliminirajući vibracije motora koje umaraju putnike tijekom vožnje. Klijenti koji koriste usluge poput Uber Blacka sve više cijene ekološku osviještenost i tišinu u kabini koju može pružiti samo električni pogon pri niskim brzinama.
+
+## Isplativost za flotu
+
+S operativne strane, hibridi donose drastično smanjenje troškova goriva u kreni-stani uvjetima koji su svakodnevica profesionalnih vozača. Regenerativno kočenje smanjuje habanje kočionih pločica i diskova, čime se produžuje interval redovnih servisa. Prelazak flote na hibridni pogon nije samo ekološki iskorak, već proračunata poslovna odluka koja podiže razinu usluge uz istovremenu optimizaciju operativnih troškova.
+
+## Zaključak
+
+Opremate flotu? Pogledajte premium hibride u [ponudi](/automobili) ili nas [kontaktirajte](/#contact) za ponudu za više vozila.`,
+    date: "2026-11-01",
+    readTime: "3 min",
+    category: "Poslovni korisnici",
+    image: hibridiPrijevozImg,
+  },
+  {
+    id: "uvoz-hibridnih-vozila-ppmv-usteda",
+    title: "Uvoz hibridnih vozila u Hrvatsku: Kako maksimizirati uštedu na PPMV-u?",
+    seoTitle: "Uvoz hibrida u Hrvatsku: kako uštedjeti na PPMV-u | NaviMotion",
+    metaDescription: "Kako niska emisija CO2 kod hibrida i plug-in hibrida smanjuje PPMV pri uvozu vozila iz EU i Njemačke u Hrvatsku.",
+    excerpt: "Niska emisija CO2 kod hibrida značajno smanjuje PPMV – za isti budžet dobivate novije i bolje opremljeno vozilo.",
+    content: `## Kako se računa PPMV za hibride
+
+Unos vozila iz Europske unije, posebice iz Njemačke, već je godinama najpopularniji način za kupnju provjerenih automobila s bogatom opremom. Međutim, prilikom unosa hibridnih vozila, matematika postaje iznimno naklonjena kupcu. Poseban porez na motorna vozila (PPMV) u Hrvatskoj izračunava se na temelju vrijednosti vozila i emisije CO2. Budući da hibridi, a naročito Plug-in hibridi, imaju službeno deklariranu iznimno nisku emisiju CO2 (često ispod 50 g/km), ekološka komponenta poreza pada na minimum ili se u potpunosti ukida.
+
+## Više automobila za isti budžet
+
+Ova razlika u davanjima omogućuje uvoznicima i kupcima da za isti budžet nabave vozilo više klase, novijeg godišta ili s boljim paketom opreme u usporedbi s čistim dizelašima. Uz transparentan proces unosa i pažljivo odabran model, hibrid iz uvoza predstavlja najpametniju investiciju na današnjem tržištu rabljenih automobila.
+
+## Zaključak
+
+Izračunajte okvirni PPMV u našem [kalkulatoru](/kalkulator) ili nas [kontaktirajte](/#contact).`,
+    date: "2026-10-31",
+    readTime: "3 min",
+    category: "Uvoz",
+    image: uvozHibridaImg,
+  },
+  {
+    id: "odrzavanje-hibrida-baterije-troskovi",
+    title: "Održavanje hibrida: Mitovi o baterijama i stvarni troškovi servisa",
+    seoTitle: "Održavanje hibrida: mitovi o baterijama i troškovi servisa | NaviMotion",
+    metaDescription: "Koliko traje baterija hibrida i koliko košta servis? Razbijamo mitove i uspoređujemo troškove održavanja hibrida i dizelaša.",
+    excerpt: "Trajnost baterije i stvarni troškovi servisa – zašto je hibrid često jeftiniji za održavanje od dizelaša.",
+    content: `## Koliko zapravo traje baterija
+
+Najčešći strah pri prelasku na hibridna vozila vezan je uz trajnost baterije i potencijalno skupe popravke. Praksa i podaci s tržišta pokazuju potpuno drugačiju sliku. Hibridni sustavi dizajnirani su tako da nikada ne prazne bateriju do nule niti je pune do 100%, čime se drastično produžuje njezin životni vijek. Većina proizvođača nudi jamstva na baterijske sklopove u trajanju od 8 godina ili 160.000 kilometara, a mnoga vozila prelaze i dvostruko više bez značajnog pada kapaciteta.
+
+## Redovno održavanje i troškovi
+
+Što se tiče redovnog održavanja, hibridi su zapravo jeftiniji za posjedovanje od klasičnih dizelaša. Nemaju osjetljive komponente poput DPF filtera, dvomasenih zamašnjaka ili alternatora koji često stradaju u gradskoj vožnji. Benzinski motor u hibridu radi na nižim okretajima i pod manjim opterećenjem, dok regenerativni sustav preuzima većinu posla pri kočenju, čuvajući kočioni sustav godinama.
+
+## Zaključak
+
+Sva vozila u našoj [ponudi](/automobili) prolaze provjeru prije prodaje. Za pitanja nas [kontaktirajte](/#contact).`,
+    date: "2026-10-30",
+    readTime: "3 min",
+    category: "Savjeti",
+    image: odrzavanjeHibridaImg,
+  },
+  {
+    id: "kraj-ere-dizelasa-luksuzni-segment",
+    title: "Kraj ere dizelaša u luksuznom segmentu: Budućnost je elektrificirana",
+    seoTitle: "Kraj ere dizelaša u luksuznom segmentu | NaviMotion",
+    metaDescription: "Zašto premium proizvođači prelaze na plug-in hibride i kako to utječe na vrijednost rabljenih luksuznih vozila.",
+    excerpt: "Premium brendovi svoje najnaprednije tehnologije danas rezerviraju za plug-in hibride. Što to znači za kupce?",
+    content: `## Zašto dizel gubi primat
+
+Dugogodišnja dominacija dizelskih motora u velikim limuzinama i SUV vozilima bliži se kraju. Postrožene ekološke norme i najave zabrana ulaska vozilima s unutarnjim izgaranjem u centre velikih europskih gradova natjerale su proizvođače na brzu tranziciju. Premium brendovi danas svoje najnaprednije tehnologije i najveće snage rezerviraju upravo za Plug-in hibridne modele, ostavljajući dizelaše u drugom planu.
+
+## Što to znači za vozače
+
+Za vozače to znači da moderni PHEV nudi najbolje od oba svijeta: ubrzanja i tišinu sportskih električnih automobila, uz domet i brzinu točenja goriva klasičnih benzinaca. Tržište rabljenih vozila već pokazuje kako luksuzni hibridi puno bolje drže cijenu od svojih dizelskih ekvivalenata. Investicija u hibridnu tehnologiju danas znači osiguranje mobilnosti, visoke preprodajne vrijednosti i tehnološke superiornosti za cijelo nadolazeće desetljeće.
+
+## Zaključak
+
+Pogledajte premium plug-in hibride u našoj [ponudi](/automobili) ili nas [kontaktirajte](/#contact).`,
+    date: "2026-10-29",
+    readTime: "3 min",
+    category: "Hibridi",
+    image: krajDizelaImg,
+  },
   {
     id: "provjera-rabljenog-auta-checklista",
     title: "Provjera rabljenog automobila prije kupnje: Checklista u 12 koraka",
