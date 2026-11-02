@@ -40,7 +40,9 @@ const SORTS: { value: CarSort; label: string }[] = [
 const fmtKm = (km: number | null) => (km != null ? `${km.toLocaleString("hr-HR")} km` : "Nije navedeno");
 const fmtYear = (y: number | null) => (y ? `${y}.` : "Nije navedeno");
 
-function CarImage({ car, className }: { car: Car; className: string }) {
+// Slika se uvećava unutar okvira s bijelom podlogom kako bi se odrezali rubovi
+// na kojima oglašivači obično imaju logo, natpise i trake.
+function CarImage({ car, className, hoverZoom = false }: { car: Car; className: string; hoverZoom?: boolean }) {
   const [broken, setBroken] = useState(false);
   if (!car.image || broken) {
     return (
@@ -50,7 +52,17 @@ function CarImage({ car, className }: { car: Car; className: string }) {
       </div>
     );
   }
-  return <img src={car.image} alt={car.title} loading="lazy" onError={() => setBroken(true)} className={className} />;
+  return (
+    <div className={`${className} overflow-hidden bg-photo`}>
+      <img
+        src={car.image}
+        alt={car.title}
+        loading="lazy"
+        onError={() => setBroken(true)}
+        className={`h-full w-full object-cover scale-[1.22] transition-transform duration-500 ${hoverZoom ? "group-hover:scale-[1.28]" : ""}`}
+      />
+    </div>
+  );
 }
 
 function Spec({ icon: Icon, label, value }: { icon: typeof Calendar; label: string; value: string }) {
@@ -215,7 +227,7 @@ const Automobili = () => {
                         className="overflow-hidden group bg-card flex flex-col cursor-pointer transition-all duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-premium)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                       >
                         <div className="relative overflow-hidden">
-                          <CarImage car={car} className="w-full aspect-[4/3] object-cover transition-transform duration-500 group-hover:scale-105" />
+                          <CarImage car={car} hoverZoom className="w-full aspect-[4/3]" />
                           <Badge className="absolute top-3 left-3 bg-primary/90 text-primary-foreground">{car.brand}</Badge>
                           {car.vehicleType && (
                             <Badge className="absolute top-3 right-3 bg-accent text-accent-foreground">{car.vehicleType}</Badge>
@@ -274,7 +286,7 @@ const Automobili = () => {
               <div className="space-y-5">
                 <DialogTitle className="text-2xl md:text-3xl font-bold text-foreground pr-6">{selected.title}</DialogTitle>
                 {selected.vehicleType && <Badge className="bg-accent text-accent-foreground">{selected.vehicleType}</Badge>}
-                <CarImage car={selected} className="w-full aspect-[16/10] object-cover rounded-lg" />
+                <CarImage car={selected} className="w-full aspect-[16/10] rounded-lg" />
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 bg-muted/50 rounded-lg p-4">
                   <Spec icon={Calendar} label="Godište" value={fmtYear(selected.year)} />
                   <Spec icon={Gauge} label="Kilometraža" value={fmtKm(selected.mileage)} />
