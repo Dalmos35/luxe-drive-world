@@ -231,7 +231,7 @@ const Automobili = () => {
               ) : (
                 <>
                   <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
-                    {results.slice(0, limit).map((car) => (
+                    {results.slice(0, limit).map((car, index) => (
                       <Card
                         key={car.id}
                         role="button"
@@ -249,12 +249,16 @@ const Automobili = () => {
                               className="w-full h-full object-contain mix-blend-multiply [clip-path:inset(24%_0_12%_0)] -translate-y-[6%] scale-110"
                               loading="lazy"
                             />
+                            {/* Sequential Number Badge */}
+                            <div className="absolute top-3 left-3 bg-black/80 backdrop-blur-sm text-white text-sm font-bold w-8 h-8 flex items-center justify-center rounded-full z-10 border border-white/20 shadow-md">
+                              {index + 1}
+                            </div>
                             {/* NaviMotion Logo / Watermark Placeholder */}
                             <div className="absolute bottom-3 right-3 bg-black text-white text-xs font-bold px-3 py-1.5 rounded shadow-lg tracking-wider">
                               NaviMotion
                             </div>
                           </div>
-                          <Badge className="absolute top-3 left-3 bg-primary/90 text-primary-foreground">{car.brand}</Badge>
+                          <Badge className="absolute top-4 left-14 bg-primary/90 text-primary-foreground">{car.brand}</Badge>
                           {car.vehicleType && (
                             <Badge className="absolute top-3 right-3 bg-accent text-accent-foreground">{car.vehicleType}</Badge>
                           )}
