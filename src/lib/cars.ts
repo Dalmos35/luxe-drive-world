@@ -6,10 +6,7 @@ export type CarRow = {
   year: string | null;
   mileage: string | null;
   image_url: string | null;
-  vehicle_type?: string | null;
-  gearbox?: string | null;
-  transmition?: string | null;
-  transmission?: string | null;
+  vehicle_type: string | null;
 };
 
 export type Car = {
@@ -19,7 +16,6 @@ export type Car = {
   year: number | null;
   mileage: number | null;
   image: string | null;
-  gearbox: string;
   vehicleType: string | null;
 };
 
@@ -29,20 +25,38 @@ export type CarFilters = {
   yearFrom: string;
   yearTo: string;
   kmMax: string;
-  gearboxes: string[];
+  vehicleTypes: string[];
 };
 
 export type CarSort = "default" | "year_desc" | "year_asc" | "km_asc" | "km_desc";
 
-export const EMPTY_CAR_FILTERS: CarFilters = { q: "", brands: [], yearFrom: "", yearTo: "", kmMax: "", gearboxes: [] };
+export const EMPTY_CAR_FILTERS: CarFilters = { q: "", brands: [], yearFrom: "", yearTo: "", kmMax: "", vehicleTypes: [] };
 
-const MULTI_WORD_BRANDS = ["Mercedes-Benz", "Mercedes Benz", "Land Rover", "Alfa Romeo", "Aston Martin", "Rolls Royce", "Rolls-Royce"];
+export const BRAND_OPTIONS = ["Audi", "Skoda", "Toyota", "Hyundai", "BMW", "Mercedes-Benz", "Volvo", "Porsche", "Jaguar", "Land Rover/Range Rover"];
+
+const BRAND_ALIASES: [string, string][] = [
+  ["land rover", "Land Rover/Range Rover"],
+  ["range rover", "Land Rover/Range Rover"],
+  ["landrover", "Land Rover/Range Rover"],
+  ["mercedes", "Mercedes-Benz"],
+  ["škoda", "Skoda"],
+  ["skoda", "Skoda"],
+  ["bmw", "BMW"],
+  ["audi", "Audi"],
+  ["toyota", "Toyota"],
+  ["hyundai", "Hyundai"],
+  ["volvo", "Volvo"],
+  ["porsche", "Porsche"],
+  ["jaguar", "Jaguar"],
+  ["alfa romeo", "Alfa Romeo"],
+  ["aston martin", "Aston Martin"],
+];
 
 export const brandOf = (title: string) => {
-  const t = title.trim();
-  const multi = MULTI_WORD_BRANDS.find((b) => t.toLowerCase().startsWith(b.toLowerCase()));
-  if (multi) return multi === "Mercedes Benz" ? "Mercedes-Benz" : multi;
-  const first = t.split(/\s+/)[0] ?? "";
+  const t = title.trim().toLowerCase();
+  const hit = BRAND_ALIASES.find(([a]) => t.startsWith(a));
+  if (hit) return hit[1];
+  const first = title.trim().split(/\s+/)[0] ?? "";
   return first ? first.charAt(0).toUpperCase() + first.slice(1) : "Ostalo";
 };
 
@@ -57,28 +71,6 @@ const toYear = (v: string | null) => {
   return m ? Number(m[0]) : null;
 };
 
-const GEAR: Record<string, string> = {
-  automatic: "Automatski",
-  automatik: "Automatski",
-  automatic_gear: "Automatski",
-  auto: "Automatski",
-  automatski: "Automatski",
-  manual: "Ručni",
-  manual_gear: "Ručni",
-  schaltgetriebe: "Ručni",
-  ručni: "Ručni",
-  rucni: "Ručni",
-  semiautomatic: "Poluautomatski",
-  semiautomatic_gear: "Poluautomatski",
-  halbautomatik: "Poluautomatski",
-};
-
-export const gearboxLabel = (v: string | null) => {
-  const k = (v ?? "").trim().toLowerCase();
-  if (!k) return "Nije navedeno";
-  return GEAR[k] ?? v!.trim();
-};
-
 export const mapRow = (r: CarRow, i: number): Car => {
   const title = (r.brand_model ?? "").trim() || "Vozilo";
   return {
@@ -88,13 +80,12 @@ export const mapRow = (r: CarRow, i: number): Car => {
     year: toYear(r.year),
     mileage: toInt(r.mileage),
     image: r.image_url?.trim() || null,
-    gearbox: gearboxLabel(r.gearbox ?? r.transmition ?? r.transmission ?? null),
     vehicleType: r.vehicle_type?.trim() || null,
   };
 };
 
 export async function fetchCars(): Promise<Car[]> {
-  const { data, error } = await carsDb.from("cars").select("*");
+  const { data, error } = await carsDb.from("cars").select("ad_id, brand_model, year, mileage, image_url, vehicle_type");
   if (error) throw error;
   return (data as CarRow[]).map(mapRow);
 }
@@ -105,16 +96,16 @@ const num = (v: string) => {
 };
 
 export const countActiveFilters = (f: CarFilters) =>
-  [f.q, f.yearFrom, f.yearTo, f.kmMax].filter((v) => v.trim()).length + f.brands.length + f.gearboxes.length;
+  [f.q, f.yearFrom, f.yearTo, f.kmMax].filter((v) => v.trim()).length + f.brands.length + f.vehicleTypes.length;
 
-export function filterCars(cars: Car[], f: CarFilters, ignore?: "brands" | "gearboxes"): Car[] {
+export function filterCars(cars: Car[], f: CarFilters, ignore?: "brands" | "vehicleTypes"): Car[] {
   const yFrom = num(f.yearFrom);
   const yTo = num(f.yearTo);
   const kMax = num(f.kmMax);
   const q = f.q.trim().toLowerCase();
   return cars.filter((c) => {
     if (ignore !== "brands" && f.brands.length && !f.brands.includes(c.brand)) return false;
-    if (ignore !== "gearboxes" && f.gearboxes.length && !f.gearboxes.includes(c.gearbox)) return false;
+    if (ignore !== "vehicleTypes" && f.vehicleTypes.length && !f.vehicleTypes.includes(c.vehicleType ?? "")) return false;
     if (yFrom != null && (c.year == null || c.year < yFrom)) return false;
     if (yTo != null && (c.year == null || c.year > yTo)) return false;
     if (kMax != null && (c.mileage == null || c.mileage > kMax)) return false;
