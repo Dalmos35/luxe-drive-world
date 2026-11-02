@@ -6,6 +6,7 @@ export type CarRow = {
   year: string | null;
   mileage: string | null;
   image_url: string | null;
+  vehicle_type?: string | null;
   gearbox?: string | null;
   transmition?: string | null;
   transmission?: string | null;
@@ -19,6 +20,7 @@ export type Car = {
   mileage: number | null;
   image: string | null;
   gearbox: string;
+  vehicleType: string | null;
 };
 
 export type CarFilters = {
@@ -87,6 +89,7 @@ export const mapRow = (r: CarRow, i: number): Car => {
     mileage: toInt(r.mileage),
     image: r.image_url?.trim() || null,
     gearbox: gearboxLabel(r.gearbox ?? r.transmition ?? r.transmission ?? null),
+    vehicleType: r.vehicle_type?.trim() || null,
   };
 };
 
