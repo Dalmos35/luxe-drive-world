@@ -5,6 +5,7 @@ import Navigation from "@/components/Navigation";
 import SEOHead from "@/components/SEOHead";
 import Footer from "@/components/Footer";
 import CarFilters from "@/components/CarFilters";
+import QuickFilters from "@/components/QuickFilters";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -12,7 +13,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { Calendar, Gauge, Cog, Phone, SlidersHorizontal, Facebook, CarFront, Hash } from "lucide-react";
+import { Calendar, Gauge, Tag, Phone, SlidersHorizontal, Facebook, CarFront, Hash } from "lucide-react";
 import {
   EMPTY_CAR_FILTERS,
   type Car,
@@ -79,13 +80,13 @@ const Automobili = () => {
 
   useEffect(() => setLimit(PAGE), [filters, sort]);
 
-  const filterPanel = <CarFilters cars={cars} filters={filters} onChange={setFilters} />;
+  const filterPanel = <CarFilters filters={filters} onChange={setFilters} />;
 
   return (
     <div className="min-h-screen bg-background">
       <SEOHead
         title="Rabljeni Automobili Split - Ponuda Vozila | NaviMotion"
-        description="Pregledajte aktualnu ponudu rabljenih automobila u NaviMotionu, Split i Kaštel Lukšić. Filtrirajte po marki, godištu, kilometraži i mjenjaču."
+        description="Pregledajte aktualnu ponudu rabljenih automobila u NaviMotionu, Split i Kaštel Lukšić. Filtrirajte po marki, tipu vozila, godištu i kilometraži."
         canonical="https://navimotion.hr/automobili"
         jsonLd={{
           "@context": "https://schema.org",
@@ -131,6 +132,7 @@ const Automobili = () => {
             </aside>
 
             <section>
+              <QuickFilters cars={cars} filters={filters} onChange={setFilters} />
               <div className="flex flex-wrap items-center gap-3 pb-4 mb-6 border-b border-border">
                 <Sheet open={sheetOpen} onOpenChange={setSheetOpen}>
                   <SheetTrigger asChild>
@@ -225,7 +227,7 @@ const Automobili = () => {
                             {[
                               { icon: Calendar, label: "Godište", value: fmtYear(car.year) },
                               { icon: Gauge, label: "Kilometraža", value: fmtKm(car.mileage) },
-                              { icon: Cog, label: "Mjenjač", value: car.gearbox },
+                              { icon: Tag, label: "Tip vozila", value: car.vehicleType ?? "Nije navedeno" },
                             ].map(({ icon: Icon, label, value }) => (
                               <div key={label} className="flex items-center gap-2">
                                 <Icon className="h-4 w-4 text-accent shrink-0" />
@@ -276,7 +278,7 @@ const Automobili = () => {
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 bg-muted/50 rounded-lg p-4">
                   <Spec icon={Calendar} label="Godište" value={fmtYear(selected.year)} />
                   <Spec icon={Gauge} label="Kilometraža" value={fmtKm(selected.mileage)} />
-                  <Spec icon={Cog} label="Mjenjač" value={selected.gearbox} />
+                  <Spec icon={Tag} label="Tip vozila" value={selected.vehicleType ?? "Nije navedeno"} />
                   <Spec icon={Hash} label="Šifra oglasa" value={selected.id.startsWith("car-") ? "-" : selected.id} />
                 </div>
                 <Button asChild className="w-full bg-accent text-accent-foreground hover:bg-accent/90 gap-2">

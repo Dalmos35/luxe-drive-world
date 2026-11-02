@@ -1,39 +1,20 @@
-import { useMemo } from "react";
-import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Search, X } from "lucide-react";
-import { EMPTY_CAR_FILTERS, type Car, type CarFilters as Filters, countActiveFilters, filterCars, tally } from "@/lib/cars";
+import { EMPTY_CAR_FILTERS, type CarFilters as Filters, countActiveFilters } from "@/lib/cars";
 
 const THIS_YEAR = new Date().getFullYear();
 const YEARS = Array.from({ length: THIS_YEAR - 1989 }, (_, i) => String(THIS_YEAR - i));
 const KM = ["10000", "25000", "50000", "75000", "100000", "150000", "200000", "250000"];
 const ALL = "all";
 
-type Props = { cars: Car[]; filters: Filters; onChange: (f: Filters) => void };
+type Props = { filters: Filters; onChange: (f: Filters) => void };
 
-const toggle = (arr: string[], v: string) => (arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v]);
-
-function CheckRow({ label, count, checked, onToggle }: { label: string; count: number; checked: boolean; onToggle: () => void }) {
-  const disabled = count === 0 && !checked;
-  return (
-    <label className={`flex items-center gap-3 py-1.5 text-sm cursor-pointer ${disabled ? "opacity-40 cursor-not-allowed" : ""}`}>
-      <Checkbox checked={checked} onCheckedChange={onToggle} disabled={disabled} />
-      <span className="flex-1 text-foreground">{label}</span>
-      <span className="text-xs text-muted-foreground tabular-nums">{count}</span>
-    </label>
-  );
-}
-
-const CarFilters = ({ cars, filters: f, onChange }: Props) => {
+const CarFilters = ({ filters: f, onChange }: Props) => {
   const set = (patch: Partial<Filters>) => onChange({ ...f, ...patch });
 
-  const allBrands = useMemo(() => tally(cars, (c) => c.brand).map(([b]) => b), [cars]);
-  const allGears = useMemo(() => tally(cars, (c) => c.gearbox).map(([g]) => g), [cars]);
-  const brandCounts = useMemo(() => new Map(tally(filterCars(cars, f, "brands"), (c) => c.brand)), [cars, f]);
-  const gearCounts = useMemo(() => new Map(tally(filterCars(cars, f, "gearboxes"), (c) => c.gearbox)), [cars, f]);
   const active = countActiveFilters(f);
 
   return (
@@ -58,22 +39,7 @@ const CarFilters = ({ cars, filters: f, onChange }: Props) => {
         />
       </div>
 
-      <Accordion type="multiple" defaultValue={["marka", "godiste", "km", "mjenjac"]}>
-        <AccordionItem value="marka">
-          <AccordionTrigger className="text-sm font-semibold">Marka</AccordionTrigger>
-          <AccordionContent>
-            {allBrands.length === 0 ? (
-              <p className="text-sm text-muted-foreground">Nema podataka.</p>
-            ) : (
-              <div className="max-h-64 overflow-y-auto pr-1">
-                {allBrands.map((b) => (
-                  <CheckRow key={b} label={b} count={brandCounts.get(b) ?? 0} checked={f.brands.includes(b)} onToggle={() => set({ brands: toggle(f.brands, b) })} />
-                ))}
-              </div>
-            )}
-          </AccordionContent>
-        </AccordionItem>
-
+      <Accordion type="multiple" defaultValue={["godiste", "km"]}>
         <AccordionItem value="godiste">
           <AccordionTrigger className="text-sm font-semibold">Godište</AccordionTrigger>
           <AccordionContent>
@@ -114,18 +80,6 @@ const CarFilters = ({ cars, filters: f, onChange }: Props) => {
           </AccordionContent>
         </AccordionItem>
 
-        <AccordionItem value="mjenjac" className="border-b-0">
-          <AccordionTrigger className="text-sm font-semibold">Mjenjač</AccordionTrigger>
-          <AccordionContent>
-            {allGears.length === 0 ? (
-              <p className="text-sm text-muted-foreground">Nema podataka.</p>
-            ) : (
-              allGears.map((g) => (
-                <CheckRow key={g} label={g} count={gearCounts.get(g) ?? 0} checked={f.gearboxes.includes(g)} onToggle={() => set({ gearboxes: toggle(f.gearboxes, g) })} />
-              ))
-            )}
-          </AccordionContent>
-        </AccordionItem>
       </Accordion>
     </div>
   );
