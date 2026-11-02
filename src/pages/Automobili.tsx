@@ -246,7 +246,7 @@ const Automobili = () => {
                             <img
                               src={car.image ?? undefined}
                               alt={car.title}
-                              className="w-full h-full object-contain mix-blend-multiply"
+                              className="w-full h-full object-contain mix-blend-multiply [clip-path:inset(24%_0_12%_0)] -translate-y-[6%] scale-110"
                               loading="lazy"
                             />
                             {/* NaviMotion Logo / Watermark Placeholder */}
