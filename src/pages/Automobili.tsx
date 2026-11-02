@@ -66,13 +66,13 @@ function CarImage({ car, className, hoverZoom = false }: { car: Car; className: 
     );
   }
   return (
-    <div className={`${className} relative overflow-hidden bg-photo`}>
+    <div className={`${className} relative overflow-hidden bg-white flex items-center justify-center p-2`}>
       <img
         src={car.image}
         alt={car.title}
         loading="lazy"
         onError={() => setBroken(true)}
-        className={`h-full w-full object-contain p-2 transition-transform duration-500 ${hoverZoom ? "group-hover:scale-105" : ""}`}
+        className="w-full h-full object-contain mix-blend-multiply [clip-path:inset(24%_0_12%_0)] -translate-y-[6%] scale-110"
       />
       <Watermark />
     </div>
