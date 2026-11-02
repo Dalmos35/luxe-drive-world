@@ -231,7 +231,7 @@ const Automobili = () => {
               ) : (
                 <>
                   <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
-                    {results.slice(0, limit).map((car) => (
+                    {results.slice(0, limit).map((car, index) => (
                       <Card
                         key={car.id}
                         role="button"
@@ -254,7 +254,7 @@ const Automobili = () => {
                               NaviMotion
                             </div>
                           </div>
-                          <Badge className="absolute top-3 left-3 bg-primary/90 text-primary-foreground">{car.brand}</Badge>
+                          <Badge className="absolute top-4 left-14 bg-primary/90 text-primary-foreground">{car.brand}</Badge>
                           {car.vehicleType && (
                             <Badge className="absolute top-3 right-3 bg-accent text-accent-foreground">{car.vehicleType}</Badge>
                           )}
