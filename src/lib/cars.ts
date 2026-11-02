@@ -7,6 +7,7 @@ export type CarRow = {
   mileage: string | null;
   image_url: string | null;
   vehicle_type: string | null;
+  car_number: number | null;
 };
 
 export type Car = {
@@ -17,6 +18,7 @@ export type Car = {
   mileage: number | null;
   image: string | null;
   vehicleType: string | null;
+  car_number: number | null;
 };
 
 export type CarFilters = {
@@ -96,12 +98,13 @@ export const mapRow = (r: CarRow, i: number): Car => {
     year: toYear(r.year, r.mileage),
     mileage: toKm(r.mileage),
     image: r.image_url?.trim() || null,
+    car_number: r.car_number ?? null,
     vehicleType: /^(nepoznato|n\/a|unknown|-)?$/i.test(r.vehicle_type?.trim() ?? "") ? null : r.vehicle_type!.trim(),
   };
 };
 
 export async function fetchCars(): Promise<Car[]> {
-  const { data, error } = await carsDb.from("cars").select("ad_id, brand_model, year, mileage, image_url, vehicle_type");
+  const { data, error } = await carsDb.from("cars").select("ad_id, brand_model, year, mileage, image_url, vehicle_type, car_number");
   if (error) throw error;
   return (data as CarRow[]).map(mapRow);
 }
