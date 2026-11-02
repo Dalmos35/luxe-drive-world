@@ -12,7 +12,8 @@ All colors MUST be HSL.
     --foreground: 0 0% 98%;
 
     --card: 0 0% 12%;
-    --photo-bg: 0 0% 100%;
+    --photo-bg: 220 14% 96%;
+    --photo-foreground: 0 0% 15%;
     --card-foreground: 0 0% 98%;
 
     --popover: 0 0% 10%;

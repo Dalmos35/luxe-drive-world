@@ -13,7 +13,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { Calendar, Gauge, Tag, Phone, SlidersHorizontal, Facebook, CarFront, Hash } from "lucide-react";
+import { Calendar, Gauge, Tag, Phone, SlidersHorizontal, Facebook, CarFront, Hash, ShieldCheck } from "lucide-react";
 import {
   EMPTY_CAR_FILTERS,
   type Car,
@@ -40,27 +40,41 @@ const SORTS: { value: CarSort; label: string }[] = [
 const fmtKm = (km: number | null) => (km != null ? `${km.toLocaleString("hr-HR")} km` : "Nije navedeno");
 const fmtYear = (y: number | null) => (y ? `${y}.` : "Nije navedeno");
 
-// Slika se uvećava unutar okvira s bijelom podlogom kako bi se odrezali rubovi
-// na kojima oglašivači obično imaju logo, natpise i trake.
+// Vodeni žig u kutu svake slike. Zamijenite ikonu pravim NaviMotion logom kad bude spreman.
+function Watermark() {
+  return (
+    <div
+      aria-hidden
+      className="pointer-events-none absolute bottom-2 right-2 flex items-center gap-1.5 rounded-full border border-primary/40 bg-background/75 px-2.5 py-1 text-primary backdrop-blur-sm shadow-sm"
+    >
+      <ShieldCheck className="h-3.5 w-3.5" />
+      <span className="text-[10px] font-semibold uppercase tracking-[0.18em]">NaviMotion</span>
+    </div>
+  );
+}
+
+// Slika se prikazuje cijela (object-contain) na čistoj svijetloj podlozi.
 function CarImage({ car, className, hoverZoom = false }: { car: Car; className: string; hoverZoom?: boolean }) {
   const [broken, setBroken] = useState(false);
   if (!car.image || broken) {
     return (
-      <div className={`${className} flex flex-col items-center justify-center gap-2 bg-muted text-muted-foreground`}>
+      <div className={`${className} relative flex flex-col items-center justify-center gap-2 bg-muted text-muted-foreground`}>
         <CarFront className="h-10 w-10" />
         <span className="text-xs">Fotografija uskoro</span>
+        <Watermark />
       </div>
     );
   }
   return (
-    <div className={`${className} overflow-hidden bg-photo`}>
+    <div className={`${className} relative overflow-hidden bg-photo`}>
       <img
         src={car.image}
         alt={car.title}
         loading="lazy"
         onError={() => setBroken(true)}
-        className={`h-full w-full object-cover scale-[1.22] transition-transform duration-500 ${hoverZoom ? "group-hover:scale-[1.28]" : ""}`}
+        className={`h-full w-full object-contain p-2 transition-transform duration-500 ${hoverZoom ? "group-hover:scale-105" : ""}`}
       />
+      <Watermark />
     </div>
   );
 }
