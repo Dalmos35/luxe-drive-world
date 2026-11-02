@@ -60,25 +60,41 @@ export const brandOf = (title: string) => {
   return first ? first.charAt(0).toUpperCase() + first.slice(1) : "Ostalo";
 };
 
-const toInt = (v: string | null) => {
+// Kilometraža može biti samo broj ("32152") ili cijeli opis s mobile.de
+// ("Accident-free • FR 11/2024 • 32,152 km • 210 kW (286 hp) • Diesel").
+export const toKm = (v: string | null) => {
   if (!v) return null;
-  const digits = v.replace(/[^\d]/g, "");
+  const withKm = v.match(/(\d[\d.,\s]*)\s*km\b/i);
+  const raw = withKm ? withKm[1] : /^[\d.,\s]+$/.test(v.trim()) ? v : null;
+  if (!raw) return null;
+  const digits = raw.replace(/[^\d]/g, "");
   return digits ? Number(digits) : null;
 };
 
-const toYear = (v: string | null) => {
-  const m = v?.match(/(19|20)\d{2}/);
+const yearIn = (v: string | null | undefined) => {
+  if (!v) return null;
+  const fr = v.match(/\bFR\s*(?:\d{1,2}\/)?((?:19|20)\d{2})\b/i);
+  if (fr) return Number(fr[1]);
+  const m = v.match(/\b(19|20)\d{2}\b/);
   return m ? Number(m[0]) : null;
 };
 
+// Godište iz stupca "year"; ako je "N/A", uzima se prva registracija (FR MM/GGGG) iz opisa.
+export const toYear = (year: string | null, details: string | null) => {
+  const fromYear = yearIn(year);
+  if (fromYear) return fromYear;
+  const fr = details?.match(/\bFR\s*(?:\d{1,2}\/)?((?:19|20)\d{2})\b/i);
+  return fr ? Number(fr[1]) : null;
+};
+
 export const mapRow = (r: CarRow, i: number): Car => {
-  const title = (r.brand_model ?? "").trim() || "Vozilo";
+  const title = (r.brand_model ?? "").replace(/\s*\n\s*/g, " ").trim() || "Vozilo";
   return {
     id: r.ad_id?.trim() || `car-${i}`,
     title,
     brand: brandOf(title),
-    year: toYear(r.year),
-    mileage: toInt(r.mileage),
+    year: toYear(r.year, r.mileage),
+    mileage: toKm(r.mileage),
     image: r.image_url?.trim() || null,
     vehicleType: r.vehicle_type?.trim() || null,
   };
